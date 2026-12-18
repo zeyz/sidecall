@@ -18,7 +18,7 @@ main,nav{width:min(1160px,94%)}[hidden]{display:none!important}#board{grid-templ
 <details id="how"><summary>Where do these picks come from?</summary>
 <p>Sidecall looks for explicit winner, spread and game total picks from published sports columns. ESPN schedules supply game times. Some feeds may be unavailable or miss picks.</p>
 <p>Each author counts once per game and type of pick. Different lines stay separate. The count shows how many people we found making that exact pick. It doesn’t measure the chance of winning. Check the original source and the rules where you play.</p>
-<p>Model forecasts use ESPN or Dimers win probabilities above 50%. Score picks reflect the outcome of a writer’s predicted score. These are listed separately from explicit winner bets. Use the market filter to isolate them.</p><p>Matches before duplicate removal in the latest collection. Zero means no selections matched, which can also happen if a page changes or a site is unreachable.</p><div id="sources"></div></details>
+<p>Model forecasts use ESPN or Dimers win probabilities above 50%. Score picks reflect the outcome of a writer’s predicted score. These are listed separately from explicit winner bets. Sports Chat Place and PickDawgz share ownership. Backers count distinct writers, who may work for the same publisher. Use the market filter to isolate them.</p><p><span id="coverage"></span> Matches before duplicate removal in the latest collection. Zero means no selections matched, which can also happen if a page changes or a site is unreachable.</p><div id="sources"></div></details>
 <footer>Sidecall collects opinions. It doesn’t place bets or recommend a wager.</footer></main>
 <script>
 const $=id=>document.getElementById(id)
@@ -36,7 +36,7 @@ function explain(c){
  return (n<0?'The team must win by at least '+k+' '+unit+(k===1?'':'s'):k===0?(soccer?'The team must win or draw':'The team must win'):'The team can win'+(soccer?', draw,':'')+' or lose by up to '+k+' '+unit+(k===1?'':'s'))+'.'+push
 }
 function el(parent,tag,content,cls){
- const item=document.createElement(tag);item.textContent=content||'';if(cls)item.className=cls;parent.append(item);return item
+ const item=document.createElement(tag);item.textContent=content??'';if(cls)item.className=cls;parent.append(item);return item
 }
 let mode='cards',book=[],loaded=false
 const label=c=>c.kind==='Winner'?c.name+' to win':c.kind==='Total'?c.line+' combined':c.kind==='Spread'?c.name+' '+c.line:c.name
@@ -182,6 +182,7 @@ async function update(){
  if(!b.value?.cards)throw Error()
  data=b.value
  $('stamp').textContent='Updated '+date(data.updated)
+ $('coverage').textContent=Object.values(data.status).filter(n=>n>0).length+' of '+Object.keys(data.status).length+' sources contributed.'
  $('sources').replaceChildren()
  for(const [site,n] of Object.entries(data.status)){
  const line=el($('sources'),'div',site)
@@ -200,6 +201,7 @@ document.querySelectorAll('select').forEach(s=>s.onchange=()=>mode==='records'?r
 $('prev').onclick=()=>$('tape').scrollBy({left:-Math.max(240,$('tape').clientWidth*.8),behavior:'smooth'})
 $('next').onclick=()=>$('tape').scrollBy({left:Math.max(240,$('tape').clientWidth*.8),behavior:'smooth'})
 $('refresh').onclick=update
+window.addEventListener('hashchange',()=>view(location.hash==='#records'?'records':location.hash==='#lineup'?'lineup':'cards'))
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()})
 setInterval(()=>{if(!document.hidden)update()},300000)
 setInterval(()=>{if(data&&!document.hidden&&mode!=='records'&&!$('board').contains(document.activeElement)&&!$('tape').contains(document.activeElement))render()},60000)
