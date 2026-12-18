@@ -1,2 +1,9 @@
-# sidecall
-A mobile-friendly board of upcoming sports picks with source links and plain-English explanations.
+# Sidecall
+
+A mobile-friendly board of upcoming sports picks. No odds, accounts, or trading links.
+
+For GitHub Pages, use Settings → Pages → GitHub Actions as the source. Push to main or run Refresh Sidecall from Actions. The workflow checks the next 24 hours twice an hour. Schedules can be delayed. Only public/ is deployed.
+
+For development, use Python 3.11+ on Linux with timezone data. Run python3 -m unittest, python3 collect.py, then python3 -m http.server 8000 --directory public. Open http://localhost:8000.
+
+The collector matches ESPN schedules to dated articles with explicit picks and labeled r/sportsbook picks. Reddit or other sources can deny access. League coverage and parsing are incomplete. Counts indicate distinct matched authors per exact line, never win probability. A dated starting snapshot is included. The browser removes games at their scheduled start. No account credentials are required.

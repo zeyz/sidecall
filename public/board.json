@@ -1,0 +1,181 @@
+{
+  "snapshot": true,
+  "updated": 1797600780000,
+  "cards": [
+    {
+      "teams": [
+        "Oklahoma City Thunder",
+        "Charlotte Hornets"
+      ],
+      "name": "Oklahoma City Thunder",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797638400000,
+      "line": "-3.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/thunder-vs-hornets-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "Golden State Warriors",
+        "Toronto Raptors"
+      ],
+      "name": "Toronto Raptors",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797638400000,
+      "line": "-1.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/warriors-vs-raptors-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "New York Knicks",
+        "Washington Wizards"
+      ],
+      "name": "New York Knicks",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797638400000,
+      "line": "-6.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/knicks-vs-wizards-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "Orlando Magic",
+        "Brooklyn Nets"
+      ],
+      "name": "Orlando Magic",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797640200000,
+      "line": "-3.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/magic-vs-nets-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "Utah Jazz",
+        "Boston Celtics"
+      ],
+      "name": "Boston Celtics",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797640200000,
+      "line": "-12.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/jazz-vs-celtics-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "Cleveland Cavaliers",
+        "Detroit Pistons"
+      ],
+      "name": "Cleveland Cavaliers",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797640200000,
+      "line": "+1.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/cavaliers-vs-pistons-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "LA Clippers",
+        "Miami Heat"
+      ],
+      "name": "LA Clippers",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797642000000,
+      "line": "+10.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/clippers-vs-heat-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "Houston Rockets",
+        "Memphis Grizzlies"
+      ],
+      "name": "Memphis Grizzlies",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797642000000,
+      "line": "+4.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/rockets-vs-grizzlies-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "Phoenix Suns",
+        "Milwaukee Bucks"
+      ],
+      "name": "Phoenix Suns",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797642000000,
+      "line": "-6.5",
+      "sources": [
+        [
+          "PickDawgz",
+          "https://pickdawgz.com/nba-picks/suns-vs-bucks-prediction-12-18-2026-nba-picks-today/"
+        ]
+      ]
+    },
+    {
+      "teams": [
+        "Orlando Magic",
+        "Brooklyn Nets"
+      ],
+      "name": "Orlando Magic",
+      "kind": "Spread",
+      "league": "NBA",
+      "start": 1797640200000,
+      "line": "-2.5",
+      "sources": [
+        [
+          "Sports Chat Place",
+          "https://sportschatplace.com/nba-picks/nets-vs-magic-prediction-12-18-26-nba-picks-today/"
+        ]
+      ]
+    }
+  ],
+  "status": {
+    "PickDawgz": 9,
+    "Sports Chat Place": 1,
+    "r/sportsbook": null
+  }
+}

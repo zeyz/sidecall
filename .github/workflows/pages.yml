@@ -1,0 +1,33 @@
+name: Refresh Sidecall
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest
+      - name: Recover previous board if available
+        run: |
+          curl --max-time 12 -fsS https://zeyz.github.io/sidecall/board.json -o /tmp/previous.json && python3 -c "import json; d=json.load(open('/tmp/previous.json')); assert isinstance(d['cards'],list) and d['updated']>json.load(open('public/board.json'))['updated']" && cp /tmp/previous.json public/board.json || true
+      - run: python3 collect.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deployment
+        uses: actions/deploy-pages@v4
