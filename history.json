@@ -2020,7 +2020,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401916042",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "54 – 83"
  },
  {
   "id": "401912962",
@@ -2513,6 +2514,448 @@
   "writer": "Lewis Nolan",
   "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
   "seen": 1797605114405,
+  "result": "pending"
+ },
+ {
+  "id": "401892957",
+  "start": 1797638400000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Pittsburgh Penguins"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6.5",
+  "site": "Sports Chat Place",
+  "writer": "Chris Ruffolo",
+  "url": "https://sportschatplace.com/nhl-picks/pittsburgh-penguins-vs-seattle-kraken-prediction-12-18-26-nhl-picks-today/",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892957",
+  "start": 1797638400000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Pittsburgh Penguins"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6.5",
+  "site": "Pickswise",
+  "writer": "Mark Lammey",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401874296",
+  "start": 1797699600000,
+  "league": "College football",
+  "teams": [
+   "Iowa Hawkeyes",
+   "Tennessee Volunteers"
+  ],
+  "kind": "Spread",
+  "name": "Iowa Hawkeyes",
+  "line": "+4.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/college-football-picks/iowa-vs-tennessee-prediction-12-19-2026-todays-college-football-picks/",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892956",
+  "start": 1797638400000,
+  "league": "NHL",
+  "teams": [
+   "Detroit Red Wings",
+   "Philadelphia Flyers"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia Flyers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-18-2026",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892954",
+  "start": 1797640200000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Buffalo Sabres"
+  ],
+  "kind": "Winner",
+  "name": "Montreal Canadiens",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-18-2026",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892960",
+  "start": 1797649200000,
+  "league": "NHL",
+  "teams": [
+   "New York Islanders",
+   "Vegas Golden Knights"
+  ],
+  "kind": "Winner",
+  "name": "Vegas Golden Knights",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-18-2026",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892957",
+  "start": 1797638400000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Pittsburgh Penguins"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Kraken",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-18-2026",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401910137",
+  "start": 1797640200000,
+  "league": "NBA",
+  "teams": [
+   "Orlando Magic",
+   "Brooklyn Nets"
+  ],
+  "kind": "Spread",
+  "name": "Brooklyn Nets",
+  "line": "+4.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401910140",
+  "start": 1797642000000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Memphis Grizzlies"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 222.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892955",
+  "start": 1797638400000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "New York Rangers"
+  ],
+  "kind": "Winner",
+  "name": "Nashville Predators",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-18-2026",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892954",
+  "start": 1797640200000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Buffalo Sabres"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6.5",
+  "site": "Pickswise",
+  "writer": "Nate Duffett",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892960",
+  "start": 1797649200000,
+  "league": "NHL",
+  "teams": [
+   "New York Islanders",
+   "Vegas Golden Knights"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 6.5",
+  "site": "Pickswise",
+  "writer": "Christopher Morais",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892958",
+  "start": 1797642000000,
+  "league": "NHL",
+  "teams": [
+   "Anaheim Ducks",
+   "Minnesota Wild"
+  ],
+  "kind": "Winner",
+  "name": "Anaheim Ducks",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-18-2026",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401892959",
+  "start": 1797645600000,
+  "league": "NHL",
+  "teams": [
+   "Carolina Hurricanes",
+   "Colorado Avalanche"
+  ],
+  "kind": "Winner",
+  "name": "Colorado Avalanche",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-18-2026",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401878740",
+  "start": 1797692400000,
+  "league": "Premier League",
+  "teams": [
+   "Coventry City",
+   "AFC Bournemouth"
+  ],
+  "kind": "Prediction",
+  "name": "AFC Bournemouth",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Oliver Thomas",
+  "url": "https://www.sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-coventry-prediction-team-news-lineups_611340.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401879201",
+  "start": 1797692400000,
+  "league": "Premier League",
+  "teams": [
+   "Fulham",
+   "Leeds United"
+  ],
+  "kind": "Prediction",
+  "name": "Leeds United",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Oliver Thomas",
+  "url": "https://www.sportsmole.co.uk/football/leeds-united/preview/leeds-vs-fulham-prediction-team-news-lineups_611335.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401879199",
+  "start": 1797692400000,
+  "league": "Premier League",
+  "teams": [
+   "Hull City",
+   "Manchester City"
+  ],
+  "kind": "Prediction",
+  "name": "Manchester City",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Oliver Thomas",
+  "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-hull-city-prediction-team-news-lineups_611331.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401879200",
+  "start": 1797701400000,
+  "league": "Premier League",
+  "teams": [
+   "Tottenham Hotspur",
+   "Liverpool"
+  ],
+  "kind": "Prediction",
+  "name": "Liverpool",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Calum Burrowes",
+  "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401882757",
+  "start": 1797693300000,
+  "league": "La Liga",
+  "teams": [
+   "Espanyol",
+   "Valencia"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Matt Law",
+  "url": "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-espanyol-prediction-team-news-lineups_611406.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401882760",
+  "start": 1797701400000,
+  "league": "La Liga",
+  "teams": [
+   "Villarreal",
+   "Osasuna"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Matt Law",
+  "url": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401875044",
+  "start": 1797699600000,
+  "league": "Serie A",
+  "teams": [
+   "Como",
+   "AC Milan"
+  ],
+  "kind": "Prediction",
+  "name": "AC Milan",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401884699",
+  "start": 1797701400000,
+  "league": "Bundesliga",
+  "teams": [
+   "Borussia Dortmund",
+   "RB Leipzig"
+  ],
+  "kind": "Prediction",
+  "name": "Borussia Dortmund",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Anthony Nolan",
+  "url": "https://www.sportsmole.co.uk/football/rb-leipzig/bundesliga-title-race/preview/rb-leipzig-vs-dortmund-prediction-team-news-lineups_611414.html",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401909793",
+  "start": 1797699600000,
+  "league": "College basketball",
+  "teams": [
+   "Kansas Jayhawks",
+   "Ohio State Buckeyes"
+  ],
+  "kind": "Forecast",
+  "name": "Kansas Jayhawks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909793",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401874296",
+  "start": 1797699600000,
+  "league": "College football",
+  "teams": [
+   "Iowa Hawkeyes",
+   "Tennessee Volunteers"
+  ],
+  "kind": "Forecast",
+  "name": "Tennessee Volunteers",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874296",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401874296",
+  "start": 1797699600000,
+  "league": "College football",
+  "teams": [
+   "Iowa Hawkeyes",
+   "Tennessee Volunteers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 36.5",
+  "site": "Sports Illustrated",
+  "writer": "Iain MacMillan",
+  "url": "https://www.si.com/betting/iowa-vs-tennessee-predictions-best-picks-and-predictions-for-college-football-playoff-first-round-01ma52wej7vx",
+  "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401874296",
+  "start": 1797699600000,
+  "league": "College football",
+  "teams": [
+   "Iowa Hawkeyes",
+   "Tennessee Volunteers"
+  ],
+  "kind": "Spread",
+  "name": "Tennessee Volunteers",
+  "line": "-3.5",
+  "site": "SportsGambler",
+  "writer": "Patrick Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/iowa-hawkeyes-vs-tennessee-volunteers-prediction-odds-2026-12-19/",
+  "seen": 1797618335622,
   "result": "pending"
  }
 ]
