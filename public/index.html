@@ -5,9 +5,11 @@
 @media(max-width:620px){nav{height:65px;font-size:20px;gap:6px}#stamp{font-size:11px;max-width:106px;text-align:right}h1{margin-top:25px}.controls{display:grid;grid-template-columns:repeat(4,1fr)}.controls select{grid-column:span 2;width:100%;min-width:0;margin:0}button,select{font-size:14px;padding:9px 7px}article{padding:18px}#board{gap:12px}h2{font-size:22px}#refresh{padding:8px 11px}}
 main,nav{width:min(1160px,94%)}[hidden]{display:none!important}#board{grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}h1{font-size:clamp(30px,5vw,48px);margin-top:25px}.tabs{display:flex;gap:20px;border-bottom:1px solid var(--line);margin-top:14px}.tabs button{font-weight:650;background:none;color:var(--dim);border:none;border-radius:0;border-bottom:3px solid transparent;padding:11px 2px}.tabs button[aria-pressed=true]{color:var(--green);border-color:var(--green);background:none}.controls{margin:16px 0}.controls select{max-width:200px}#tape{display:flex;overflow:auto;scrollbar-width:thin;scrollbar-color:#435649 transparent;background:#0b100e;border:1px solid var(--line);border-radius:12px;margin-top:16px}#tape button{text-align:left;flex:none;border:0;border-right:1px solid var(--line);background:none;border-radius:0;padding:10px 16px}#tape span{display:block;font:600 12px monospace;color:#e8c18a;letter-spacing:.04em;margin-bottom:4px}
 .sheet{margin:12px 0 28px;border:1px solid var(--line);border-radius:13px;background:#121a16;overflow:clip}.sheet details{padding:0;margin:0}.sheet summary,.head{display:grid;grid-template-columns:110px 1.5fr 1.25fr 105px 78px 18px;gap:12px;align-items:center;padding:11px 16px;font-size:14px}.head{background:#25322a;font:600 11px/1.5 monospace;letter-spacing:.07em;text-transform:uppercase;color:#bdcbbf;position:sticky;top:0;z-index:1}.sheet summary:hover,.sheet details[open]{background:#1d2a21}.sheet details:nth-child(odd):not([open]){background:#16201b}.sheet summary b{font:600 13px/1.4 monospace;color:#f0c989}.sheet summary strong{color:var(--green)}.sheet .subrow{padding:10px 16px 16px;background:#0f1713;overflow-wrap:anywhere}.subrow a{font-size:14px;padding:5px 0}.sheet small{font:12px monospace;color:#b1c6b6}.sheet .muted{font-size:13px}.sheet summary>*{min-width:0;overflow-wrap:anywhere}.sheet details{scroll-margin-top:44px}.group{font:600 12px monospace;color:#f0c989;padding:9px 16px;background:#25251d;letter-spacing:.05em}#scores summary,#scores .head{grid-template-columns:2fr repeat(4,1fr) 18px}#scores .score{font:600 15px monospace}#scores .subrow>div{padding:10px 0;border-top:1px solid var(--line);font-size:14px}.W{color:var(--green)}.L{color:#ffa393}.P{color:#f0c989}#filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}#filters select{max-width:100%}.badge{padding:2px 7px;background:#27392d;border-radius:5px;font:600 12px monospace;color:var(--green)}#sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:7px;margin:14px 0}#sources div{background:#19241e;padding:10px;border-radius:8px;font-size:14px}#sources b{float:right;color:var(--green)}.hint{font-size:14px}.sheet summary:after{justify-self:end}
-@media(max-width:740px){.tabs{gap:16px}.tabs button{font-size:14px}#tape button{font-size:13px}.sheet summary,.head{grid-template-columns:1fr 64px 20px;gap:3px 5px;padding:9px 10px}.sheet summary b{grid-area:1/1;font-size:12px}.sheet summary .matchup{grid-area:3/1/4/4;font-size:12px;color:var(--dim)}.sheet summary strong{grid-area:2/1/3/3;font-size:15px}.sheet summary small{grid-area:1/2;font-size:11px}.sheet summary .amount{grid-area:2/3}.sheet summary:after{grid-area:1/3}.head:not(#scores .head){display:none}.sheet details{scroll-margin-top:6px}#scores summary,#scores .head{grid-template-columns:minmax(0,1.6fr) 1.1fr .75fr .8fr 16px;gap:5px;padding:10px 7px}#scores .head{font-size:10px}#scores summary:after{grid-area:auto}#scores .score{font-size:12px}#scores .volume{display:none}#scores summary{font-size:13px}#filters select{flex:1;min-width:42%}.controls{display:grid;grid-template-columns:repeat(4,1fr)}.controls select{grid-column:span 2;width:100%;max-width:100%;margin:0}.group{padding:8px 10px}.sheet .subrow{padding:9px 11px}nav{gap:6px}#stamp{max-width:103px}#tape{margin-top:12px}}</style></head><body>
+@media(max-width:740px){.tabs{gap:16px}.tabs button{font-size:14px}#tape button{font-size:13px}.sheet summary,.head{grid-template-columns:1fr 64px 20px;gap:3px 5px;padding:9px 10px}.sheet summary b{grid-area:1/1;font-size:12px}.sheet summary .matchup{grid-area:3/1/4/4;font-size:12px;color:var(--dim)}.sheet summary strong{grid-area:2/1/3/3;font-size:15px}.sheet summary small{grid-area:1/2;font-size:11px}.sheet summary .amount{grid-area:2/3}.sheet summary:after{grid-area:1/3}.head:not(#scores .head){display:none}.sheet details{scroll-margin-top:6px}#scores summary,#scores .head{grid-template-columns:minmax(0,1.6fr) 1.1fr .75fr .8fr 16px;gap:5px;padding:10px 7px}#scores .head{font-size:10px}#scores summary:after{grid-area:auto}#scores .score{font-size:12px}#scores .volume{display:none}#scores summary{font-size:13px}#filters select{flex:1;min-width:42%}.controls{display:grid;grid-template-columns:repeat(4,1fr)}.controls select{grid-column:span 2;width:100%;max-width:100%;margin:0}.group{padding:8px 10px}.sheet .subrow{padding:9px 11px}nav{gap:6px}#stamp{max-width:103px}#tape{margin-top:12px}}#board.sheet{display:block}.reel{display:flex;align-items:stretch;gap:6px;margin-top:16px}.reel #tape{flex:1;min-width:0;margin:0}.reel>button{font-size:22px;padding:0 10px;color:var(--green)}.sheet summary .amount{justify-self:start}.sheet summary .matchup{font-weight:450}.head{letter-spacing:.03em}#board.sheet summary{min-height:46px}.sheet .group{color:#ffcf86;background:#30291e;border-top:1px solid #4e4029}#board .subrow{padding-left:18px}#board.sheet .head{grid-template-columns:110px 1.5fr 1.25fr 105px 78px 18px}
+@media(max-width:740px){.reel>button{display:none}#board.sheet .head{display:none}#board.sheet summary .amount{justify-self:end}#board.sheet summary small{text-align:right}#board.sheet summary strong{padding-right:15px}#board.sheet summary{min-height:78px}}@media(min-width:741px) and (max-width:975px){#board.sheet summary,#board.sheet .head{grid-template-columns:80px 1.6fr 1.35fr 76px 64px 12px;gap:8px;padding:10px}#board.sheet summary b{font-size:12px}}
+</style></head><body>
 <nav><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#c1f876"/><path d="M5 21L12 10H18L11 21ZM14 21L21 10H27L20 21Z" fill="#152013"/></svg>Sidecall<span id="stamp" class="right"></span><button id="refresh">Refresh</button></nav>
-<main><div class="tabs"><button data-view="cards">Picks</button><button data-view="lineup">Game board</button><button data-view="records">Records</button></div><h1 id="title">What people are picking</h1><p id="lede"></p><section id="upcoming"><div id="tape" aria-label="Upcoming selections"></div>
+<main><div class="tabs"><button data-view="cards">Picks</button><button data-view="lineup">Game board</button><button data-view="records">Records</button></div><h1 id="title">What people are picking</h1><p id="lede"></p><section id="upcoming"><div class="reel"><button id="prev" aria-label="Earlier selections">‹</button><div id="tape" aria-label="Upcoming selections"></div><button id="next" aria-label="Later selections">›</button></div>
 <div class="controls" aria-label="Time and filters"><button data-h="3">3 hrs</button><button data-h="6">6 hrs</button><button data-h="12">12 hrs</button><button data-h="24" aria-pressed="true">24 hrs</button><select id="league" class="right" aria-label="League"><option value="">All leagues</option></select><select id="type" aria-label="Market"></select><select id="site" aria-label="Publication"></select><select id="order" aria-label="Sort"><option value="votes">Most support</option><option value="time">Soonest first</option></select></div>
 <p id="note" role="status"></p><div id="count" aria-live="polite"></div><section id="board">Checking the board…</section>
 </section><section id="ledger" hidden><div id="filters"><select id="groupby" aria-label="Group records"><option value="writer">By picker</option><option value="site">By publication</option></select><select id="period" aria-label="Period"><option value="">All time</option><option value="7">Last 7 days</option><option value="14">Last 14 days</option><option value="30">Last 30 days</option></select><select id="sport" aria-label="League"></select><select id="market" aria-label="Market"></select><select id="ranking" aria-label="Rank by"><option value="volume">Most graded</option><option value="rate">Win percentage</option></select></div><p id="since"></p><div id="scores" class="sheet"></div>
@@ -68,7 +70,7 @@ function render(){
  document.querySelectorAll('[data-h]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.h===hours)))
  $('count').textContent=rows.length+' selections · '+new Set(rows.map(c=>c.id||c.teams.join())).size+' games · Next '+hours+' hours'
  $('note').textContent=data.snapshot?'Dated snapshot · '+date(data.updated):now-data.updated>5400000?'Last update was over 90 minutes ago. Check start times at the source.':''
- const tape=$('tape'),pos=tape.scrollLeft
+ const tape=$('tape'),pos=tape.scrollLeft;tape.parentElement.hidden=!rows.length
  tape.replaceChildren()
  if(!rows.length){
  const box=el(board,'div','','empty')
@@ -79,7 +81,7 @@ function render(){
  }
  if(mode==='lineup'){
  const header=el(board,'div','','head')
- for(const title of ['Start','Matchup','Selection','Market','Backers',''])el(header,'span',title)
+ for(const title of ['League','Matchup','Selection','Market','Backers',''])el(header,'span',title)
  }
  let last='',targets=new Map()
  for(const c of rows){
@@ -116,7 +118,7 @@ function render(){
  for(const c of [...rows].sort(byTime)){
  const b=el(tape,'button')
  el(b,'span',until(c.start)+' · '+c.league+' / '+market(c))
- b.append(label(c));b.onclick=()=>{const [card,d]=targets.get(c);d.open=true;card.scrollIntoView({block:'center'});d.querySelector('summary').focus({preventScroll:true})}
+ b.append(label(c)+(c.kind==='Total'?' · '+c.teams.join(' vs '):''));b.onclick=()=>{const [card,d]=targets.get(c);d.open=true;card.scrollIntoView({block:'center'});d.querySelector('summary').focus({preventScroll:true})}
  }
  tape.scrollLeft=pos
 }
@@ -161,10 +163,11 @@ function records(){
 }
 function view(v){
  mode=v
+ if(location.hash!==(v==='cards'?'':'#'+v))window.history.replaceState(null,'',v==='cards'?location.pathname:'#'+v)
  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)))
  $('upcoming').hidden=v==='records';$('ledger').hidden=v!=='records';$('order').hidden=v!=='cards'
  $('title').textContent={cards:'What people are picking',lineup:'Game-time board',records:'Record book'}[v]
- $('lede').textContent={cards:'Tap a selection in the ticker to jump to its sources. Times are local to you.',lineup:'Every selection in start order. Open a row for the reasoning and sources.',records:'First observed lines, graded against final scores. Open a row to see every result.'}[v]
+ $('lede').textContent={cards:'Tap a pick in the ticker to jump to its sources. Times are local to you.',lineup:'Every selection in start order. Open a row for the explanation and sources.',records:'First observed lines, graded against final scores. Open a row to see every result.'}[v]
  if(v==='records')records();else render()
 }
 async function update(){
@@ -194,10 +197,12 @@ async function update(){
 document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{hours=+b.dataset.h;render()})
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>view(b.dataset.view))
 document.querySelectorAll('select').forEach(s=>s.onchange=()=>mode==='records'?records():render())
+$('prev').onclick=()=>$('tape').scrollBy({left:-Math.max(240,$('tape').clientWidth*.8),behavior:'smooth'})
+$('next').onclick=()=>$('tape').scrollBy({left:Math.max(240,$('tape').clientWidth*.8),behavior:'smooth'})
 $('refresh').onclick=update
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()})
 setInterval(()=>{if(!document.hidden)update()},300000)
-setInterval(()=>{if(data&&!document.hidden&&mode!=='records')render()},60000)
+setInterval(()=>{if(data&&!document.hidden&&mode!=='records'&&!$('board').contains(document.activeElement)&&!$('tape').contains(document.activeElement))render()},60000)
 view(location.hash==='#records'?'records':location.hash==='#lineup'?'lineup':'cards')
 update()
 </script></body></html>
