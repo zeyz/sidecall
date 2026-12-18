@@ -37,7 +37,7 @@ def schedule(league):
             team=t['team']
             aliases={clean(team[k]) for k in ('location','name','displayName','shortDisplayName','abbreviation') if team.get(k)}
             teams.append((team['displayName'],{a for a in aliases if len(a)>=3}))
-        if len(teams)==2:games.append(dict(league=league,teams=teams,start=int(start*1000),id=e['id']))
+        if len(teams)==2:games.append(dict(league=league,teams=teams,codes=[x['team'].get('abbreviation') for x in sorted(c['competitors'],key=lambda x:x['homeAway'])],start=int(start*1000),id=e['id']))
     print(league,len(games),"eligible")
     return games
 
@@ -153,12 +153,12 @@ def aggregate(rows):
     for (gid,kind,writer),(name,line,source,url,g) in votes.items():
         if not g:continue
         key=(gid,kind,name,line)
-        card=cards.setdefault(key,dict(start=g['start'],league=g['league'],teams=[t[0] for t in g['teams']],kind=kind,name=name,line=line,sources=[]))
+        card=cards.setdefault(key,dict(id=g['id'],start=g['start'],league=g['league'],teams=[t[0] for t in g['teams']],kind=kind,name=name,line=line,sources=[]))
         card['sources'].append([source,url,writer.title()])
     return list(cards.values())
 if __name__=='__main__':
     games=[];rows=[];status={}
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(7) as pool:
         jobs={k:pool.submit(schedule,k) for k in leagues}
         for league,job in jobs.items():
             try:games.extend(job.result())
