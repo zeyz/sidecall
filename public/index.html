@@ -19,7 +19,7 @@ let data,hours=24
 const date=t=>new Date(t).toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'})
 function explain(c){
  if(c.kind==='Winner')return 'This pick wins if '+c.name+' wins the game.'
- const n=parseFloat(c.line.split(' ').pop()),push=Number.isInteger(n)?' An exact tie on the line is usually a refund.':''
+ const n=parseFloat(c.line.split(' ').pop()),push=Number.isInteger(n)?' Landing exactly on the line usually means a refund.':''
  if(c.kind==='Total')return 'Both teams combined need to score '+(c.line.startsWith('Over')?'more':'less')+' than '+n+'.'+push
  const unit=c.league==='NHL'?'goal':c.league==='MLB'?'run':/League|Serie A|Ligue 1|La Liga|Bundesliga|MLS/.test(c.league)?'goal':'point'
  const k=n<0?Math.floor(-n)+1:Math.ceil(n)-1
@@ -52,6 +52,7 @@ function render(){
  el(card,'p',c.teams.join(' vs '),'muted')
  el(card,'h2',c.kind==='Winner'?c.name+' to win':c.kind==='Total'?c.line+' combined':c.name+' '+c.line)
  el(card,'p',explain(c))
+ if(c.previous)el(card,'p','Earlier snapshot · '+date(c.previous),'muted')
  const details=el(card,'details'),n=c.sources.length
  details.dataset.key=JSON.stringify([c.teams,c.start,c.name,c.line]);details.open=opened.has(details.dataset.key)
  el(details,'summary',n===1?'1 pick from '+c.sources[0][0]:n+' people picked this')
@@ -85,6 +86,6 @@ $('league').onchange=$('order').onchange=render
 $('refresh').onclick=update
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()})
 setInterval(()=>{if(!document.hidden)update()},300000)
-setInterval(()=>{if(data&&data.cards.some(c=>c.start<=Date.now())){data.cards=data.cards.filter(c=>c.start>Date.now());render()}},15000)
+setInterval(()=>{if(data){data.cards=data.cards.filter(c=>c.start>Date.now());render()}},15000)
 update()
 </script></body></html>

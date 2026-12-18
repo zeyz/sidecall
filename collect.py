@@ -20,8 +20,13 @@ def schedule(league):
     dates=day.strftime('%Y%m%d')+'-'+(day+dt.timedelta(days=1)).strftime('%Y%m%d')
     url='https://site.api.espn.com/apis/site/v2/sports/'+leagues[league]+'/scoreboard'
     games=[]
-    try: events=json.loads(get(url+'?dates='+dates+'&limit=200'))['events']
-    except Exception: events=json.loads(get(url))['events']
+    events=[]
+    for date in dates.split('-'):
+        try: events.extend(json.loads(get(url+'?dates='+date))['events'])
+        except Exception as e: print(league,date,str(e))
+    if not events:events=json.loads(get(url))['events']
+    events=list({e['id']:e for e in events}.values())
+    if events:print(league,len(events),events[0]['date'],events[0]['status']['type']['state'],events[0]['competitions'][0].get('timeValid'))
     for e in events:
         start=dt.datetime.fromisoformat(e['date'].replace('Z','+00:00')).timestamp()
         if not now<start<=now+86400 or e['status']['type']['state']!='pre':continue
@@ -33,6 +38,7 @@ def schedule(league):
             aliases={clean(team[k]) for k in ('location','name','displayName','shortDisplayName','abbreviation') if team.get(k)}
             teams.append((team['displayName'],{a for a in aliases if len(a)>=3}))
         if len(teams)==2:games.append(dict(league=league,teams=teams,start=int(start*1000),id=e['id']))
+    print(league,len(games),"eligible")
     return games
 
 class Page(HTMLParser):
@@ -159,6 +165,15 @@ if __name__=='__main__':
     cards=aggregate(rows)
     print(len(games),'scheduled games',status,len(cards),'unique picks')
     dest=Path('public/board.json')
+    if cards and dest.exists():
+        prior=json.loads(dest.read_text())
+        recent=prior['updated']>(now-3*3600)*1000 or prior.get('snapshot')
+        if recent:
+            covered={c['league'] for c in cards}
+            for old in prior['cards']:
+                if old['league'] not in covered and old['start']>now*1000:
+                    old.setdefault('previous',prior['updated'])
+                    if prior.get('snapshot') or old['previous']>(now-3*3600)*1000:cards.append(old)
     if not cards and dest.exists() and any(c['start']>now*1000 for c in json.loads(dest.read_text())['cards']):
         print('Keeping the last available snapshot')
     else:dest.write_text(json.dumps(dict(updated=int(now*1000),status=status,cards=cards,scheduled=len(games))))
