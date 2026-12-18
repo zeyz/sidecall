@@ -9,9 +9,9 @@
 <div class="controls" aria-label="Time and filters"><button data-h="3">3 hrs</button><button data-h="6">6 hrs</button><button data-h="12">12 hrs</button><button data-h="24" aria-pressed="true">24 hrs</button><select id="league" class="right" aria-label="League"><option value="">All leagues</option></select><select id="order" aria-label="Sort"><option value="votes">Most support</option><option value="time">Soonest first</option></select></div>
 <p id="note" role="status"></p><div id="count" aria-live="polite"></div><section id="board">Checking the board…</section>
 <details id="how"><summary>Where do these picks come from?</summary>
-<p>Sidecall looks for explicit winner, spread and game total picks from sports writers and the r/sportsbook Pick of the Day thread. ESPN schedules supply game times. Some feeds may be unavailable or miss picks.</p>
+<p>Sidecall looks for explicit winner, spread and game total picks from published sports columns. ESPN schedules supply game times. Some feeds may be unavailable or miss picks.</p>
 <p>Each author counts once per game and type of pick. Different lines stay separate. The count shows how many people we found making that exact pick. It doesn’t measure the chance of winning. Check the original source and the rules where you play.</p>
-<p id="feeds"></p><a href="https://www.reddit.com/r/sportsbook/search/?q=pick%20of%20the%20day&amp;sort=new" target="_blank" rel="noopener">Read r/sportsbook ↗</a></details>
+<p id="feeds"></p></details>
 <footer>Sidecall collects opinions. It doesn’t place bets or recommend a wager.</footer></main>
 <script>
 const $=id=>document.getElementById(id)
@@ -56,9 +56,9 @@ function render(){
  const details=el(card,'details'),n=c.sources.length
  details.dataset.key=JSON.stringify([c.teams,c.start,c.name,c.line]);details.open=opened.has(details.dataset.key)
  el(details,'summary',n===1?'1 pick from '+c.sources[0][0]:n+' people picked this')
- for(const [source,url] of c.sources){
- if(!/^https:\/\/(www\.reddit\.com|pickdawgz\.com|sportschatplace\.com)\//.test(url))continue
- const a=el(details,'a',source+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer'
+ for(const [source,url,writer] of c.sources){
+ if(!/^https:\/\/(www\.docsports\.com|statsalt\.com|pickdawgz\.com|sportschatplace\.com)\//.test(url))continue
+ const a=el(details,'a',(writer?writer+' · ':'')+source+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer'
  }
  }
 }
@@ -86,6 +86,6 @@ $('league').onchange=$('order').onchange=render
 $('refresh').onclick=update
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()})
 setInterval(()=>{if(!document.hidden)update()},300000)
-setInterval(()=>{if(data){data.cards=data.cards.filter(c=>c.start>Date.now());render()}},15000)
+setInterval(()=>{if(data&&data.cards.some(c=>c.start<=Date.now())){data.cards=data.cards.filter(c=>c.start>Date.now());render()}},15000)
 update()
 </script></body></html>

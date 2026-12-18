@@ -81,12 +81,15 @@ def match(games,context,line,article=False):
                     matches.append((game,'Spread',name,spread[1].replace(' ','')));break
     if len(matches)==1:return matches[0]
 
-hosts={'Sports Chat Place':'sportschatplace.com','PickDawgz':'pickdawgz.com'}
+hosts={'Sports Chat Place':'sportschatplace.com','PickDawgz':'pickdawgz.com',"Doc's Sports":'www.docsports.com','StatSalt':'statsalt.com'}
 def index(source):
     site='https://'+hosts[source]+'/'
     links=set()
-    for section in ['','nba-picks/','nfl-picks/','nhl-picks/','mlb-picks/','college-basketball-picks/','college-football-picks/','wnba-picks/','soccer-picks/']:
-        if section and not any(section.replace('-picks/','').replace('-',' ') in g['league'].lower() or (section=='soccer-picks/' and leagues[g['league']].startswith('soccer')) for g in games):continue
+    sections=['','nba-picks/','nfl-picks/','nhl-picks/','mlb-picks/','college-basketball-picks/','college-football-picks/','wnba-picks/','soccer-picks/']
+    if source=="Doc's Sports":sections=['free-picks/'+k+'/' for k,v in [('nhl-hockey','NHL'),('mlb','MLB'),('nfl','NFL'),('college-football','College football')] if any(g['league']==v for g in games)]
+    if source=='StatSalt':sections=['free-picks/']
+    for section in sections:
+        if section and not section.startswith('free-picks/') and not any(section.replace('-picks/','').replace('-',' ') in g['league'].lower() or (section=='soccer-picks/' and leagues[g['league']].startswith('soccer')) for g in games):continue
         try:page=Page(get(site+section))
         except Exception as e:
             print(source,section,str(e));continue
@@ -97,13 +100,25 @@ def index(source):
             context=clean(urlparse(url).path)
             for game in games:
                 date=dt.datetime.fromtimestamp(game['start']/1000,ET)
-                if not re.search(r'(?<!\d)0?%d-0?%d-(?:%s|%s)(?!\d)'%(date.month,date.day,date.strftime('%Y'),date.strftime('%y')),url):continue
+                if not re.search(r'(?<!\d)0?%d-0?%d-(?:%s|%s)(?!\d)'%(date.month,date.day,date.strftime('%Y'),date.strftime('%y')),url) and not re.search(date.strftime('%B').lower()+r'-0?'+str(date.day)+'-'+str(date.year)+r'(?!\d)',url):continue
                 if all(any(has(context,a) for a in aliases) for _,aliases in game['teams']):links.add(url)
         time.sleep(.35)
     print(source,len(links),'matching links')
     return sorted(links)[:42]
 def article(source,url):
     body=''.join(Page(get(url)).text)
+    if source in ("Doc's Sports","StatSalt"):
+        by=re.search(r"(?im)^\s*by:?\s+([A-Za-z .’'-]{3,48}?)\s+(?:Published|-\s*\d+/|\d+/)",body)
+        if not by:return
+        for m in re.finditer(r"(?im)^[ \t]*(?:[^\n:]{1,45}['’]s\s+)?(?:spread pick|total pick|prediction|pick|best bet)\s*:\s*(?:take\s+)?([^\n]{2,90})",body):
+            line=m[1].strip()
+            if source=="Doc's Sports" and ('/nhl-hockey/' in url or '/mlb/' in url):
+                line=re.sub(r'\s*\([+-]\d{3,4}\)$',' ML',line)
+            line=re.sub(r'\s*\([+-]\d{3,4}\)$','',line)
+            if not re.search(r'([+-]\d|\b(?:over|under|ml|moneyline|to win)\b)',line,re.I):continue
+            result=match(games,urlparse(url).path,line,True)
+            if result:return (*result,source,url,clean(by[1]))
+        return
     for m in re.finditer(r"(?im)^[ \t]*([^\n:]{1,55}?)['’]s\s+(?:free\s+)?pick\s*:\s*([^\n]{1,110})",body):
         result=match(games,urlparse(url).path,m[2],True)
         if result:return (*result,source,url,clean(m[1]))
@@ -116,38 +131,19 @@ def publish(source):
         except Exception as e:print(source,str(e))
         time.sleep(.65)
     return output
-def reddit():
-    root='https://www.reddit.com'
-    threads=json.loads(get(root+'/r/sportsbook/new.json?limit=100&raw_json=1'))['data']['children']
-    rows=[]
-    for post in [t['data'] for t in threads if 'pick of the day' in t['data']['title'].lower()][:2]:
-        if now-post['created_utc']>40*3600:continue
-        time.sleep(2)
-        comments=json.loads(get(root+post['permalink'].rstrip('/')+'.json?limit=300&sort=top&raw_json=1'))[1]['data']['children']
-        for c in comments:
-            d=c['data']
-            if not d.get('body') or d.get('author') in (None,'[deleted]','AutoModerator') or now-d['created_utc']>86400:continue
-            for text in d['body'].splitlines():
-                m=re.match(r"(?i)^[\s*#]*(?:potd|today['’]?s pick|pick of the day|pick)\s*[:\-–]\s*(.+)",text.replace('*',''))
-                if not m:continue
-                result=match(games,d['body'],m[1])
-                if result and d['permalink'].startswith('/r/sportsbook/'):
-                    rows.append((*result,'r/sportsbook',root+d['permalink'],'reddit/'+d['author']))
-                    break
-    return rows
 def aggregate(rows):
     votes={}
     for g,kind,name,line,source,url,who in rows:
         key=(g['id'],kind,who)
         pick=(name,line)
         if key in votes and votes[key][:2]!=pick:votes[key]=(None,None,None,None,None)
-        else:votes[key]=(name,line,source,url,g)
+        elif key not in votes:votes[key]=(name,line,source,url,g)
     cards={}
-    for (gid,kind,_),(name,line,source,url,g) in votes.items():
+    for (gid,kind,writer),(name,line,source,url,g) in votes.items():
         if not g:continue
         key=(gid,kind,name,line)
         card=cards.setdefault(key,dict(start=g['start'],league=g['league'],teams=[t[0] for t in g['teams']],kind=kind,name=name,line=line,sources=[]))
-        card['sources'].append([source,url])
+        card['sources'].append([source,url,writer.title()])
     return list(cards.values())
 if __name__=='__main__':
     games=[];rows=[];status={}
@@ -157,7 +153,6 @@ if __name__=='__main__':
             try:games.extend(job.result())
             except Exception as e:print(league,str(e))
         feeds={s:pool.submit(publish,s) for s in hosts}
-        feeds['r/sportsbook']=pool.submit(reddit)
         for source,job in feeds.items():
             try:
                 found=job.result();status[source]=len(found);rows.extend(found)

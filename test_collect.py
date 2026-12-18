@@ -17,3 +17,12 @@ class Board(unittest.TestCase):
         self.assertEqual(c.match(c.games,'','Magic ML')[1],'Winner')
         self.assertEqual(c.match(c.games,'Nets vs Magic','Over 220.5')[1],'Total')
         self.assertIsNone(c.match(c.games*2,'','Magic ML'))
+
+    def test_public_writers(self):
+        url='https://www.docsports.com/free-picks/nhl-hockey/2026/magic-vs-nets-prediction-12-18-2026.html'
+        with patch.object(c,'get',return_value="<p>by Tony Sink - 12/17/2026</p><p>Tony's Pick: Take Orlando (-115)</p>"):
+            row=c.article("Doc's Sports",url)
+            self.assertEqual(row[1:4],('Winner','Orlando Magic',''))
+            self.assertEqual(c.aggregate([row,(*row[:4],'Other',url,row[-1])])[0]['sources'],[["Doc's Sports",url,'Tony Sink']])
+        with patch.object(c,'get',return_value="<p>by Tony Sink - 12/17/2026</p><p>Tony's Pick: Take Orlando</p>"):
+            self.assertIsNone(c.article("Doc's Sports",url))

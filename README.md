@@ -6,4 +6,4 @@ For GitHub Pages, use Settings → Pages → GitHub Actions as the source. Push 
 
 For development, use Python 3.11+ on Linux with timezone data. Run python3 -m unittest, python3 collect.py, then python3 -m http.server 8000 --directory public. Open http://localhost:8000.
 
-The collector matches ESPN schedules to dated articles with explicit picks and labeled r/sportsbook picks. Reddit or other sources can deny access. League coverage and parsing are incomplete. Counts indicate distinct matched authors per exact line, never win probability. A dated starting snapshot is included. The browser removes games at their scheduled start. No account credentials are required.
+The collector matches ESPN schedules to dated articles with explicit picks. Sources can deny access. League coverage and parsing are incomplete. Counts indicate distinct matched authors per exact line, never win probability. A dated starting snapshot is included. The browser removes games at their scheduled start. No account credentials are required.
