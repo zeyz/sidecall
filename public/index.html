@@ -1,23 +1,30 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111815"><title>Sidecall • Community picks</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111815"><title>Sidecall • Sports picks and results</title>
 <style>
 *{box-sizing:border-box}body{--ink:#f4f8f4;--green:#c1f876;--dim:#acbbb2;--line:#324039;background:#101613;color:var(--ink);margin:0;font:16px/1.5 system-ui,sans-serif}main,nav{width:min(960px,92%);margin:auto}nav,.row,summary,.controls,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{height:76px;border-bottom:1px solid var(--line);font-weight:750;font-size:23px;letter-spacing:-1px}svg{flex:none}.right{margin-left:auto}button,select,a{font:inherit;cursor:pointer;color:inherit}button,select{background:#1b241f;padding:10px 15px;border-radius:12px;border:1px solid var(--line);font-size:15px;min-height:44px}button:hover,select:hover,summary:hover{border-color:var(--green);color:var(--green)}button[aria-pressed=true]{background:var(--green);color:#16230c;font-weight:700}h1{font-size:clamp(34px,6vw,54px);line-height:1.1;letter-spacing:-.055em;margin:34px 0 8px}p{margin:5px 0;color:var(--dim)}.controls{margin:25px 0 18px;gap:6px}#stamp,footer,.muted{font-size:14px;letter-spacing:0;color:var(--dim);font-weight:400}#note{color:#f3cf8c;font-size:14px}#board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:15px;margin:14px 0 28px;align-items:start}article,.empty{background:#19221d;border:1px solid var(--line);padding:21px;border-radius:19px;overflow-wrap:anywhere}small{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}h2{font-size:24px;line-height:1.2;letter-spacing:-.04em;margin:19px 0 4px}details{border-top:1px solid var(--line);padding-top:14px;margin-top:18px}summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600}summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto;font-size:19px;color:var(--green)}details[open] summary:after{content:'−'}a{color:var(--green);text-underline-offset:3px}details a{display:block;padding:10px 0}footer{margin:24px 0 50px}#count{font-size:14px;color:var(--dim)}.empty{grid-column:1/-1;padding:32px}.empty h2{margin:0 0 10px}.empty button{margin-top:16px}#how p{font-size:15px;margin:12px 0}time{font-size:14px;color:#dae6dc}button:disabled{opacity:.6}
 @media(max-width:620px){nav{height:65px;font-size:20px;gap:6px}#stamp{font-size:11px;max-width:106px;text-align:right}h1{margin-top:25px}.controls{display:grid;grid-template-columns:repeat(4,1fr)}.controls select{grid-column:span 2;width:100%;min-width:0;margin:0}button,select{font-size:14px;padding:9px 7px}article{padding:18px}#board{gap:12px}h2{font-size:22px}#refresh{padding:8px 11px}}
-</style></head><body>
+main,nav{width:min(1160px,94%)}[hidden]{display:none!important}#board{grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}h1{font-size:clamp(30px,5vw,48px);margin-top:25px}.tabs{display:flex;gap:20px;border-bottom:1px solid var(--line);margin-top:14px}.tabs button{font-weight:650;background:none;color:var(--dim);border:none;border-radius:0;border-bottom:3px solid transparent;padding:11px 2px}.tabs button[aria-pressed=true]{color:var(--green);border-color:var(--green);background:none}.controls{margin:16px 0}.controls select{max-width:200px}#tape{display:flex;overflow:auto;scrollbar-width:thin;scrollbar-color:#435649 transparent;background:#0b100e;border:1px solid var(--line);border-radius:12px;margin-top:16px}#tape button{text-align:left;flex:none;border:0;border-right:1px solid var(--line);background:none;border-radius:0;padding:10px 16px}#tape span{display:block;font:600 12px monospace;color:#e8c18a;letter-spacing:.04em;margin-bottom:4px}
+.sheet{margin:12px 0 28px;border:1px solid var(--line);border-radius:13px;background:#121a16;overflow:clip}.sheet details{padding:0;margin:0}.sheet summary,.head{display:grid;grid-template-columns:110px 1.5fr 1.25fr 105px 78px 18px;gap:12px;align-items:center;padding:11px 16px;font-size:14px}.head{background:#25322a;font:600 11px/1.5 monospace;letter-spacing:.07em;text-transform:uppercase;color:#bdcbbf;position:sticky;top:0;z-index:1}.sheet summary:hover,.sheet details[open]{background:#1d2a21}.sheet details:nth-child(odd):not([open]){background:#16201b}.sheet summary b{font:600 13px/1.4 monospace;color:#f0c989}.sheet summary strong{color:var(--green)}.sheet .subrow{padding:10px 16px 16px;background:#0f1713;overflow-wrap:anywhere}.subrow a{font-size:14px;padding:5px 0}.sheet small{font:12px monospace;color:#b1c6b6}.sheet .muted{font-size:13px}.sheet summary>*{min-width:0;overflow-wrap:anywhere}.sheet details{scroll-margin-top:44px}.group{font:600 12px monospace;color:#f0c989;padding:9px 16px;background:#25251d;letter-spacing:.05em}#scores summary,#scores .head{grid-template-columns:2fr repeat(4,1fr) 18px}#scores .score{font:600 15px monospace}#scores .subrow>div{padding:10px 0;border-top:1px solid var(--line);font-size:14px}.W{color:var(--green)}.L{color:#ffa393}.P{color:#f0c989}#filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}#filters select{max-width:100%}.badge{padding:2px 7px;background:#27392d;border-radius:5px;font:600 12px monospace;color:var(--green)}#sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:7px;margin:14px 0}#sources div{background:#19241e;padding:10px;border-radius:8px;font-size:14px}#sources b{float:right;color:var(--green)}.hint{font-size:14px}.sheet summary:after{justify-self:end}
+@media(max-width:740px){.tabs{gap:16px}.tabs button{font-size:14px}#tape button{font-size:13px}.sheet summary,.head{grid-template-columns:1fr 64px 20px;gap:3px 5px;padding:9px 10px}.sheet summary b{grid-area:1/1;font-size:12px}.sheet summary .matchup{grid-area:3/1/4/4;font-size:12px;color:var(--dim)}.sheet summary strong{grid-area:2/1/3/3;font-size:15px}.sheet summary small{grid-area:1/2;font-size:11px}.sheet summary .amount{grid-area:2/3}.sheet summary:after{grid-area:1/3}.head:not(#scores .head){display:none}.sheet details{scroll-margin-top:6px}#scores summary,#scores .head{grid-template-columns:minmax(0,1.6fr) 1.1fr .75fr .8fr 16px;gap:5px;padding:10px 7px}#scores .head{font-size:10px}#scores summary:after{grid-area:auto}#scores .score{font-size:12px}#scores .volume{display:none}#scores summary{font-size:13px}#filters select{flex:1;min-width:42%}.controls{display:grid;grid-template-columns:repeat(4,1fr)}.controls select{grid-column:span 2;width:100%;max-width:100%;margin:0}.group{padding:8px 10px}.sheet .subrow{padding:9px 11px}nav{gap:6px}#stamp{max-width:103px}#tape{margin-top:12px}}</style></head><body>
 <nav><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#c1f876"/><path d="M5 21L12 10H18L11 21ZM14 21L21 10H27L20 21Z" fill="#152013"/></svg>Sidecall<span id="stamp" class="right"></span><button id="refresh">Refresh</button></nav>
-<main><h1>What people are picking</h1><p>See who’s backing each pick and what it means. Times are local to you.</p>
-<div class="controls" aria-label="Time and filters"><button data-h="3">3 hrs</button><button data-h="6">6 hrs</button><button data-h="12">12 hrs</button><button data-h="24" aria-pressed="true">24 hrs</button><select id="league" class="right" aria-label="League"><option value="">All leagues</option></select><select id="order" aria-label="Sort"><option value="votes">Most support</option><option value="time">Soonest first</option></select></div>
+<main><div class="tabs"><button data-view="cards">Picks</button><button data-view="lineup">Game board</button><button data-view="records">Records</button></div><h1 id="title">What people are picking</h1><p id="lede"></p><section id="upcoming"><div id="tape" aria-label="Upcoming selections"></div>
+<div class="controls" aria-label="Time and filters"><button data-h="3">3 hrs</button><button data-h="6">6 hrs</button><button data-h="12">12 hrs</button><button data-h="24" aria-pressed="true">24 hrs</button><select id="league" class="right" aria-label="League"><option value="">All leagues</option></select><select id="type" aria-label="Market"></select><select id="site" aria-label="Publication"></select><select id="order" aria-label="Sort"><option value="votes">Most support</option><option value="time">Soonest first</option></select></div>
 <p id="note" role="status"></p><div id="count" aria-live="polite"></div><section id="board">Checking the board…</section>
+</section><section id="ledger" hidden><div id="filters"><select id="groupby" aria-label="Group records"><option value="writer">By picker</option><option value="site">By publication</option></select><select id="period" aria-label="Period"><option value="">All time</option><option value="7">Last 7 days</option><option value="14">Last 14 days</option><option value="30">Last 30 days</option></select><select id="sport" aria-label="League"></select><select id="market" aria-label="Market"></select><select id="ranking" aria-label="Rank by"><option value="volume">Most graded</option><option value="rate">Win percentage</option></select></div><p id="since"></p><div id="scores" class="sheet"></div>
+<p class="hint">W–L–P means wins, losses and pushes. Win percentage excludes pushes, pending and void results. Check the sample size. A winning percentage alone can’t tell you whether a bet was profitable.</p>
+<details><summary>How records are graded</summary><p>The first pick recorded before kickoff counts once per picker, event and market. Publication totals count those same picks under the credited outlet. A later change on the live board won’t change the original line. Final scores come from ESPN. Exact spread or total ties are pushes. Postponements, cancellations and games still unresolved after seven days are void. Records start here, with no retroactive wins or losses.</p></details></section>
 <details id="how"><summary>Where do these picks come from?</summary>
 <p>Sidecall looks for explicit winner, spread and game total picks from published sports columns. ESPN schedules supply game times. Some feeds may be unavailable or miss picks.</p>
 <p>Each author counts once per game and type of pick. Different lines stay separate. The count shows how many people we found making that exact pick. It doesn’t measure the chance of winning. Check the original source and the rules where you play.</p>
-<p id="feeds"></p></details>
+<p>Model forecasts use ESPN or Dimers win probabilities above 50%. Score picks reflect the outcome of a writer’s predicted score. These are listed separately from explicit winner bets. Use the market filter to isolate them.</p><p>Matches before duplicate removal in the latest collection. Zero means no selections matched, which can also happen if a page changes or a site is unreachable.</p><div id="sources"></div></details>
 <footer>Sidecall collects opinions. It doesn’t place bets or recommend a wager.</footer></main>
 <script>
 const $=id=>document.getElementById(id)
 let data,hours=24
 const date=t=>new Date(t).toLocaleString(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'})
 function explain(c){
+ if(c.kind==='Forecast')return 'The model gives this team more than a 50% chance to win. This is a forecast, not a published bet.'
+ if(c.kind==='Prediction')return c.name==='Draw'?'The writer predicts a draw.':'The writer’s predicted final score favors this team.'
  if(c.kind==='Winner')return 'This pick wins if '+c.name+' wins the game.'
  const n=parseFloat(c.line.split(' ').pop()),push=Number.isInteger(n)?' Landing exactly on the line usually means a refund.':''
  if(c.kind==='Total')return 'Both teams combined need to score '+(c.line.startsWith('Over')?'more':'less')+' than '+n+'.'+push
@@ -29,63 +36,168 @@ function explain(c){
 function el(parent,tag,content,cls){
  const item=document.createElement(tag);item.textContent=content||'';if(cls)item.className=cls;parent.append(item);return item
 }
+let mode='cards',book=[],loaded=false
+const label=c=>c.kind==='Winner'?c.name+' to win':c.kind==='Total'?c.line+' combined':c.kind==='Spread'?c.name+' '+c.line:c.name
+const market=c=>c.kind==='Forecast'?'Model':c.kind==='Prediction'?'Score pick':c.kind
+const options=(id,items,first)=>{
+ const old=$(id).value
+ $(id).replaceChildren(new Option(first,''))
+ for(const v of [...new Set(items)].sort())$(id).add(new Option(v,v))
+ if([...$(id).options].some(o=>o.value===old))$(id).value=old
+}
+const anchor=(box,link,title)=>{
+ if(!/^https:\/\/[a-z0-9.-]+\//i.test(link))return
+ const a=el(box,'a',title+' ↗');a.href=link;a.target='_blank';a.rel='noopener noreferrer'
+}
+function refs(box,c){
+ for(const [site,url,writer] of c.sources){
+ const record=book.filter(x=>x.writer===writer&&x.kind===c.kind)
+ const w=record.filter(x=>x.result==='W').length,l=record.filter(x=>x.result==='L').length
+ anchor(box,url,(writer?writer+' · ':'')+site+(w+l?' · '+w+'–'+l+' in '+market(c):''))
+ }
+}
 function render(){
  if(!data)return
  const now=Date.now(),within=data.cards.filter(c=>c.start>now&&c.start<=now+86400000)
- const rows=within.filter(c=>c.start<=now+hours*3600000&&(!$('league').value||c.league===$('league').value))
- rows.sort((a,b)=>($('order').value==='votes'?b.sources.length-a.sources.length:0)||a.start-b.start)
+ const rows=within.filter(c=>c.start<=now+hours*3600000&&(!$('league').value||c.league===$('league').value)&&(!$('type').value||market(c)===$('type').value)&&(!$('site').value||c.sources.some(s=>s[0]===$('site').value)))
+ const byTime=(a,b)=>a.start-b.start||a.teams.join().localeCompare(b.teams.join())||a.kind.localeCompare(b.kind)
+ rows.sort((a,b)=>(mode==='cards'&&$('order').value==='votes'?b.sources.length-a.sources.length:0)||byTime(a,b))
  const board=$('board'),opened=new Set([...board.querySelectorAll('details[open]')].map(e=>e.dataset.key))
  board.replaceChildren()
+ board.className=mode==='lineup'?'sheet':''
  document.querySelectorAll('[data-h]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.h===hours)))
- $('count').textContent=rows.length+' '+(rows.length===1?'pick':'picks')+' in the next '+hours+' hours'
- $('note').textContent=data.snapshot?'Dated snapshot • '+date(data.updated)+'. Scheduled updates haven’t populated this board yet.':now-data.updated>5400000?'Last update was over 90 minutes ago. Check start times at the source.':''
+ $('count').textContent=rows.length+' selections · '+new Set(rows.map(c=>c.id||c.teams.join())).size+' games · Next '+hours+' hours'
+ $('note').textContent=data.snapshot?'Dated snapshot · '+date(data.updated):now-data.updated>5400000?'Last update was over 90 minutes ago. Check start times at the source.':''
+ const tape=$('tape'),pos=tape.scrollLeft
+ tape.replaceChildren()
  if(!rows.length){
  const box=el(board,'div','','empty')
  el(box,'h2','No matching picks yet')
- el(box,'p',within.length?'Try all leagues over the next 24 hours.':'No upcoming picks were verified in this update. Check back later or visit the sources below.')
- if(within.length)el(box,'button','Show all upcoming picks').onclick=()=>{hours=24;$('league').value='';render()}
+ el(box,'p',within.length?'Try all leagues over the next 24 hours.':'No upcoming picks were matched in this update.')
+ if(within.length)el(box,'button','Show all upcoming picks').onclick=()=>{hours=24;for(const id of ['league','type','site'])$(id).value='';render()}
+ return
  }
+ if(mode==='lineup'){
+ const header=el(board,'div','','head')
+ for(const title of ['Start','Matchup','Selection','Market','Backers',''])el(header,'span',title)
+ }
+ let last='',targets=new Map()
  for(const c of rows){
- const card=el(board,'article'),head=el(card,'div','','row')
- el(head,'small',c.league+' · '+c.kind)
+ const key=JSON.stringify([c.teams,c.start,c.name,c.line,c.kind]),n=c.sources.length
+ let details,card
+ if(mode==='lineup'){
+ const slot=date(c.start)
+ if(slot!==last){el(board,'div',slot+'  /  '+until(c.start),'group');last=slot}
+ card=details=el(board,'details')
+ const s=el(details,'summary')
+ el(s,'b',c.league)
+ el(s,'span',c.teams.join(' vs '),'matchup')
+ el(s,'strong',label(c))
+ el(s,'small',market(c))
+ el(s,'span',n,'amount badge')
+ const box=el(details,'div','','subrow')
+ el(box,'p',explain(c));refs(box,c)
+ }else{
+ card=el(board,'article')
+ const head=el(card,'div','','row')
+ el(head,'small',c.league+' · '+market(c))
  el(head,'time',date(c.start),'right').dateTime=new Date(c.start).toISOString()
  el(card,'p',c.teams.join(' vs '),'muted')
- el(card,'h2',c.kind==='Winner'?c.name+' to win':c.kind==='Total'?c.line+' combined':c.name+' '+c.line)
+ el(card,'h2',label(c))
  el(card,'p',explain(c))
- if(c.previous)el(card,'p','Earlier snapshot · '+date(c.previous),'muted')
- const details=el(card,'details'),n=c.sources.length
- details.dataset.key=JSON.stringify([c.teams,c.start,c.name,c.line]);details.open=opened.has(details.dataset.key)
- el(details,'summary',n===1?'1 pick from '+c.sources[0][0]:n+' people picked this')
- for(const [source,url,writer] of c.sources){
- if(!/^https:\/\/(www\.docsports\.com|statsalt\.com|pickdawgz\.com|sportschatplace\.com)\//.test(url))continue
- const a=el(details,'a',(writer?writer+' · ':'')+source+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer'
+ details=el(card,'details')
+ el(details,'summary',n===1?c.sources[0][0]:n+(c.kind==='Forecast'?' models agree':' writers agree'))
+ refs(details,c)
+ }
+ if(c.previous)el(details,'p','Earlier snapshot · '+date(c.previous),'muted')
+ details.dataset.key=key;details.open=opened.has(key)
+ targets.set(c,[card,details])
+ }
+ for(const c of [...rows].sort(byTime)){
+ const b=el(tape,'button')
+ el(b,'span',until(c.start)+' · '+c.league+' / '+market(c))
+ b.append(label(c));b.onclick=()=>{const [card,d]=targets.get(c);d.open=true;card.scrollIntoView({block:'center'});d.querySelector('summary').focus({preventScroll:true})}
+ }
+ tape.scrollLeft=pos
+}
+function until(t){
+ const m=Math.max(1,Math.ceil((t-Date.now())/60000))
+ return 'In '+(m>=60?Math.floor(m/60)+'h ':'')+m%60+'m'
+}
+function records(){
+ const box=$('scores'),open=new Set([...box.querySelectorAll('details[open]')].map(d=>d.dataset.key))
+ box.replaceChildren()
+ if(!loaded){el(box,'p','Record book unavailable. Try Refresh.');return}
+ const field=$('groupby').value,groups=new Map()
+ for(const r of book){
+ if(($('period').value&&r.start<Date.now()-86400000*Number($('period').value))||($('market').value&&market(r)!==$('market').value)||($('sport').value&&r.league!==$('sport').value))continue
+ const name=r[field]
+ if(!groups.has(name))groups.set(name,{name,W:0,L:0,P:0,V:0,pending:0,rows:[]})
+ const v=groups.get(name);v[r.result]++;v.rows.push(r)
+ }
+ const list=[...groups.values()]
+ for(const g of list){g.done=g.W+g.L+g.P;g.rate=g.W+g.L?g.W/(g.W+g.L):-1}
+ list.sort((a,b)=>($('ranking').value==='rate'?b.rate-a.rate:0)||b.done-a.done||b.pending-a.pending||a.name.localeCompare(b.name))
+ const hdr=el(box,'div','','head')
+ for(const name of [field==='site'?'Outlet':'Picker','W–L–P','Win %','Pending','Graded',''])el(hdr,'span',name,name==='Graded'?'volume':'')
+ if(!list.length)el(box,'p','No recorded selections in this view.','empty')
+ for(const g of list){
+ const d=el(box,'details'),s=el(d,'summary');d.dataset.key=g.name;d.open=open.has(g.name)
+ el(s,'span',g.name);el(s,'span',[g.W,g.L,g.P].join('–'),'score')
+ el(s,'span',g.rate<0?'—':(100*g.rate).toFixed(1)+'%','score')
+ el(s,'span',g.pending,'score');el(s,'span',g.done,'score volume')
+ const entries=el(d,'section','','subrow')
+ function fill(){
+ if(entries.childElementCount)return
+ for(const r of g.rows.sort((a,b)=>b.start-a.start)){
+ const row=el(entries,'div')
+ el(row,'b',({W:'Won',L:'Lost',P:'Push',V:'Void',pending:'Pending'})[r.result]+' · '+label(r),r.result)
+ el(row,'p',new Date(r.start).toLocaleDateString()+' · '+date(r.start)+' · '+r.teams.join(' vs ')+(r.score?' · '+r.score:''),'muted')
+ anchor(row,r.url,r.writer+' · '+r.site+' · '+market(r))
  }
  }
+ d.ontoggle=()=>{if(d.open)fill()};if(d.open)fill()
+ }
+}
+function view(v){
+ mode=v
+ document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)))
+ $('upcoming').hidden=v==='records';$('ledger').hidden=v!=='records';$('order').hidden=v!=='cards'
+ $('title').textContent={cards:'What people are picking',lineup:'Game-time board',records:'Record book'}[v]
+ $('lede').textContent={cards:'Tap a selection in the ticker to jump to its sources. Times are local to you.',lineup:'Every selection in start order. Open a row for the reasoning and sources.',records:'First observed lines, graded against final scores. Open a row to see every result.'}[v]
+ if(v==='records')records();else render()
 }
 async function update(){
  $('refresh').disabled=true
  try{
- const r=await fetch('./board.json',{cache:'no-store'})
- if(!r.ok)throw Error()
- const d=await r.json()
- if(!Array.isArray(d.cards))throw Error()
- data=d
+ const [b,h]=await Promise.allSettled(['board','history'].map(async n=>{const r=await fetch('./'+n+'.json',{cache:'no-store'});if(!r.ok)throw Error();return r.json()}))
+ if(h.status==='fulfilled'&&Array.isArray(h.value)){
+ book=h.value;loaded=true
+ options('sport',book.map(r=>r.league),'All leagues');options('market',book.map(market),'All markets')
+ $('since').textContent=book.length?'Tracking since '+new Date(book[0].seen).toLocaleDateString()+' · '+book.length+' picks logged':'Tracking starts with the first upcoming pick.'
+ }
+ if(!b.value?.cards)throw Error()
+ data=b.value
  $('stamp').textContent='Updated '+date(data.updated)
- $('feeds').textContent=Object.entries(data.status).map(([s,n])=>s+' · '+(n==null?'unavailable':n+' matched')).join('   /   ')
- const league=$('league')
- $('league').replaceChildren(new Option('All leagues',''))
- for(const name of [...new Set(data.cards.map(c=>c.league))].sort())$('league').add(new Option(name,name))
- $('league').value=league
- if(!$('league').value)$('league').value=''
- render()
+ $('sources').replaceChildren()
+ for(const [site,n] of Object.entries(data.status)){
+ const line=el($('sources'),'div',site)
+ el(line,'b',n==null?'Offline':n)
+ }
+ options('league',data.cards.map(c=>c.league),'All leagues')
+ options('type',data.cards.map(market),'All markets')
+ options('site',data.cards.flatMap(c=>c.sources.map(s=>s[0])),'All sources')
+ view(mode)
  }catch{if(!data)$('board').textContent='The board couldn’t load. Try Refresh.';$('note').textContent='Unable to get the latest update.'}
  finally{$('refresh').disabled=false}
 }
 document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{hours=+b.dataset.h;render()})
-$('league').onchange=$('order').onchange=render
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>view(b.dataset.view))
+document.querySelectorAll('select').forEach(s=>s.onchange=()=>mode==='records'?records():render())
 $('refresh').onclick=update
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()})
 setInterval(()=>{if(!document.hidden)update()},300000)
-setInterval(()=>{if(data&&data.cards.some(c=>c.start<=Date.now())){data.cards=data.cards.filter(c=>c.start>Date.now());render()}},15000)
+setInterval(()=>{if(data&&!document.hidden&&mode!=='records')render()},60000)
+view(location.hash==='#records'?'records':location.hash==='#lineup'?'lineup':'cards')
 update()
 </script></body></html>

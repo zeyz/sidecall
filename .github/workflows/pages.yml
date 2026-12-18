@@ -6,7 +6,7 @@ on:
     - cron: '13,43 * * * *'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -25,9 +25,31 @@ jobs:
       - name: Recover previous board if available
         run: |
           curl --max-time 12 -fsS https://zeyz.github.io/sidecall/board.json -o /tmp/previous.json && python3 -c "import json; d=json.load(open('/tmp/previous.json')); assert isinstance(d['cards'],list) and d['updated']>json.load(open('public/board.json'))['updated']" && cp /tmp/previous.json public/board.json || true
-      - run: python3 probe.py
       - run: python3 collect.py
+      - name: Save first observations and settle completed events
+        run: |
+          set -euo pipefail
+          parents=()
+          if git ls-remote --heads origin refs/heads/records > /tmp/refs; then
+            if test -s /tmp/refs; then
+              git fetch --depth=1 origin refs/heads/records
+              git show FETCH_HEAD:history.json > public/history.json
+              parents=(-p "$(git rev-parse FETCH_HEAD)")
+            fi
+          else
+            exit 1
+          fi
+          python3 records.py
+          blob=$(git hash-object -w public/history.json)
+          tree=$(printf '100644 blob %s\thistory.json\n' "$blob" | git mktree)
+          if test -z "${parents[*]}" || test "$tree" != "$(git rev-parse FETCH_HEAD^{tree})"; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            rev=$(git commit-tree "$tree" "${parents[@]}" -m 'Update Sidecall results')
+            git push origin "$rev:refs/heads/records"
+          fi
       - uses: actions/upload-pages-artifact@v3
+        # The deployment contains public data only.
         with:
           path: public
       - id: deployment

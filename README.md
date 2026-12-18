@@ -7,3 +7,8 @@ For GitHub Pages, use Settings → Pages → GitHub Actions as the source. Push 
 For development, use Python 3.11+ on Linux with timezone data. Run python3 -m unittest, python3 collect.py, then python3 -m http.server 8000 --directory public. Open http://localhost:8000.
 
 The collector matches ESPN schedules to dated articles with explicit picks. Sources can deny access. League coverage and parsing are incomplete. Counts indicate distinct matched authors per exact line, never win probability. A dated starting snapshot is included. The browser removes games at their scheduled start. No account credentials are required.
+
+## Views and tracking
+The Game board orders every selection by local start time. The ticker jumps to its source. The Records view groups by writer or outlet. #lineup and #records open those views directly. ESPN and Dimers projections use a separate Forecast market. Sports Mole score predictions are also separate. Feed availability depends on the slate and publication access.
+
+Run python3 records.py after collection to capture current pregame lines. The scheduled workflow reads and updates the records branch via a fast-forward Git push, writing only history.json. First observation per event, writer and market is frozen. Final scores use ESPN. Voids and pushes do not enter the win rate. This is a record of captured picks only, not profit or a lifetime record.

@@ -154,7 +154,8 @@ def aggregate(rows):
         if not g:continue
         key=(gid,kind,name,line)
         card=cards.setdefault(key,dict(id=g['id'],start=g['start'],league=g['league'],teams=[t[0] for t in g['teams']],kind=kind,name=name,line=line,sources=[]))
-        card['sources'].append([source,url,writer.title()])
+        display={'ESPN predictor':'ESPN Predictor','Dimers model':'Dimers model','iain macmillan':'Iain MacMillan','jonathan o shea':"Jonathan O’Shea"}.get(writer,writer.title())
+        card['sources'].append([source,url,display])
     return list(cards.values())
 if __name__=='__main__':
     games=[];rows=[];status={}
@@ -164,6 +165,9 @@ if __name__=='__main__':
             try:games.extend(job.result())
             except Exception as e:print(league,str(e))
         feeds={s:pool.submit(publish,s) for s in hosts}
+        import more,sys
+        more.setup(sys.modules[__name__])
+        feeds.update({s:pool.submit(f) for s,f in more.feeds().items()})
         for source,job in feeds.items():
             try:
                 found=job.result();status[source]=len(found);rows.extend(found)

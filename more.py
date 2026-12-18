@@ -143,7 +143,7 @@ def sportsmole():
     out=[]
     for url in links('https://www.sportsmole.co.uk/football/preview/',r'/preview/.+-vs-.+-prediction-'):
         g=unique(urlparse(url).path)
-        if not g or not leagues[g['league']].startswith('soccer'):continue
+        if not g or not leagues[g['league']].startswith('soccer') or g['league']=='Champions League':continue
         html=get(url);who=author(html);ls=lines(html)
         if not who or not any(dated(g,x) and str(moment(g).year) in x and re.search(r'\d(pm|am)',x) for x in ls):continue
         for x in ls:
@@ -176,6 +176,7 @@ def articles(source):
                 if not fresh(html,g,4 if g['league']=='NFL' else 2):continue
                 who=author(html)
                 if source=='SportsGambler':
+                    if section.rstrip('/').split('/')[-1]!={'hockey':'ice-hockey','soccer':'football','football':'american-football'}.get(leagues[g['league']].split('/')[0],leagues[g['league']].split('/')[0]):continue
                     who=next((x[3:].split(',')[0].split(' |')[0] for x in ls if x.startswith('By ') and 'Published' in x),who)
                     for i,x in enumerate(ls):
                         if x=='Best Bet' and i+1<len(ls):
