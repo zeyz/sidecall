@@ -25,6 +25,7 @@ jobs:
       - name: Recover previous board if available
         run: |
           curl --max-time 12 -fsS https://zeyz.github.io/sidecall/board.json -o /tmp/previous.json && python3 -c "import json; d=json.load(open('/tmp/previous.json')); assert isinstance(d['cards'],list) and d['updated']>json.load(open('public/board.json'))['updated']" && cp /tmp/previous.json public/board.json || true
+      - run: python3 probe.py
       - run: python3 collect.py
       - uses: actions/upload-pages-artifact@v3
         with:
