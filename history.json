@@ -422,7 +422,8 @@
   "writer": "Andrew Jett",
   "url": "https://pickdawgz.com/college-football-picks/uconn-vs-florida-atlantic-prediction-12-18-2026-todays-college-football-picks/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "42 – 17"
  },
  {
   "id": "401910144",
@@ -694,7 +695,8 @@
   "writer": "Chris Ruffolo",
   "url": "https://pickdawgz.com/nhl-picks/blackhawks-vs-senators-prediction-12-18-2026-todays-nhl-picks/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "5 – 1"
  },
  {
   "id": "401891810",
@@ -711,7 +713,8 @@
   "writer": "Kevin Thompson",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/chicago-blackhawks-vs-ottawa-senators-prediction-odds-2026-12-18/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "5 – 1"
  },
  {
   "id": "401892958",
@@ -796,7 +799,8 @@
   "writer": "Tony Sink",
   "url": "https://www.docsports.com/free-picks/nhl-hockey/2026/chicago-blackhawks-vs-ottawa-senators-prediction-12-18-2026-nhl-picks-best-bets-odds.html",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "5 – 1"
  },
  {
   "id": "401892956",
@@ -1238,7 +1242,8 @@
   "writer": "Napier Montgomery",
   "url": "https://www.pickswise.com/college-football/predictions/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "42 – 17"
  },
  {
   "id": "401910133",
@@ -1442,7 +1447,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "6 – 2"
  },
  {
   "id": "401874996",
@@ -1459,7 +1465,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "5 – 1"
  },
  {
   "id": "401884700",
@@ -1476,7 +1483,8 @@
   "writer": "Sebastian Sternik",
   "url": "https://www.sportsmole.co.uk/football/bayern-munich/preview/bayern-vs-werder-bremen-prediction-team-news-lineups_611321.html",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "0 – 2"
  },
  {
   "id": "401879203",
@@ -1527,7 +1535,8 @@
   "writer": "Be The Doctorbr",
   "url": "https://www.bettingexpert.com/football/frosinone-vs-lazio",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "6 – 2"
  },
  {
   "id": "401910133",
@@ -2089,7 +2098,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/college-football/game/_/gameId/401874405",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "42 – 17"
  },
  {
   "id": "401874406",
@@ -2140,7 +2150,8 @@
   "writer": "Dimers model",
   "url": "https://www.dimers.com/bet-hub/nhl/schedule",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "5 – 1"
  },
  {
   "id": "401892956",
@@ -2463,7 +2474,8 @@
   "writer": "Joshua Davis",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/uconn-huskies-vs-florida-atlantic-owls-prediction-odds-2026-12-18/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "42 – 17"
  },
  {
   "id": "401874406",
@@ -2956,6 +2968,431 @@
   "writer": "Patrick Jones",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/iowa-hawkeyes-vs-tennessee-volunteers-prediction-odds-2026-12-19/",
   "seen": 1797618335622,
+  "result": "pending"
+ },
+ {
+  "id": "401874297",
+  "start": 1797712200000,
+  "league": "College football",
+  "teams": [
+   "Boise State Broncos",
+   "Texas Longhorns"
+  ],
+  "kind": "Spread",
+  "name": "Texas Longhorns",
+  "line": "-20.5",
+  "site": "Sports Chat Place",
+  "writer": "Andrew",
+  "url": "https://sportschatplace.com/college-football-picks/texas-vs-boise-state-prediction-football-picks-today-12-19-26/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401921675",
+  "start": 1797717600000,
+  "league": "College basketball",
+  "teams": [
+   "Gonzaga Bulldogs",
+   "Michigan State Spartans"
+  ],
+  "kind": "Spread",
+  "name": "Michigan State Spartans",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Andrew Jett",
+  "url": "https://pickdawgz.com/college-basketball-picks/gonzaga-vs-michigan-state-prediction-12-19-2026-todays-college-basketball-picks/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401874297",
+  "start": 1797712200000,
+  "league": "College football",
+  "teams": [
+   "Boise State Broncos",
+   "Texas Longhorns"
+  ],
+  "kind": "Spread",
+  "name": "Texas Longhorns",
+  "line": "-18.5",
+  "site": "PickDawgz",
+  "writer": "David Racey",
+  "url": "https://pickdawgz.com/college-football-picks/boise-state-vs-texas-prediction-12-19-2026-todays-college-football-picks/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Spread",
+  "name": "Philadelphia Eagles",
+  "line": "+10.5",
+  "site": "Doc's Sports",
+  "writer": "Guy Bruhn",
+  "url": "https://www.docsports.com/free-picks/nfl/2026/seattle-seahawks-vs-philadelphia-eagles-prediction-12-19-2026-nfl-picks-best-bets-odds-week-15.html",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401935634",
+  "start": 1797714000000,
+  "league": "College football",
+  "teams": [
+   "South Dakota Coyotes",
+   "South Dakota State Jackrabbits"
+  ],
+  "kind": "Spread",
+  "name": "South Dakota Coyotes",
+  "line": "+11.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Pete Prisco",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jared Dubin",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Ryan Wilson",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "John Breech",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Tyler Sullivan",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Dave Richard",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jamey Eisenberg",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401882762",
+  "start": 1797710400000,
+  "league": "La Liga",
+  "teams": [
+   "Real Sociedad",
+   "Barcelona"
+  ],
+  "kind": "Prediction",
+  "name": "Barcelona",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Matt Law",
+  "url": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-real-sociedad-prediction-team-news-lineups_611360.html",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401874813",
+  "start": 1797709500000,
+  "league": "Serie A",
+  "teams": [
+   "Juventus",
+   "AS Roma"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-juventus-prediction-team-news-lineups_611389.html",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401909735",
+  "start": 1797712200000,
+  "league": "College basketball",
+  "teams": [
+   "West Virginia Mountaineers",
+   "Wake Forest Demon Deacons"
+  ],
+  "kind": "Forecast",
+  "name": "West Virginia Mountaineers",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909735",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401924862",
+  "start": 1797715800000,
+  "league": "College basketball",
+  "teams": [
+   "Quinnipiac Bobcats",
+   "UCLA Bruins"
+  ],
+  "kind": "Forecast",
+  "name": "UCLA Bruins",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924862",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401920883",
+  "start": 1797715800000,
+  "league": "College basketball",
+  "teams": [
+   "Jacksonville Dolphins",
+   "USC Trojans"
+  ],
+  "kind": "Forecast",
+  "name": "USC Trojans",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920883",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401921675",
+  "start": 1797717600000,
+  "league": "College basketball",
+  "teams": [
+   "Gonzaga Bulldogs",
+   "Michigan State Spartans"
+  ],
+  "kind": "Forecast",
+  "name": "Michigan State Spartans",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921675",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401918266",
+  "start": 1797706800000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Wake Forest Demon Deacons",
+   "Virginia Tech Hokies"
+  ],
+  "kind": "Forecast",
+  "name": "Virginia Tech Hokies",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918266",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Forecast",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nfl/game/_/gameId/401873125",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Forecast",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nfl/schedule",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401874297",
+  "start": 1797712200000,
+  "league": "College football",
+  "teams": [
+   "Boise State Broncos",
+   "Texas Longhorns"
+  ],
+  "kind": "Forecast",
+  "name": "Texas Longhorns",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874297",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401874297",
+  "start": 1797712200000,
+  "league": "College football",
+  "teams": [
+   "Boise State Broncos",
+   "Texas Longhorns"
+  ],
+  "kind": "Spread",
+  "name": "Boise State Broncos",
+  "line": "+17.5",
+  "site": "Sports Illustrated",
+  "writer": "Iain MacMillan",
+  "url": "https://www.si.com/betting/boise-state-vs-texas-predictions-best-picks-and-predictions-for-college-football-playoff-first-round-01ma51zzn9ry",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401874297",
+  "start": 1797712200000,
+  "league": "College football",
+  "teams": [
+   "Boise State Broncos",
+   "Texas Longhorns"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 51.5",
+  "site": "SportsGambler",
+  "writer": "Peter Taylor",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/boise-state-broncos-vs-texas-longhorns-prediction-odds-2026-12-19/",
+  "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Spread",
+  "name": "Seattle Seahawks",
+  "line": "-11.5",
+  "site": "SportsGambler",
+  "writer": "Scott Miller",
+  "url": "https://www.sportsgambler.com/betting-tips/nfl/seattle-seahawks-vs-philadelphia-eagles-prediction-odds-2026-12-19/",
+  "seen": 1797632937200,
   "result": "pending"
  }
 ]
