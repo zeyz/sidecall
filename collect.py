@@ -18,9 +18,11 @@ def clean(s):
     return ' '.join(re.sub('[^a-z0-9]+',' ',s.lower()).split())
 def schedule(league):
     dates=day.strftime('%Y%m%d')+'-'+(day+dt.timedelta(days=1)).strftime('%Y%m%d')
-    url='https://site.api.espn.com/apis/site/v2/sports/'+leagues[league]+'/scoreboard?limit=500&dates='+dates
+    url='https://site.api.espn.com/apis/site/v2/sports/'+leagues[league]+'/scoreboard'
     games=[]
-    for e in json.loads(get(url))['events']:
+    try: events=json.loads(get(url+'?dates='+dates+'&limit=200'))['events']
+    except Exception: events=json.loads(get(url))['events']
+    for e in events:
         start=dt.datetime.fromisoformat(e['date'].replace('Z','+00:00')).timestamp()
         if not now<start<=now+86400 or e['status']['type']['state']!='pre':continue
         c=e['competitions'][0]
@@ -80,7 +82,9 @@ def index(source):
     for section in ['','nba-picks/','nfl-picks/','nhl-picks/','mlb-picks/','college-basketball-picks/','college-football-picks/','wnba-picks/','soccer-picks/']:
         if section and not any(section.replace('-picks/','').replace('-',' ') in g['league'].lower() or (section=='soccer-picks/' and leagues[g['league']].startswith('soccer')) for g in games):continue
         try:page=Page(get(site+section))
-        except Exception:continue
+        except Exception as e:
+            print(source,section,str(e));continue
+        print(source,section,len(page.links),'links')
         for href in page.links:
             url=urljoin(site,href).split('?')[0].split('#')[0]
             if urlparse(url).hostname!=hosts[source] or not re.search(r'prediction|vs-',url):continue
@@ -90,6 +94,7 @@ def index(source):
                 if not re.search(r'(?<!\d)0?%d-0?%d-(?:%s|%s)(?!\d)'%(date.month,date.day,date.strftime('%Y'),date.strftime('%y')),url):continue
                 if all(any(has(context,a) for a in aliases) for _,aliases in game['teams']):links.add(url)
         time.sleep(.35)
+    print(source,len(links),'matching links')
     return sorted(links)[:42]
 def article(source,url):
     body=''.join(Page(get(url)).text)
@@ -102,7 +107,7 @@ def publish(source):
         try:
             row=article(source,url)
             if row:output.append(row)
-        except Exception as e:print(source,type(e).__name__)
+        except Exception as e:print(source,str(e))
         time.sleep(.65)
     return output
 def reddit():
@@ -144,13 +149,13 @@ if __name__=='__main__':
         jobs={k:pool.submit(schedule,k) for k in leagues}
         for league,job in jobs.items():
             try:games.extend(job.result())
-            except Exception as e:print(league,type(e).__name__)
+            except Exception as e:print(league,str(e))
         feeds={s:pool.submit(publish,s) for s in hosts}
         feeds['r/sportsbook']=pool.submit(reddit)
         for source,job in feeds.items():
             try:
                 found=job.result();status[source]=len(found);rows.extend(found)
-            except Exception as e:status[source]=None;print(source,type(e).__name__)
+            except Exception as e:status[source]=None;print(source,str(e))
     cards=aggregate(rows)
     print(len(games),'scheduled games',status,len(cards),'unique picks')
     dest=Path('public/board.json')
