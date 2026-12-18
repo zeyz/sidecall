@@ -86,7 +86,7 @@ def index(source):
     site='https://'+hosts[source]+'/'
     links=set()
     sections=['','nba-picks/','nfl-picks/','nhl-picks/','mlb-picks/','college-basketball-picks/','college-football-picks/','wnba-picks/','soccer-picks/']
-    if source=="Doc's Sports":sections=['free-picks/'+k+'/' for k,v in [('nhl-hockey','NHL'),('mlb','MLB'),('nfl','NFL'),('college-football','College football')] if any(g['league']==v for g in games)]
+    if source=="Doc's Sports":sections=['free-picks/'+k+'/' for k,v in [('nhl-hockey','NHL'),('mlb','MLB'),('nfl','NFL')] if any(g['league']==v for g in games)]
     if source=='StatSalt':sections=['free-picks/']
     for section in sections:
         if section and not section.startswith('free-picks/') and not any(section.replace('-picks/','').replace('-',' ') in g['league'].lower() or (section=='soccer-picks/' and leagues[g['league']].startswith('soccer')) for g in games):continue
@@ -107,7 +107,17 @@ def index(source):
     return sorted(links)[:42]
 def article(source,url):
     body=''.join(Page(get(url)).text)
-    if source in ("Doc's Sports","StatSalt"):
+    if source=='StatSalt':
+        by=re.search(r"(?i)\bby:\s*([a-z .’'-]{3,48}?)\s*published\s+\d+/",' '.join(body.split()))
+        if not by:return []
+        results=[]
+        for m in re.finditer(r"(?im)^[ \t]*(spread|total|moneyline)\s*:\s*([^\n]{2,90})",body):
+            line=re.sub(r"\s*\([+-]\d{3,4}\)$","",m[2].strip())
+            result=match(games,urlparse(url).path,line,True)
+            if result and result[1]=={'spread':'Spread','total':'Total','moneyline':'Winner'}[m[1].lower()]:
+                results.append((*result,source,url,clean(by[1])))
+        return results
+    if source=="Doc's Sports":
         by=re.search(r"(?im)^\s*by:?\s+([A-Za-z .’'-]{3,48}?)\s+(?:Published|-\s*\d+/|\d+/)",body)
         if not by:return
         for m in re.finditer(r"(?im)^[ \t]*(?:[^\n:]{1,45}['’]s\s+)?(?:spread pick|total pick|prediction|pick|best bet)\s*:\s*(?:take\s+)?([^\n]{2,90})",body):
@@ -127,7 +137,8 @@ def publish(source):
     for url in index(source):
         try:
             row=article(source,url)
-            if row:output.append(row)
+            if isinstance(row,list):output.extend(row)
+            elif row:output.append(row)
         except Exception as e:print(source,str(e))
         time.sleep(.65)
     return output

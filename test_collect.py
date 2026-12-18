@@ -26,3 +26,8 @@ class Board(unittest.TestCase):
             self.assertEqual(c.aggregate([row,(*row[:4],'Other',url,row[-1])])[0]['sources'],[["Doc's Sports",url,'Tony Sink']])
         with patch.object(c,'get',return_value="<p>by Tony Sink - 12/17/2026</p><p>Tony's Pick: Take Orlando</p>"):
             self.assertIsNone(c.article("Doc's Sports",url))
+
+    def test_statsalt(self):
+        with patch.object(c,'get',return_value='<p>By: Kim Smith</p><div>Published 12/18/2026</div><h3>SPREAD: Orlando Magic -2.5 (-118)</h3><h3>TOTAL: Under 214.5 (-108)</h3>'):
+            rows=c.article('StatSalt','https://statsalt.com/free-picks/nba/orlando-magic-vs-brooklyn-nets')
+            self.assertEqual([r[3] for r in rows],['-2.5','Under 214.5'])
