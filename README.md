@@ -1,5 +1,9 @@
 # Sidecall
 
+[Today’s picks](https://zeyz.github.io/sidecall/) · [Game board](https://zeyz.github.io/sidecall/#lineup) · [Writer records](https://zeyz.github.io/sidecall/#records) · [Publication records](https://zeyz.github.io/sidecall/?groupby=site#records)
+
+Compare published sports picks at the exact line, follow each selection back to the article and check the results once games finish. [How the numbers work](https://zeyz.github.io/sidecall/guide.html)
+
 A mobile-friendly board of upcoming sports picks. No odds, accounts, or trading links.
 
 For GitHub Pages, use Settings → Pages → GitHub Actions as the source. Push to main or run Refresh Sidecall from Actions. The workflow checks the next 24 hours twice an hour. Schedules can be delayed. Only public/ is deployed.
