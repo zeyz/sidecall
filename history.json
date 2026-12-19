@@ -4695,5 +4695,481 @@
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-minnesota-wild-prediction-odds-2026-12-19/",
   "seen": 1797663717878,
   "result": "pending"
+ },
+ {
+  "id": "401910147",
+  "start": 1797728400000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Dallas Mavericks"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bulls",
+  "line": "+6.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/bulls-vs-mavericks-prediction-12-19-2026-nba-picks-today/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910147",
+  "start": 1797728400000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Dallas Mavericks"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bulls",
+  "line": "+6.5",
+  "site": "Pickswise",
+  "writer": "Aaron Taylor",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910147",
+  "start": 1797728400000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Dallas Mavericks"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bulls",
+  "line": "+6.5",
+  "site": "SportsGambler",
+  "writer": "Elijah Jackson",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-dallas-mavericks-prediction-odds-6019951/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910145",
+  "start": 1797721200000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Spread",
+  "name": "Portland Trail Blazers",
+  "line": "-4.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892962",
+  "start": 1797703200000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Florida Panthers"
+  ],
+  "kind": "Spread",
+  "name": "Florida Panthers",
+  "line": "-1.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nhl-picks/panthers-vs-flames-prediction-12-19-26-nhl-picks-today/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892962",
+  "start": 1797703200000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Florida Panthers"
+  ],
+  "kind": "Spread",
+  "name": "Florida Panthers",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/flames-vs-panthers-prediction-12-19-2026-todays-nhl-picks/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401920883",
+  "start": 1797715800000,
+  "league": "College basketball",
+  "teams": [
+   "Jacksonville Dolphins",
+   "USC Trojans"
+  ],
+  "kind": "Spread",
+  "name": "USC Trojans",
+  "line": "-27.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/jacksonville-vs-usc-prediction-12-19-2026-todays-college-basketball-picks/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401924862",
+  "start": 1797715800000,
+  "league": "College basketball",
+  "teams": [
+   "Quinnipiac Bobcats",
+   "UCLA Bruins"
+  ],
+  "kind": "Spread",
+  "name": "UCLA Bruins",
+  "line": "-34.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/quinnipiac-vs-ucla-prediction-12-19-2026-todays-college-basketball-picks/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910148",
+  "start": 1797732000000,
+  "league": "NBA",
+  "teams": [
+   "Los Angeles Lakers",
+   "Denver Nuggets"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "+4.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/lakers-vs-nuggets-prediction-12-19-2026-nba-picks-today/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910148",
+  "start": 1797732000000,
+  "league": "NBA",
+  "teams": [
+   "Los Angeles Lakers",
+   "Denver Nuggets"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "+4.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/la-lakers-vs-denver-nuggets-prediction-odds-6019952/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892965",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Washington Capitals"
+  ],
+  "kind": "Spread",
+  "name": "Washington Capitals",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nhl-picks/blues-vs-capitals-prediction-12-19-2026-todays-nhl-picks/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892964",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Toronto Maple Leafs"
+  ],
+  "kind": "Winner",
+  "name": "Tampa Bay Lightning",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nhl-picks/lightning-vs-maple-leafs-prediction-12-19-2026-todays-nhl-picks/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910148",
+  "start": 1797732000000,
+  "league": "NBA",
+  "teams": [
+   "Los Angeles Lakers",
+   "Denver Nuggets"
+  ],
+  "kind": "Spread",
+  "name": "Denver Nuggets",
+  "line": "-4.5",
+  "site": "Pickswise",
+  "writer": "Filip Tomic",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892962",
+  "start": 1797703200000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Florida Panthers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 5.5",
+  "site": "Pickswise",
+  "writer": "Mark Lammey",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401874836",
+  "start": 1797766200000,
+  "league": "Serie A",
+  "teams": [
+   "Bologna",
+   "Fiorentina"
+  ],
+  "kind": "Prediction",
+  "name": "Bologna",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892961",
+  "start": 1797699600000,
+  "league": "NHL",
+  "teams": [
+   "Boston Bruins",
+   "New Jersey Devils"
+  ],
+  "kind": "Forecast",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892962",
+  "start": 1797703200000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Florida Panthers"
+  ],
+  "kind": "Forecast",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892963",
+  "start": 1797712200000,
+  "league": "NHL",
+  "teams": [
+   "Utah Mammoth",
+   "Edmonton Oilers"
+  ],
+  "kind": "Forecast",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892965",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Washington Capitals"
+  ],
+  "kind": "Forecast",
+  "name": "Washington Capitals",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892968",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Winnipeg Jets"
+  ],
+  "kind": "Forecast",
+  "name": "Dallas Stars",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892964",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Toronto Maple Leafs"
+  ],
+  "kind": "Forecast",
+  "name": "Tampa Bay Lightning",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892966",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Forecast",
+  "name": "Columbus Blue Jackets",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892967",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Minnesota Wild"
+  ],
+  "kind": "Forecast",
+  "name": "Minnesota Wild",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401892969",
+  "start": 1797735600000,
+  "league": "NHL",
+  "teams": [
+   "San Jose Sharks",
+   "Vancouver Canucks"
+  ],
+  "kind": "Forecast",
+  "name": "San Jose Sharks",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910145",
+  "start": 1797721200000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Spread",
+  "name": "Charlotte Hornets",
+  "line": "+4.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-charlotte-hornets-prediction-odds-6019939/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910146",
+  "start": 1797724800000,
+  "league": "NBA",
+  "teams": [
+   "Orlando Magic",
+   "Atlanta Hawks"
+  ],
+  "kind": "Spread",
+  "name": "Orlando Magic",
+  "line": "+4.5",
+  "site": "SportsGambler",
+  "writer": "Kyrone Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-atlanta-hawks-prediction-odds-6019950/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401925870",
+  "start": 1797730200000,
+  "league": "College basketball",
+  "teams": [
+   "Utah State Aggies",
+   "Tulsa Golden Hurricane"
+  ],
+  "kind": "Spread",
+  "name": "Tulsa Golden Hurricane",
+  "line": "+12.5",
+  "site": "SportsGambler",
+  "writer": "Mike Allen",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-state-aggies-vs-tulsa-golden-hurricane-prediction-odds-2026-12-19/",
+  "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401921677",
+  "start": 1797735600000,
+  "league": "College basketball",
+  "teams": [
+   "BYU Cougars",
+   "San Diego State Aztecs"
+  ],
+  "kind": "Spread",
+  "name": "San Diego State Aztecs",
+  "line": "+4.5",
+  "site": "SportsGambler",
+  "writer": "Danny Lewis",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/brigham-young-cougars-vs-san-diego-state-aztecs-prediction-odds-2026-12-19/",
+  "seen": 1797686148679,
+  "result": "pending"
  }
 ]
