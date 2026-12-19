@@ -14,7 +14,8 @@
   "writer": "David Racey",
   "url": "https://sportschatplace.com/college-football-picks/alabama-vs-cincinnati-prediction-football-picks-today-12-18-26/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "27 – 37"
  },
  {
   "id": "401874295",
@@ -354,7 +355,8 @@
   "writer": "Nick Lagouretos",
   "url": "https://pickdawgz.com/college-basketball-picks/grand-canyon-vs-florida-prediction-12-18-2026-todays-college-basketball-picks/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "88 – 92"
  },
  {
   "id": "401921828",
@@ -371,7 +373,8 @@
   "writer": "Andrew Jett",
   "url": "https://pickdawgz.com/college-basketball-picks/southern-indiana-vs-vanderbilt-prediction-12-18-2026-todays-college-basketball-picks/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "66 – 93"
  },
  {
   "id": "401921828",
@@ -388,7 +391,8 @@
   "writer": "Danny Lewis",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/southern-indiana-screaming-eagles-vs-vanderbilt-commodores-prediction-odds-2026-12-18/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "66 – 93"
  },
  {
   "id": "401874295",
@@ -1191,7 +1195,8 @@
   "writer": "Robby Nardini",
   "url": "https://www.pickswise.com/college-basketball/predictions/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "57 – 92"
  },
  {
   "id": "401911353",
@@ -1208,7 +1213,8 @@
   "writer": "Napier Montgomery",
   "url": "https://www.pickswise.com/college-basketball/predictions/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "88 – 92"
  },
  {
   "id": "401911353",
@@ -1225,7 +1231,8 @@
   "writer": "Robert Nelson",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/grand-canyon-antelopes-vs-florida-gators-prediction-odds-2026-12-18/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "88 – 92"
  },
  {
   "id": "401874405",
@@ -1961,7 +1968,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921828",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "66 – 93"
  },
  {
   "id": "401916294",
@@ -1978,7 +1986,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916294",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "57 – 92"
  },
  {
   "id": "401911353",
@@ -1995,7 +2004,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911353",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "88 – 92"
  },
  {
   "id": "401920419",
@@ -2047,7 +2057,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912962",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "86 – 88"
  },
  {
   "id": "401927065",
@@ -2064,7 +2075,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927065",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "43 – 85"
  },
  {
   "id": "401918837",
@@ -2116,7 +2128,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/college-football/game/_/gameId/401874406",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "27 – 37"
  },
  {
   "id": "401874295",
@@ -2321,7 +2334,8 @@
   "writer": "Danny Lewis",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/missouri-tigers-vs-indiana-hoosiers-prediction-odds-2026-12-18/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "57 – 92"
  },
  {
   "id": "401910139",
@@ -2492,7 +2506,8 @@
   "writer": "Joshua Davis",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/cincinnati-bearcats-vs-alabama-crimson-tide-prediction-odds-2026-12-18/",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "27 – 37"
  },
  {
   "id": "401874295",
@@ -3393,6 +3408,635 @@
   "writer": "Scott Miller",
   "url": "https://www.sportsgambler.com/betting-tips/nfl/seattle-seahawks-vs-philadelphia-eagles-prediction-odds-2026-12-19/",
   "seen": 1797632937200,
+  "result": "pending"
+ },
+ {
+  "id": "401909747",
+  "start": 1797723000000,
+  "league": "College basketball",
+  "teams": [
+   "Arkansas Razorbacks",
+   "Arizona Wildcats"
+  ],
+  "kind": "Spread",
+  "name": "Arizona Wildcats",
+  "line": "-7.5",
+  "site": "Sports Chat Place",
+  "writer": "Andrew",
+  "url": "https://sportschatplace.com/college-basketball-picks/arizona-vs-arkansas-prediction-12-19-26-college-basketball-picks-today/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401909735",
+  "start": 1797712200000,
+  "league": "College basketball",
+  "teams": [
+   "West Virginia Mountaineers",
+   "Wake Forest Demon Deacons"
+  ],
+  "kind": "Spread",
+  "name": "Wake Forest Demon Deacons",
+  "line": "+5.5",
+  "site": "Sports Chat Place",
+  "writer": "Andrew",
+  "url": "https://sportschatplace.com/college-basketball-picks/wake-forest-vs-west-virginia-prediction-12-19-26-college-basketball-picks-today/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873125",
+  "start": 1797717600000,
+  "league": "NFL",
+  "teams": [
+   "Seattle Seahawks",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Spread",
+  "name": "Philadelphia Eagles",
+  "line": "+11.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nfl-picks/eagles-vs-seahawks-prediction-12-19-26-nfl-picks-today/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401921675",
+  "start": 1797717600000,
+  "league": "College basketball",
+  "teams": [
+   "Gonzaga Bulldogs",
+   "Michigan State Spartans"
+  ],
+  "kind": "Spread",
+  "name": "Michigan State Spartans",
+  "line": "-1.5",
+  "site": "Pickswise",
+  "writer": "Jason Fragomeni",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401918964",
+  "start": 1797724800000,
+  "league": "College basketball",
+  "teams": [
+   "NC State Wolfpack",
+   "Ole Miss Rebels"
+  ],
+  "kind": "Spread",
+  "name": "Ole Miss Rebels",
+  "line": "-4.5",
+  "site": "PickDawgz",
+  "writer": "Andrew Jett",
+  "url": "https://pickdawgz.com/college-basketball-picks/nc-state-vs-ole-miss-prediction-12-19-2026-todays-college-basketball-picks/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401925870",
+  "start": 1797730200000,
+  "league": "College basketball",
+  "teams": [
+   "Utah State Aggies",
+   "Tulsa Golden Hurricane"
+  ],
+  "kind": "Spread",
+  "name": "Utah State Aggies",
+  "line": "-11.5",
+  "site": "PickDawgz",
+  "writer": "Hans Geevers",
+  "url": "https://pickdawgz.com/college-basketball-picks/utah-state-vs-tulsa-prediction-12-19-2026-todays-college-basketball-picks/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401909735",
+  "start": 1797712200000,
+  "league": "College basketball",
+  "teams": [
+   "West Virginia Mountaineers",
+   "Wake Forest Demon Deacons"
+  ],
+  "kind": "Spread",
+  "name": "Wake Forest Demon Deacons",
+  "line": "+6.5",
+  "site": "PickDawgz",
+  "writer": "Hans Geevers",
+  "url": "https://pickdawgz.com/college-basketball-picks/west-virginia-vs-wake-forest-prediction-12-19-2026-todays-college-basketball-picks/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 56.5",
+  "site": "PickDawgz",
+  "writer": "David Racey",
+  "url": "https://pickdawgz.com/nfl-picks/bears-vs-bills-prediction-12-19-2026-todays-nfl-picks/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bears",
+  "line": "+3.0",
+  "site": "Doc's Sports",
+  "writer": "Josh Schonwald",
+  "url": "https://www.docsports.com/free-picks/nfl/2026/chicago-bears-vs-buffalo-bills-prediction-12-19-2026-nfl-picks-best-bets-odds-week-15.html",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401920466",
+  "start": 1797730200000,
+  "league": "College basketball",
+  "teams": [
+   "DePaul Blue Demons",
+   "St. John's Red Storm"
+  ],
+  "kind": "Spread",
+  "name": "DePaul Blue Demons",
+  "line": "+11.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401874298",
+  "start": 1797726600000,
+  "league": "College football",
+  "teams": [
+   "Texas Tech Red Raiders",
+   "Miami Hurricanes"
+  ],
+  "kind": "Spread",
+  "name": "Miami Hurricanes",
+  "line": "-7.5",
+  "site": "Pickswise",
+  "writer": "Andrew Wilsher",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401935635",
+  "start": 1797728400000,
+  "league": "College football",
+  "teams": [
+   "Stephen F. Austin Lumberjacks",
+   "Montana State Bobcats"
+  ],
+  "kind": "Spread",
+  "name": "Montana State Bobcats",
+  "line": "-6.5",
+  "site": "Pickswise",
+  "writer": "Sam Avellone",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Pete Prisco",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jared Dubin",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Ryan Wilson",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jamey Eisenberg",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "John Breech",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Tyler Sullivan",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Dave Richard",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/15/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401910145",
+  "start": 1797721200000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Winner",
+  "name": "Portland Trail Blazers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-19-2026",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401910146",
+  "start": 1797724800000,
+  "league": "NBA",
+  "teams": [
+   "Orlando Magic",
+   "Atlanta Hawks"
+  ],
+  "kind": "Winner",
+  "name": "Atlanta Hawks",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-19-2026",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401910147",
+  "start": 1797728400000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Dallas Mavericks"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bulls",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-19-2026",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401910145",
+  "start": 1797721200000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Forecast",
+  "name": "Portland Trail Blazers",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nba/game/_/gameId/401910145",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401910146",
+  "start": 1797724800000,
+  "league": "NBA",
+  "teams": [
+   "Orlando Magic",
+   "Atlanta Hawks"
+  ],
+  "kind": "Forecast",
+  "name": "Atlanta Hawks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nba/game/_/gameId/401910146",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401910147",
+  "start": 1797728400000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Dallas Mavericks"
+  ],
+  "kind": "Forecast",
+  "name": "Dallas Mavericks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nba/game/_/gameId/401910147",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401909747",
+  "start": 1797723000000,
+  "league": "College basketball",
+  "teams": [
+   "Arkansas Razorbacks",
+   "Arizona Wildcats"
+  ],
+  "kind": "Forecast",
+  "name": "Arizona Wildcats",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909747",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401918964",
+  "start": 1797724800000,
+  "league": "College basketball",
+  "teams": [
+   "NC State Wolfpack",
+   "Ole Miss Rebels"
+  ],
+  "kind": "Forecast",
+  "name": "Ole Miss Rebels",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918964",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401920466",
+  "start": 1797730200000,
+  "league": "College basketball",
+  "teams": [
+   "DePaul Blue Demons",
+   "St. John's Red Storm"
+  ],
+  "kind": "Forecast",
+  "name": "St. John's Red Storm",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920466",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401925870",
+  "start": 1797730200000,
+  "league": "College basketball",
+  "teams": [
+   "Utah State Aggies",
+   "Tulsa Golden Hurricane"
+  ],
+  "kind": "Forecast",
+  "name": "Utah State Aggies",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925870",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401915935",
+  "start": 1797721200000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Texas Longhorns",
+   "Duke Blue Devils"
+  ],
+  "kind": "Forecast",
+  "name": "Texas Longhorns",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401915935",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401915936",
+  "start": 1797730200000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "South Carolina Gamecocks",
+   "UCLA Bruins"
+  ],
+  "kind": "Forecast",
+  "name": "South Carolina Gamecocks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401915936",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Forecast",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nfl/game/_/gameId/401873126",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Forecast",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nfl/schedule",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401874298",
+  "start": 1797726600000,
+  "league": "College football",
+  "teams": [
+   "Texas Tech Red Raiders",
+   "Miami Hurricanes"
+  ],
+  "kind": "Forecast",
+  "name": "Miami Hurricanes",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874298",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401909793",
+  "start": 1797699600000,
+  "league": "College basketball",
+  "teams": [
+   "Kansas Jayhawks",
+   "Ohio State Buckeyes"
+  ],
+  "kind": "Spread",
+  "name": "Kansas Jayhawks",
+  "line": "-7.5",
+  "site": "SportsGambler",
+  "writer": "Danny Lewis",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/ohio-state-buckeyes-vs-kansas-jayhawks-prediction-odds-2026-12-19/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401874298",
+  "start": 1797726600000,
+  "league": "College football",
+  "teams": [
+   "Texas Tech Red Raiders",
+   "Miami Hurricanes"
+  ],
+  "kind": "Spread",
+  "name": "Texas Tech Red Raiders",
+  "line": "+7.5",
+  "site": "SportsGambler",
+  "writer": "Joshua Davis",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/texas-tech-red-raiders-vs-miami-hurricanes-prediction-odds-2026-12-19/",
+  "seen": 1797644566680,
+  "result": "pending"
+ },
+ {
+  "id": "401873126",
+  "start": 1797729600000,
+  "league": "NFL",
+  "teams": [
+   "Chicago Bears",
+   "Buffalo Bills"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 56.5",
+  "site": "SportsGambler",
+  "writer": "Scott Miller",
+  "url": "https://www.sportsgambler.com/betting-tips/nfl/chicago-bears-vs-buffalo-bills-prediction-odds-2026-12-19/",
+  "seen": 1797644566680,
   "result": "pending"
  }
 ]
