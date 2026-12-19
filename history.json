@@ -1580,7 +1580,8 @@
   "writer": "Oliver Thomas",
   "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "L",
+  "score": "4 – 1"
  },
  {
   "id": "401874973",
@@ -1597,7 +1598,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-parma-prediction-team-news-lineups_611375.html",
   "seen": 1797603462919,
-  "result": "pending"
+  "result": "W",
+  "score": "1 – 4"
  },
  {
   "id": "401875016",
@@ -2658,7 +2660,8 @@
   "writer": "Lewis Nolan",
   "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
   "seen": 1797605114405,
-  "result": "pending"
+  "result": "W",
+  "score": "1 – 4"
  },
  {
   "id": "401892957",
@@ -2926,7 +2929,8 @@
   "writer": "Oliver Thomas",
   "url": "https://www.sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-coventry-prediction-team-news-lineups_611340.html",
   "seen": 1797618335622,
-  "result": "pending"
+  "result": "L",
+  "score": "1 – 1"
  },
  {
   "id": "401879201",
@@ -2943,7 +2947,8 @@
   "writer": "Oliver Thomas",
   "url": "https://www.sportsmole.co.uk/football/leeds-united/preview/leeds-vs-fulham-prediction-team-news-lineups_611335.html",
   "seen": 1797618335622,
-  "result": "pending"
+  "result": "W",
+  "score": "0 – 3"
  },
  {
   "id": "401879199",
@@ -2960,7 +2965,8 @@
   "writer": "Oliver Thomas",
   "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-hull-city-prediction-team-news-lineups_611331.html",
   "seen": 1797618335622,
-  "result": "pending"
+  "result": "W",
+  "score": "1 – 2"
  },
  {
   "id": "401879200",
@@ -2994,7 +3000,8 @@
   "writer": "Matt Law",
   "url": "https://www.sportsmole.co.uk/football/valencia/preview/valencia-vs-espanyol-prediction-team-news-lineups_611406.html",
   "seen": 1797618335622,
-  "result": "pending"
+  "result": "L",
+  "score": "2 – 0"
  },
  {
   "id": "401882760",
@@ -5170,6 +5177,499 @@
   "writer": "Danny Lewis",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/brigham-young-cougars-vs-san-diego-state-aztecs-prediction-odds-2026-12-19/",
   "seen": 1797686148679,
+  "result": "pending"
+ },
+ {
+  "id": "401910147",
+  "start": 1797728400000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Dallas Mavericks"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bulls",
+  "line": "+6.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401910146",
+  "start": 1797724800000,
+  "league": "NBA",
+  "teams": [
+   "Orlando Magic",
+   "Atlanta Hawks"
+  ],
+  "kind": "Spread",
+  "name": "Atlanta Hawks",
+  "line": "-4.5",
+  "site": "Pickswise",
+  "writer": "Ben Dezell",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401910146",
+  "start": 1797724800000,
+  "league": "NBA",
+  "teams": [
+   "Orlando Magic",
+   "Atlanta Hawks"
+  ],
+  "kind": "Spread",
+  "name": "Atlanta Hawks",
+  "line": "-4.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892966",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Winner",
+  "name": "Los Angeles Kings",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892963",
+  "start": 1797712200000,
+  "league": "NHL",
+  "teams": [
+   "Utah Mammoth",
+   "Edmonton Oilers"
+  ],
+  "kind": "Winner",
+  "name": "Utah Mammoth",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Connor Grootenhuis",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892968",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "Dallas Stars",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Joe Williams",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892968",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "Dallas Stars",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892967",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Minnesota Wild"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 5.5",
+  "site": "Pickswise",
+  "writer": "Christopher Morais",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401918964",
+  "start": 1797724800000,
+  "league": "College basketball",
+  "teams": [
+   "NC State Wolfpack",
+   "Ole Miss Rebels"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 144.5",
+  "site": "Pickswise",
+  "writer": "Robby Nardini",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401925870",
+  "start": 1797730200000,
+  "league": "College basketball",
+  "teams": [
+   "Utah State Aggies",
+   "Tulsa Golden Hurricane"
+  ],
+  "kind": "Spread",
+  "name": "Tulsa Golden Hurricane",
+  "line": "+12.5",
+  "site": "Pickswise",
+  "writer": "Joe Williams",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401910145",
+  "start": 1797721200000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Spread",
+  "name": "Charlotte Hornets",
+  "line": "+4.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401910148",
+  "start": 1797732000000,
+  "league": "NBA",
+  "teams": [
+   "Los Angeles Lakers",
+   "Denver Nuggets"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "+5.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892962",
+  "start": 1797703200000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Florida Panthers"
+  ],
+  "kind": "Winner",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892963",
+  "start": 1797712200000,
+  "league": "NHL",
+  "teams": [
+   "Utah Mammoth",
+   "Edmonton Oilers"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892965",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Washington Capitals"
+  ],
+  "kind": "Winner",
+  "name": "Washington Capitals",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892967",
+  "start": 1797724800000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Minnesota Wild"
+  ],
+  "kind": "Winner",
+  "name": "Minnesota Wild",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401892969",
+  "start": 1797735600000,
+  "league": "NHL",
+  "teams": [
+   "San Jose Sharks",
+   "Vancouver Canucks"
+  ],
+  "kind": "Winner",
+  "name": "San Jose Sharks",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401878739",
+  "start": 1797775200000,
+  "league": "Premier League",
+  "teams": [
+   "Ipswich Town",
+   "Brighton & Hove Albion"
+  ],
+  "kind": "Prediction",
+  "name": "Brighton & Hove Albion",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401879198",
+  "start": 1797775200000,
+  "league": "Premier League",
+  "teams": [
+   "Everton",
+   "Nottingham Forest"
+  ],
+  "kind": "Prediction",
+  "name": "Nottingham Forest",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Ellis Stevens",
+  "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-everton-prediction-team-news-lineups_611466.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401878738",
+  "start": 1797775200000,
+  "league": "Premier League",
+  "teams": [
+   "Crystal Palace",
+   "Sunderland"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Saikat Mandal",
+  "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401879204",
+  "start": 1797784200000,
+  "league": "Premier League",
+  "teams": [
+   "Manchester United",
+   "Arsenal"
+  ],
+  "kind": "Prediction",
+  "name": "Arsenal",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Ben Knapton",
+  "url": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-utd-prediction-team-news-lineups_611440.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401882761",
+  "start": 1797787800000,
+  "league": "La Liga",
+  "teams": [
+   "Levante",
+   "Getafe"
+  ],
+  "kind": "Prediction",
+  "name": "Getafe",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Aishat Akanni",
+  "url": "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401874785",
+  "start": 1797775200000,
+  "league": "Serie A",
+  "teams": [
+   "Cagliari",
+   "Torino"
+  ],
+  "kind": "Prediction",
+  "name": "Torino",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/torino/preview/torino-vs-cagliari-prediction-team-news-lineups_611477.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401875118",
+  "start": 1797775200000,
+  "league": "Serie A",
+  "teams": [
+   "Monza",
+   "Venezia"
+  ],
+  "kind": "Prediction",
+  "name": "Venezia",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401875045",
+  "start": 1797786000000,
+  "league": "Serie A",
+  "teams": [
+   "Udinese",
+   "Genoa"
+  ],
+  "kind": "Prediction",
+  "name": "Genoa",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-udinese-prediction-team-news-lineups_611432.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401884697",
+  "start": 1797777000000,
+  "league": "Bundesliga",
+  "teams": [
+   "VfB Stuttgart",
+   "SC Freiburg"
+  ],
+  "kind": "Prediction",
+  "name": "SC Freiburg",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Sebastian Sternik",
+  "url": "https://www.sportsmole.co.uk/football/freiburg/preview/freiburg-vs-stuttgart-prediction-team-news-lineups_611503.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401884694",
+  "start": 1797784200000,
+  "league": "Bundesliga",
+  "teams": [
+   "TSG Hoffenheim",
+   "1. FC Union Berlin"
+  ],
+  "kind": "Prediction",
+  "name": "TSG Hoffenheim",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Lewis Nolan",
+  "url": "https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hoffenheim-prediction-team-news-lineups_611472.html",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401910145",
+  "start": 1797721200000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 206.5",
+  "site": "bettingexpert",
+  "writer": "Be Superman2000",
+  "url": "https://www.bettingexpert.com/basketball/charlotte-hornets-vs-portland-trail-blazers",
+  "seen": 1797703028013,
+  "result": "pending"
+ },
+ {
+  "id": "401918914",
+  "start": 1797782400000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Grambling Lady Tigers",
+   "Minnesota Golden Gophers"
+  ],
+  "kind": "Forecast",
+  "name": "Minnesota Golden Gophers",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918914",
+  "seen": 1797703028013,
   "result": "pending"
  }
 ]
