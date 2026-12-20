@@ -5072,7 +5072,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-bologna-prediction-team-news-lineups_611461.html",
   "seen": 1797686148679,
-  "result": "pending"
+  "result": "W",
+  "score": "3 – 1"
  },
  {
   "id": "401892961",
@@ -5629,7 +5630,8 @@
   "writer": "Seye Omidiora",
   "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "0 – 4"
  },
  {
   "id": "401879198",
@@ -5646,7 +5648,8 @@
   "writer": "Ellis Stevens",
   "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-everton-prediction-team-news-lineups_611466.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "1 – 2"
  },
  {
   "id": "401878738",
@@ -5663,7 +5666,8 @@
   "writer": "Saikat Mandal",
   "url": "https://www.sportsmole.co.uk/football/sunderland/preview/sunderland-vs-crystal-palace-prediction-team-news-lineups_611492.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "2 – 2"
  },
  {
   "id": "401879204",
@@ -5714,7 +5718,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/torino/preview/torino-vs-cagliari-prediction-team-news-lineups_611477.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "0 – 1"
  },
  {
   "id": "401875118",
@@ -5731,7 +5736,8 @@
   "writer": "Seye Omidiora",
   "url": "https://www.sportsmole.co.uk/football/venezia/preview/venezia-vs-monza-prediction-team-news-lineups_611481.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "L",
+  "score": "2 – 1"
  },
  {
   "id": "401875045",
@@ -9548,7 +9554,8 @@
   "writer": "Paul Boucher",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/ottawa-senators-vs-chicago-blackhawks-prediction-odds-2026-12-20/",
   "seen": 1797742908305,
-  "result": "pending"
+  "result": "W",
+  "score": "2 – 5"
  },
  {
   "id": "401892970",
@@ -9939,7 +9946,8 @@
   "writer": "Nick Lagouretos",
   "url": "https://pickdawgz.com/nhl-picks/blackhawks-vs-senators-prediction-12-20-2026-todays-nhl-picks/",
   "seen": 1797763921452,
-  "result": "pending"
+  "result": "W",
+  "score": "2 – 5"
  },
  {
   "id": "401892971",
@@ -10568,6 +10576,380 @@
   "writer": "Kevin Thompson",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-colorado-avalanche-prediction-odds-2026-12-20/",
   "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910155",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-10.5",
+  "site": "Pickswise",
+  "writer": "Ben Dezell",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401910150",
+  "start": 1797798600000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Toronto Raptors"
+  ],
+  "kind": "Spread",
+  "name": "Houston Rockets",
+  "line": "-7.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892974",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "New Jersey Devils"
+  ],
+  "kind": "Winner",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401919766",
+  "start": 1797800400000,
+  "league": "College basketball",
+  "teams": [
+   "Fairleigh Dickinson Knights",
+   "Nebraska Cornhuskers"
+  ],
+  "kind": "Spread",
+  "name": "Nebraska Cornhuskers",
+  "line": "-33.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/fairleigh-dickinson-vs-nebraska-prediction-12-20-2026-todays-college-basketball-picks/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401906858",
+  "start": 1797800400000,
+  "league": "College basketball",
+  "teams": [
+   "Marist Red Foxes",
+   "Tennessee Volunteers"
+  ],
+  "kind": "Spread",
+  "name": "Tennessee Volunteers",
+  "line": "-29.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/marist-vs-tennessee-prediction-12-20-2026-todays-college-basketball-picks/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401910151",
+  "start": 1797800400000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Memphis Grizzlies"
+  ],
+  "kind": "Spread",
+  "name": "Memphis Grizzlies",
+  "line": "-4.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892977",
+  "start": 1797814800000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Colorado Avalanche"
+  ],
+  "kind": "Spread",
+  "name": "Colorado Avalanche",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/nhl-picks/kraken-vs-avalanche-prediction-12-20-2026-todays-nhl-picks/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401910153",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Sacramento Kings",
+   "Miami Heat"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 233.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401910154",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Atlanta Hawks"
+  ],
+  "kind": "Winner",
+  "name": "Atlanta Hawks",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Brandon Sachs",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401910157",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "Milwaukee Bucks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 232.5",
+  "site": "Pickswise",
+  "writer": "Ben Dezell",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892971",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Detroit Red Wings"
+  ],
+  "kind": "Winner",
+  "name": "Tampa Bay Lightning",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Connor Grootenhuis",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892971",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Detroit Red Wings"
+  ],
+  "kind": "Winner",
+  "name": "Tampa Bay Lightning",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892972",
+  "start": 1797807600000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Buffalo Sabres"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6",
+  "site": "Pickswise",
+  "writer": "Mark Lammey",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892974",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "New Jersey Devils"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6",
+  "site": "Pickswise",
+  "writer": "Mark Lammey",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892970",
+  "start": 1797789600000,
+  "league": "NHL",
+  "teams": [
+   "Philadelphia Flyers",
+   "Boston Bruins"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia Flyers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892973",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "Winnipeg Jets",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892972",
+  "start": 1797807600000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Buffalo Sabres"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892975",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "New York Rangers",
+   "New York Islanders"
+  ],
+  "kind": "Winner",
+  "name": "New York Islanders",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892976",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Anaheim Ducks",
+   "Edmonton Oilers"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401892977",
+  "start": 1797814800000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Colorado Avalanche"
+  ],
+  "kind": "Winner",
+  "name": "Colorado Avalanche",
+  "line": "",
+  "site": "Covers",
+  "writer": "Chris Faria",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-20-2026",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401882763",
+  "start": 1797796800000,
+  "league": "La Liga",
+  "teams": [
+   "Real Madrid",
+   "Deportivo"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 3.5",
+  "site": "bettingexpert",
+  "writer": "Be The Doctorbr",
+  "url": "https://www.bettingexpert.com/football/deportivo-de-a-coruna-vs-real-madrid",
+  "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401874407",
+  "start": 1797868800000,
+  "league": "College football",
+  "teams": [
+   "App State Mountaineers",
+   "Middle Tennessee Blue Raiders"
+  ],
+  "kind": "Forecast",
+  "name": "App State Mountaineers",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874407",
+  "seen": 1797783051879,
   "result": "pending"
  }
 ]
