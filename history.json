@@ -3776,7 +3776,8 @@
   "writer": "Andrew Wilsher",
   "url": "https://www.pickswise.com/college-football/predictions/",
   "seen": 1797644566680,
-  "result": "pending"
+  "result": "L",
+  "score": "33 – 35"
  },
  {
   "id": "401935635",
@@ -4189,7 +4190,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/college-football/game/_/gameId/401874298",
   "seen": 1797644566680,
-  "result": "pending"
+  "result": "W",
+  "score": "33 – 35"
  },
  {
   "id": "401909793",
@@ -4224,7 +4226,8 @@
   "writer": "Joshua Davis",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/texas-tech-red-raiders-vs-miami-hurricanes-prediction-odds-2026-12-19/",
   "seen": 1797644566680,
-  "result": "pending"
+  "result": "W",
+  "score": "33 – 35"
  },
  {
   "id": "401873126",
@@ -4457,7 +4460,8 @@
   "writer": "Andrew Jett",
   "url": "https://pickdawgz.com/college-basketball-picks/byu-vs-san-diego-state-prediction-12-19-2026-todays-college-basketball-picks/",
   "seen": 1797663717878,
-  "result": "pending"
+  "result": "L",
+  "score": "69 – 70"
  },
  {
   "id": "401892964",
@@ -4618,7 +4622,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921677",
   "seen": 1797663717878,
-  "result": "pending"
+  "result": "L",
+  "score": "69 – 70"
  },
  {
   "id": "401915937",
@@ -4635,7 +4640,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401915937",
   "seen": 1797663717878,
-  "result": "pending"
+  "result": "W",
+  "score": "86 – 75"
  },
  {
   "id": "401910148",
@@ -5227,7 +5233,8 @@
   "writer": "Dimers model",
   "url": "https://www.dimers.com/bet-hub/nhl/schedule",
   "seen": 1797686148679,
-  "result": "pending"
+  "result": "W",
+  "score": "2 – 1"
  },
  {
   "id": "401910145",
@@ -5298,7 +5305,8 @@
   "writer": "Danny Lewis",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/brigham-young-cougars-vs-san-diego-state-aztecs-prediction-odds-2026-12-19/",
   "seen": 1797686148679,
-  "result": "pending"
+  "result": "W",
+  "score": "69 – 70"
  },
  {
   "id": "401910147",
@@ -5603,7 +5611,8 @@
   "writer": "Dustin Saracini",
   "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "2 – 1"
  },
  {
   "id": "401878739",
@@ -9573,6 +9582,992 @@
   "writer": "Jason Young",
   "url": "https://www.sportsgambler.com/betting-tips/nfl/detroit-lions-vs-minnesota-vikings-prediction-odds-2026-12-20/",
   "seen": 1797742908305,
+  "result": "pending"
+ },
+ {
+  "id": "401910152",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "Utah Jazz",
+  "line": "+7.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/cavaliers-vs-jazz-prediction-12-20-26-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910152",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "Utah Jazz",
+  "line": "+7.5",
+  "site": "Pickswise",
+  "writer": "Filip Tomic",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910152",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "Utah Jazz",
+  "line": "+7.5",
+  "site": "SportsGambler",
+  "writer": "Kyrone Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-cleveland-cavaliers-prediction-odds-6019957/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910151",
+  "start": 1797800400000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Memphis Grizzlies"
+  ],
+  "kind": "Spread",
+  "name": "Phoenix Suns",
+  "line": "+4.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/grizzlies-vs-suns-prediction-12-20-26-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910153",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Sacramento Kings",
+   "Miami Heat"
+  ],
+  "kind": "Spread",
+  "name": "Sacramento Kings",
+  "line": "+13.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/heat-vs-kings-prediction-12-20-26-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910158",
+  "start": 1797822000000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "LA Clippers"
+  ],
+  "kind": "Spread",
+  "name": "Indiana Pacers",
+  "line": "-3.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/pacers-vs-clippers-prediction-12-20-2026-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910158",
+  "start": 1797822000000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "LA Clippers"
+  ],
+  "kind": "Spread",
+  "name": "Indiana Pacers",
+  "line": "-3.5",
+  "site": "SportsGambler",
+  "writer": "Kyrone Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-la-clippers-prediction-odds-6019982/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910157",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "Milwaukee Bucks"
+  ],
+  "kind": "Spread",
+  "name": "Milwaukee Bucks",
+  "line": "+5.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-milwaukee-bucks-prediction-odds-6019980/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910149",
+  "start": 1797796800000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Brooklyn Nets"
+  ],
+  "kind": "Spread",
+  "name": "Washington Wizards",
+  "line": "+3.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/nets-vs-wizards-prediction-12-20-26-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910155",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-10.5",
+  "site": "SportsGambler",
+  "writer": "Elijah Jackson",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-orleans-pelicans-prediction-odds-6019958/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910150",
+  "start": 1797798600000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Toronto Raptors"
+  ],
+  "kind": "Spread",
+  "name": "Houston Rockets",
+  "line": "-7.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/raptors-vs-rockets-prediction-12-20-26-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910150",
+  "start": 1797798600000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Toronto Raptors"
+  ],
+  "kind": "Spread",
+  "name": "Houston Rockets",
+  "line": "-7.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/nba/houston-rockets-vs-toronto-raptors-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401873128",
+  "start": 1797789600000,
+  "league": "NFL",
+  "teams": [
+   "Baltimore Ravens",
+   "Pittsburgh Steelers"
+  ],
+  "kind": "Spread",
+  "name": "Baltimore Ravens",
+  "line": "+2.5",
+  "site": "FOX Sports",
+  "writer": "Will Hill",
+  "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-15-picks-best-bets-every-game-wills-wagers",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892974",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "New Jersey Devils"
+  ],
+  "kind": "Winner",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Sports Chat Place",
+  "writer": "David Racey",
+  "url": "https://sportschatplace.com/nhl-picks/devils-vs-predators-prediction-12-20-26-nhl-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892974",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "New Jersey Devils"
+  ],
+  "kind": "Winner",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/predators-vs-devils-prediction-12-20-2026-todays-nhl-picks/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401909703",
+  "start": 1797789600000,
+  "league": "College basketball",
+  "teams": [
+   "Houston Cougars",
+   "Florida State Seminoles"
+  ],
+  "kind": "Spread",
+  "name": "Houston Cougars",
+  "line": "-12.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/college-basketball/houston-vs-florida-state-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910156",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Boston Celtics"
+  ],
+  "kind": "Spread",
+  "name": "Boston Celtics",
+  "line": "-6.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/pistons-vs-celtics-prediction-12-20-2026-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910155",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Spread",
+  "name": "New Orleans Pelicans",
+  "line": "+10.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/spurs-vs-pelicans-prediction-12-20-2026-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910154",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Atlanta Hawks"
+  ],
+  "kind": "Spread",
+  "name": "Atlanta Hawks",
+  "line": "+1.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/thunder-vs-hawks-prediction-12-20-2026-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910157",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "Milwaukee Bucks"
+  ],
+  "kind": "Spread",
+  "name": "Golden State Warriors",
+  "line": "-5.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/warriors-vs-bucks-prediction-12-20-2026-nba-picks-today/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401891811",
+  "start": 1797771600000,
+  "league": "NHL",
+  "teams": [
+   "Chicago Blackhawks",
+   "Ottawa Senators"
+  ],
+  "kind": "Spread",
+  "name": "Ottawa Senators",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/blackhawks-vs-senators-prediction-12-20-2026-todays-nhl-picks/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892971",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Detroit Red Wings"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 6.5",
+  "site": "PickDawgz",
+  "writer": "David Racey",
+  "url": "https://pickdawgz.com/nhl-picks/lightning-vs-red-wings-prediction-12-20-2026-todays-nhl-picks/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892971",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Detroit Red Wings"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 6.5",
+  "site": "SportsGambler",
+  "writer": "Robert Carter",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-detroit-red-wings-prediction-odds-2026-12-20/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401909703",
+  "start": 1797789600000,
+  "league": "College basketball",
+  "teams": [
+   "Houston Cougars",
+   "Florida State Seminoles"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 149.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/college-basketball/houston-vs-florida-state-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401920433",
+  "start": 1797796800000,
+  "league": "College basketball",
+  "teams": [
+   "UConn Huskies",
+   "Virginia Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "Virginia Cavaliers",
+  "line": "+2.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/college-basketball/uconn-vs-virginia-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401920433",
+  "start": 1797796800000,
+  "league": "College basketball",
+  "teams": [
+   "UConn Huskies",
+   "Virginia Cavaliers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 143.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/college-basketball/uconn-vs-virginia-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910150",
+  "start": 1797798600000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Toronto Raptors"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 222.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/nba/houston-rockets-vs-toronto-raptors-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910149",
+  "start": 1797796800000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Brooklyn Nets"
+  ],
+  "kind": "Spread",
+  "name": "Brooklyn Nets",
+  "line": "-3.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/nba/washington-wizards-vs-brooklyn-nets-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910149",
+  "start": 1797796800000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Brooklyn Nets"
+  ],
+  "kind": "Spread",
+  "name": "Brooklyn Nets",
+  "line": "-3.5",
+  "site": "Pickswise",
+  "writer": "Filip Tomic",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910149",
+  "start": 1797796800000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Brooklyn Nets"
+  ],
+  "kind": "Spread",
+  "name": "Brooklyn Nets",
+  "line": "-3.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/washington-wizards-vs-brooklyn-nets-prediction-odds-6019953/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910149",
+  "start": 1797796800000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Brooklyn Nets"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 223.5",
+  "site": "StatSalt",
+  "writer": "Kim Smith",
+  "url": "https://statsalt.com/free-picks/nba/washington-wizards-vs-brooklyn-nets-picks-and-predictions-for-sunday-december-20-2026",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910154",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Atlanta Hawks"
+  ],
+  "kind": "Winner",
+  "name": "Atlanta Hawks",
+  "line": "",
+  "site": "SportsGambler",
+  "writer": "Kyrone Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-atlanta-hawks-prediction-odds-6019979/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401873135",
+  "start": 1797800700000,
+  "league": "NFL",
+  "teams": [
+   "New York Jets",
+   "Arizona Cardinals"
+  ],
+  "kind": "Spread",
+  "name": "New York Jets",
+  "line": "-5.5",
+  "site": "FOX Sports",
+  "writer": "Will Hill",
+  "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-15-picks-best-bets-every-game-wills-wagers",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910152",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 233.5",
+  "site": "bettingexpert",
+  "writer": "Be Superman2000",
+  "url": "https://www.bettingexpert.com/basketball/cleveland-cavaliers-vs-utah-jazz",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910149",
+  "start": 1797796800000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Brooklyn Nets"
+  ],
+  "kind": "Forecast",
+  "name": "Brooklyn Nets",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910150",
+  "start": 1797798600000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Toronto Raptors"
+  ],
+  "kind": "Forecast",
+  "name": "Houston Rockets",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910151",
+  "start": 1797800400000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Memphis Grizzlies"
+  ],
+  "kind": "Forecast",
+  "name": "Memphis Grizzlies",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910152",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Forecast",
+  "name": "Cleveland Cavaliers",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910153",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Sacramento Kings",
+   "Miami Heat"
+  ],
+  "kind": "Forecast",
+  "name": "Miami Heat",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910155",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Forecast",
+  "name": "San Antonio Spurs",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910156",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Boston Celtics"
+  ],
+  "kind": "Forecast",
+  "name": "Boston Celtics",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910157",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "Milwaukee Bucks"
+  ],
+  "kind": "Forecast",
+  "name": "Golden State Warriors",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910158",
+  "start": 1797822000000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "LA Clippers"
+  ],
+  "kind": "Forecast",
+  "name": "Indiana Pacers",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401873138",
+  "start": 1797816000000,
+  "league": "NFL",
+  "teams": [
+   "Detroit Lions",
+   "Minnesota Vikings"
+  ],
+  "kind": "Forecast",
+  "name": "Minnesota Vikings",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nfl/game/_/gameId/401873138",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910154",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Atlanta Hawks"
+  ],
+  "kind": "Forecast",
+  "name": "Oklahoma City Thunder",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892970",
+  "start": 1797789600000,
+  "league": "NHL",
+  "teams": [
+   "Philadelphia Flyers",
+   "Boston Bruins"
+  ],
+  "kind": "Forecast",
+  "name": "Boston Bruins",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892971",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Detroit Red Wings"
+  ],
+  "kind": "Forecast",
+  "name": "Tampa Bay Lightning",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892973",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Winnipeg Jets"
+  ],
+  "kind": "Forecast",
+  "name": "Dallas Stars",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892972",
+  "start": 1797807600000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Buffalo Sabres"
+  ],
+  "kind": "Forecast",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892976",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Anaheim Ducks",
+   "Edmonton Oilers"
+  ],
+  "kind": "Forecast",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892975",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "New York Rangers",
+   "New York Islanders"
+  ],
+  "kind": "Forecast",
+  "name": "New York Islanders",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892974",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "New Jersey Devils"
+  ],
+  "kind": "Forecast",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892977",
+  "start": 1797814800000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Colorado Avalanche"
+  ],
+  "kind": "Forecast",
+  "name": "Colorado Avalanche",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401913533",
+  "start": 1797813000000,
+  "league": "College basketball",
+  "teams": [
+   "Illinois Fighting Illini",
+   "Missouri Tigers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 170.5",
+  "site": "SportsGambler",
+  "writer": "Mike Allen",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/illinois-fighting-illini-vs-missouri-tigers-prediction-odds-2026-12-20/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401910156",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Boston Celtics"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 212.5",
+  "site": "SportsGambler",
+  "writer": "Kyrone Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/detroit-pistons-vs-boston-celtics-prediction-odds-6019981/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892975",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "New York Rangers",
+   "New York Islanders"
+  ],
+  "kind": "Winner",
+  "name": "New York Islanders",
+  "line": "",
+  "site": "SportsGambler",
+  "writer": "Robert Carter",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-rangers-vs-new-york-islanders-prediction-odds-2026-12-20/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892976",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "Anaheim Ducks",
+   "Edmonton Oilers"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "SportsGambler",
+  "writer": "Robert Carter",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-edmonton-oilers-prediction-odds-2026-12-20/",
+  "seen": 1797763921452,
+  "result": "pending"
+ },
+ {
+  "id": "401892977",
+  "start": 1797814800000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Colorado Avalanche"
+  ],
+  "kind": "Spread",
+  "name": "Colorado Avalanche",
+  "line": "-1.5",
+  "site": "SportsGambler",
+  "writer": "Kevin Thompson",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-colorado-avalanche-prediction-odds-2026-12-20/",
+  "seen": 1797763921452,
   "result": "pending"
  }
 ]
