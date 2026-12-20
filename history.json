@@ -5684,7 +5684,8 @@
   "writer": "Ben Knapton",
   "url": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-man-utd-prediction-team-news-lineups_611440.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "2 – 3"
  },
  {
   "id": "401882761",
@@ -5701,7 +5702,8 @@
   "writer": "Aishat Akanni",
   "url": "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "0 – 1"
  },
  {
   "id": "401874785",
@@ -5754,7 +5756,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-udinese-prediction-team-news-lineups_611432.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "L",
+  "score": "2 – 0"
  },
  {
   "id": "401884697",
@@ -5771,7 +5774,8 @@
   "writer": "Sebastian Sternik",
   "url": "https://www.sportsmole.co.uk/football/freiburg/preview/freiburg-vs-stuttgart-prediction-team-news-lineups_611503.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "1 – 2"
  },
  {
   "id": "401884694",
@@ -5788,7 +5792,8 @@
   "writer": "Lewis Nolan",
   "url": "https://www.sportsmole.co.uk/football/union-berlin/preview/union-berlin-vs-hoffenheim-prediction-team-news-lineups_611472.html",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "5 – 1"
  },
  {
   "id": "401910145",
@@ -5823,7 +5828,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918914",
   "seen": 1797703028013,
-  "result": "pending"
+  "result": "W",
+  "score": "52 – 122"
  },
  {
   "id": "401873129",
@@ -10950,6 +10956,448 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/college-football/game/_/gameId/401874407",
   "seen": 1797783051879,
+  "result": "pending"
+ },
+ {
+  "id": "401910153",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Sacramento Kings",
+   "Miami Heat"
+  ],
+  "kind": "Spread",
+  "name": "Sacramento Kings",
+  "line": "+13.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910155",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-10.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910150",
+  "start": 1797798600000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Toronto Raptors"
+  ],
+  "kind": "Spread",
+  "name": "Houston Rockets",
+  "line": "-7.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910151",
+  "start": 1797800400000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Memphis Grizzlies"
+  ],
+  "kind": "Spread",
+  "name": "Memphis Grizzlies",
+  "line": "-4.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910154",
+  "start": 1797811200000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Atlanta Hawks"
+  ],
+  "kind": "Spread",
+  "name": "Atlanta Hawks",
+  "line": "+1.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910158",
+  "start": 1797822000000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "LA Clippers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 224.5",
+  "site": "Pickswise",
+  "writer": "Aaron Taylor",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401892973",
+  "start": 1797804000000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "Winnipeg Jets",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Tyler Mortimer",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401892975",
+  "start": 1797811200000,
+  "league": "NHL",
+  "teams": [
+   "New York Rangers",
+   "New York Islanders"
+  ],
+  "kind": "Winner",
+  "name": "New York Islanders",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Tyler Mortimer",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401874408",
+  "start": 1797881400000,
+  "league": "College football",
+  "teams": [
+   "Western Michigan Broncos",
+   "Texas State Bobcats"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 55.5",
+  "site": "Pickswise",
+  "writer": "Chad Hartsock",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910152",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "Cleveland Cavaliers",
+  "line": "-7.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910156",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Boston Celtics"
+  ],
+  "kind": "Spread",
+  "name": "Boston Celtics",
+  "line": "-8.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910157",
+  "start": 1797814800000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "Milwaukee Bucks"
+  ],
+  "kind": "Spread",
+  "name": "Golden State Warriors",
+  "line": "-4.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910158",
+  "start": 1797822000000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "LA Clippers"
+  ],
+  "kind": "Spread",
+  "name": "Indiana Pacers",
+  "line": "-4.5",
+  "site": "Covers",
+  "writer": "Ed Scimia",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-20-2026",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401879202",
+  "start": 1797883200000,
+  "league": "Premier League",
+  "teams": [
+   "Aston Villa",
+   "Chelsea"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-aston-villa-prediction-team-news-lineups_611527.html",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910151",
+  "start": 1797800400000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Memphis Grizzlies"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 216.5",
+  "site": "bettingexpert",
+  "writer": "Be Superman2000",
+  "url": "https://www.bettingexpert.com/basketball/memphis-grizzlies-vs-phoenix-suns",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401910153",
+  "start": 1797807600000,
+  "league": "NBA",
+  "teams": [
+   "Sacramento Kings",
+   "Miami Heat"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 228.5",
+  "site": "bettingexpert",
+  "writer": "Be Superman2000",
+  "url": "https://www.bettingexpert.com/basketball/miami-heat-vs-sacramento-kings",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401921726",
+  "start": 1797876000000,
+  "league": "College basketball",
+  "teams": [
+   "South Carolina Upstate Spartans",
+   "Miami Hurricanes"
+  ],
+  "kind": "Forecast",
+  "name": "Miami Hurricanes",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921726",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401920814",
+  "start": 1797879600000,
+  "league": "College basketball",
+  "teams": [
+   "North Florida Ospreys",
+   "Texas A&M Aggies"
+  ],
+  "kind": "Forecast",
+  "name": "Texas A&M Aggies",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920814",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401927074",
+  "start": 1797872400000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Detroit Mercy Titans",
+   "Michigan Wolverines"
+  ],
+  "kind": "Forecast",
+  "name": "Michigan Wolverines",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927074",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401911516",
+  "start": 1797872400000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Radford Highlanders",
+   "Virginia Tech Hokies"
+  ],
+  "kind": "Forecast",
+  "name": "Virginia Tech Hokies",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401911516",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401918838",
+  "start": 1797876000000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Tennessee State Lady Tigers",
+   "Vanderbilt Commodores"
+  ],
+  "kind": "Forecast",
+  "name": "Vanderbilt Commodores",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918838",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401929335",
+  "start": 1797876900000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Ole Miss Rebels",
+   "South Dakota State Jackrabbits"
+  ],
+  "kind": "Forecast",
+  "name": "Ole Miss Rebels",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929335",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401918653",
+  "start": 1797879600000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "UL Monroe Warhawks",
+   "Oklahoma Sooners"
+  ],
+  "kind": "Forecast",
+  "name": "Oklahoma Sooners",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918653",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401922863",
+  "start": 1797883200000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Utah Utes",
+   "Arizona State Sun Devils"
+  ],
+  "kind": "Forecast",
+  "name": "Arizona State Sun Devils",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922863",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401874408",
+  "start": 1797881400000,
+  "league": "College football",
+  "teams": [
+   "Western Michigan Broncos",
+   "Texas State Bobcats"
+  ],
+  "kind": "Forecast",
+  "name": "Texas State Bobcats",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874408",
+  "seen": 1797797281361,
+  "result": "pending"
+ },
+ {
+  "id": "401874408",
+  "start": 1797881400000,
+  "league": "College football",
+  "teams": [
+   "Western Michigan Broncos",
+   "Texas State Bobcats"
+  ],
+  "kind": "Spread",
+  "name": "Western Michigan Broncos",
+  "line": "+13.5",
+  "site": "SportsGambler",
+  "writer": "Patrick Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/western-michigan-broncos-vs-texas-state-bobcats-prediction-odds-2026-12-21/",
+  "seen": 1797797281361,
   "result": "pending"
  }
 ]
