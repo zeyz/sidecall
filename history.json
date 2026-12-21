@@ -11246,7 +11246,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/college-football/game/_/gameId/401874407",
   "seen": 1797783051879,
-  "result": "pending"
+  "result": "W",
+  "score": "45 – 10"
  },
  {
   "id": "401910153",
@@ -11583,7 +11584,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927074",
   "seen": 1797797281361,
-  "result": "pending"
+  "result": "W",
+  "score": "44 – 81"
  },
  {
   "id": "401911516",
@@ -11600,7 +11602,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401911516",
   "seen": 1797797281361,
-  "result": "pending"
+  "result": "W",
+  "score": "46 – 89"
  },
  {
   "id": "401918838",
@@ -11770,7 +11773,8 @@
   "writer": "Eric Moore",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/appalachian-state-mountaineers-vs-middle-tennessee-blue-raiders-prediction-odds-2026-12-21/",
   "seen": 1797809725867,
-  "result": "pending"
+  "result": "L",
+  "score": "45 – 10"
  },
  {
   "id": "401909692",
@@ -12451,7 +12455,8 @@
   "writer": "Robert Nelson",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/detroit-mercy-titans-vs-michigan-wolverines-prediction-odds-2026-12-21/",
   "seen": 1797820922499,
-  "result": "pending"
+  "result": "W",
+  "score": "44 – 81"
  },
  {
   "id": "401873139",
@@ -12774,7 +12779,8 @@
   "writer": "Randy Chambers",
   "url": "https://pickdawgz.com/college-basketball-picks/detroit-mercy-vs-michigan-prediction-12-21-2026-todays-college-basketball-picks/",
   "seen": 1797846416944,
-  "result": "pending"
+  "result": "W",
+  "score": "44 – 81"
  },
  {
   "id": "401909692",
@@ -13607,6 +13613,618 @@
   "writer": "Paul Boucher",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-vancouver-canucks-prediction-odds-2026-12-21/",
   "seen": 1797846416944,
+  "result": "pending"
+ },
+ {
+  "id": "401910168",
+  "start": 1797910200000,
+  "league": "NBA",
+  "teams": [
+   "Denver Nuggets",
+   "LA Clippers"
+  ],
+  "kind": "Spread",
+  "name": "Denver Nuggets",
+  "line": "-8.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910164",
+  "start": 1797901200000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Minnesota Timberwolves"
+  ],
+  "kind": "Spread",
+  "name": "Phoenix Suns",
+  "line": "+9.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892979",
+  "start": 1797897600000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Florida Panthers"
+  ],
+  "kind": "Spread",
+  "name": "Florida Panthers",
+  "line": "-1.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nhl-picks/panthers-vs-blues-prediction-12-21-26-nhl-picks-today/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401921829",
+  "start": 1797890400000,
+  "league": "College basketball",
+  "teams": [
+   "Milwaukee Panthers",
+   "Vanderbilt Commodores"
+  ],
+  "kind": "Spread",
+  "name": "Vanderbilt Commodores",
+  "line": "-31.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/college-basketball-picks/milwaukee-vs-vanderbilt-prediction-12-21-2026-todays-college-basketball-picks/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401921771",
+  "start": 1797897600000,
+  "league": "College basketball",
+  "teams": [
+   "South Carolina State Bulldogs",
+   "West Virginia Mountaineers"
+  ],
+  "kind": "Spread",
+  "name": "South Carolina State Bulldogs",
+  "line": "+36.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/sc-state-vs-west-virginia-prediction-12-21-2026-todays-college-basketball-picks/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401911216",
+  "start": 1797895800000,
+  "league": "College basketball",
+  "teams": [
+   "Utah State Aggies",
+   "George Washington Revolutionaries"
+  ],
+  "kind": "Spread",
+  "name": "Utah State Aggies",
+  "line": "-9.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/college-basketball-picks/utah-state-vs-george-washington-prediction-12-21-2026-todays-college-basketball-picks/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401911216",
+  "start": 1797895800000,
+  "league": "College basketball",
+  "teams": [
+   "Utah State Aggies",
+   "George Washington Revolutionaries"
+  ],
+  "kind": "Spread",
+  "name": "Utah State Aggies",
+  "line": "-9.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910163",
+  "start": 1797899400000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Miami Heat"
+  ],
+  "kind": "Spread",
+  "name": "Miami Heat",
+  "line": "-8.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910160",
+  "start": 1797897600000,
+  "league": "NBA",
+  "teams": [
+   "New York Knicks",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "Cleveland Cavaliers",
+  "line": "-2.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892979",
+  "start": 1797897600000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Florida Panthers"
+  ],
+  "kind": "Winner",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/blues-vs-panthers-prediction-12-21-2026-todays-nhl-picks/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892979",
+  "start": 1797897600000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Florida Panthers"
+  ],
+  "kind": "Winner",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Neil Parker",
+  "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892982",
+  "start": 1797908400000,
+  "league": "NHL",
+  "teams": [
+   "Carolina Hurricanes",
+   "Vegas Golden Knights"
+  ],
+  "kind": "Winner",
+  "name": "Carolina Hurricanes",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "John Ryan",
+  "url": "https://pickdawgz.com/nhl-picks/hurricanes-vs-golden-knights-prediction-12-21-2026-todays-nhl-picks/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892982",
+  "start": 1797908400000,
+  "league": "NHL",
+  "teams": [
+   "Carolina Hurricanes",
+   "Vegas Golden Knights"
+  ],
+  "kind": "Winner",
+  "name": "Carolina Hurricanes",
+  "line": "",
+  "site": "Covers",
+  "writer": "Neil Parker",
+  "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892981",
+  "start": 1797904800000,
+  "league": "NHL",
+  "teams": [
+   "Utah Mammoth",
+   "Vancouver Canucks"
+  ],
+  "kind": "Spread",
+  "name": "Utah Mammoth",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/nhl-picks/mammoth-vs-canucks-prediction-12-21-2026-todays-nhl-picks/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910160",
+  "start": 1797897600000,
+  "league": "NBA",
+  "teams": [
+   "New York Knicks",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "New York Knicks",
+  "line": "+1.5",
+  "site": "Sportsbook Review",
+  "writer": "Coreyscott",
+  "url": "https://www.sportsbookreview.com/picks/nba/knicks-vs-cavaliers-prediction-odds-dec-21-2026/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892982",
+  "start": 1797908400000,
+  "league": "NHL",
+  "teams": [
+   "Carolina Hurricanes",
+   "Vegas Golden Knights"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 6.5",
+  "site": "Pickswise",
+  "writer": "Jon Yaremko",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910162",
+  "start": 1797899400000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Brooklyn Nets"
+  ],
+  "kind": "Spread",
+  "name": "Portland Trail Blazers",
+  "line": "-6.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910165",
+  "start": 1797901200000,
+  "league": "NBA",
+  "teams": [
+   "Memphis Grizzlies",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 226.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910164",
+  "start": 1797901200000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Minnesota Timberwolves"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 221.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910168",
+  "start": 1797910200000,
+  "league": "NBA",
+  "teams": [
+   "Denver Nuggets",
+   "LA Clippers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 233.5",
+  "site": "Pickswise",
+  "writer": "Aaron Taylor",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892980",
+  "start": 1797897600000,
+  "league": "NHL",
+  "teams": [
+   "Columbus Blue Jackets",
+   "Philadelphia Flyers"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia Flyers",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Connor Grootenhuis",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892980",
+  "start": 1797897600000,
+  "league": "NHL",
+  "teams": [
+   "Columbus Blue Jackets",
+   "Philadelphia Flyers"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia Flyers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Neil Parker",
+  "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401909692",
+  "start": 1797897600000,
+  "league": "College basketball",
+  "teams": [
+   "Texas Tech Red Raiders",
+   "Duke Blue Devils"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 140.5",
+  "site": "Pickswise",
+  "writer": "Sam Avellone",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401909748",
+  "start": 1797904800000,
+  "league": "College basketball",
+  "teams": [
+   "Northern Illinois Huskies",
+   "Arizona Wildcats"
+  ],
+  "kind": "Spread",
+  "name": "Northern Illinois Huskies",
+  "line": "+26.5",
+  "site": "Pickswise",
+  "writer": "Jason Fragomeni",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401874409",
+  "start": 1797964200000,
+  "league": "College football",
+  "teams": [
+   "Delaware Blue Hens",
+   "Miami (OH) RedHawks"
+  ],
+  "kind": "Spread",
+  "name": "Delaware Blue Hens",
+  "line": "-2.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910161",
+  "start": 1797897600000,
+  "league": "NBA",
+  "teams": [
+   "Sacramento Kings",
+   "Orlando Magic"
+  ],
+  "kind": "Spread",
+  "name": "Orlando Magic",
+  "line": "-11.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910159",
+  "start": 1797897600000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Spread",
+  "name": "Charlotte Hornets",
+  "line": "+2.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910166",
+  "start": 1797901200000,
+  "league": "NBA",
+  "teams": [
+   "Milwaukee Bucks",
+   "San Antonio Spurs"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-14.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910166",
+  "start": 1797901200000,
+  "league": "NBA",
+  "teams": [
+   "Milwaukee Bucks",
+   "San Antonio Spurs"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-14.5",
+  "site": "SportsGambler",
+  "writer": "Elijah Jackson",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-san-antonio-spurs-prediction-odds-6020007/",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910165",
+  "start": 1797901200000,
+  "league": "NBA",
+  "teams": [
+   "Memphis Grizzlies",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Spread",
+  "name": "Memphis Grizzlies",
+  "line": "-4.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401910167",
+  "start": 1797908400000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "-9.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401892981",
+  "start": 1797904800000,
+  "league": "NHL",
+  "teams": [
+   "Utah Mammoth",
+   "Vancouver Canucks"
+  ],
+  "kind": "Winner",
+  "name": "Utah Mammoth",
+  "line": "",
+  "site": "Covers",
+  "writer": "Neil Parker",
+  "url": "https://www.covers.com/nhl/moneyline-picks-monday-dec-21-2026",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401879202",
+  "start": 1797883200000,
+  "league": "Premier League",
+  "teams": [
+   "Aston Villa",
+   "Chelsea"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 2.5",
+  "site": "bettingexpert",
+  "writer": "Be Davidking",
+  "url": "https://www.bettingexpert.com/football/aston-villa-vs-chelsea",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401921807",
+  "start": 1797962400000,
+  "league": "College basketball",
+  "teams": [
+   "Sacred Heart Pioneers",
+   "Kentucky Wildcats"
+  ],
+  "kind": "Forecast",
+  "name": "Kentucky Wildcats",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921807",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401927067",
+  "start": 1797958800000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Old Dominion Monarchs",
+   "Illinois Fighting Illini"
+  ],
+  "kind": "Forecast",
+  "name": "Illinois Fighting Illini",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927067",
+  "seen": 1797882617474,
+  "result": "pending"
+ },
+ {
+  "id": "401874409",
+  "start": 1797964200000,
+  "league": "College football",
+  "teams": [
+   "Delaware Blue Hens",
+   "Miami (OH) RedHawks"
+  ],
+  "kind": "Forecast",
+  "name": "Miami (OH) RedHawks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874409",
+  "seen": 1797882617474,
   "result": "pending"
  }
 ]
