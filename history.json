@@ -15448,5 +15448,294 @@
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-seattle-kraken-prediction-odds-2026-12-22/",
   "seen": 1797929947477,
   "result": "pending"
+ },
+ {
+  "id": "401910171",
+  "start": 1797996600000,
+  "league": "NBA",
+  "teams": [
+   "Dallas Mavericks",
+   "Golden State Warriors"
+  ],
+  "kind": "Spread",
+  "name": "Dallas Mavericks",
+  "line": "+3.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/dallas-mavericks-vs-golden-state-warriors-prediction-odds-6020013/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401892987",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Winner",
+  "name": "Montreal Canadiens",
+  "line": "",
+  "site": "Sports Chat Place",
+  "writer": "David Racey",
+  "url": "https://sportschatplace.com/nhl-picks/blue-jackets-vs-canadiens-prediction-12-22-26-nhl-picks-today/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401892990",
+  "start": 1797987600000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Dallas Stars"
+  ],
+  "kind": "Spread",
+  "name": "Dallas Stars",
+  "line": "-1.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nhl-picks/stars-vs-flames-prediction-12-22-26-nhl-picks-today/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401892990",
+  "start": 1797987600000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Dallas Stars"
+  ],
+  "kind": "Spread",
+  "name": "Dallas Stars",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/flames-vs-stars-prediction-12-22-2026-todays-nhl-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401916295",
+  "start": 1797984000000,
+  "league": "College basketball",
+  "teams": [
+   "Fairleigh Dickinson Knights",
+   "Indiana Hoosiers"
+  ],
+  "kind": "Spread",
+  "name": "Indiana Hoosiers",
+  "line": "-36.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/college-basketball-picks/fairleigh-dickinson-vs-indiana-prediction-12-22-2026-todays-college-basketball-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401909794",
+  "start": 1797980400000,
+  "league": "College basketball",
+  "teams": [
+   "Indiana State Sycamores",
+   "Kansas Jayhawks"
+  ],
+  "kind": "Spread",
+  "name": "Kansas Jayhawks",
+  "line": "-31.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/indiana-state-vs-kansas-prediction-12-22-2026-todays-college-basketball-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401925759",
+  "start": 1797980400000,
+  "league": "College basketball",
+  "teams": [
+   "Oakland Golden Grizzlies",
+   "Michigan State Spartans"
+  ],
+  "kind": "Spread",
+  "name": "Oakland Golden Grizzlies",
+  "line": "+26.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/oakland-vs-michigan-state-prediction-12-22-2026-todays-college-basketball-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401926139",
+  "start": 1797973200000,
+  "league": "College basketball",
+  "teams": [
+   "UC Riverside Highlanders",
+   "UCLA Bruins"
+  ],
+  "kind": "Spread",
+  "name": "UCLA Bruins",
+  "line": "-29.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/college-basketball-picks/uc-riverside-vs-ucla-prediction-12-22-2026-todays-college-basketball-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401926775",
+  "start": 1797994800000,
+  "league": "College basketball",
+  "teams": [
+   "Western Michigan Broncos",
+   "USC Trojans"
+  ],
+  "kind": "Spread",
+  "name": "USC Trojans",
+  "line": "-21.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/western-michigan-vs-usc-prediction-12-22-2026-todays-college-basketball-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401892987",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/nhl-picks/canadiens-vs-blue-jackets-prediction-12-22-2026-todays-nhl-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401892993",
+  "start": 1797993000000,
+  "league": "NHL",
+  "teams": [
+   "Vegas Golden Knights",
+   "Anaheim Ducks"
+  ],
+  "kind": "Winner",
+  "name": "Vegas Golden Knights",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nhl-picks/golden-knights-vs-ducks-prediction-12-22-2026-todays-nhl-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401892989",
+  "start": 1797987600000,
+  "league": "NHL",
+  "teams": [
+   "Winnipeg Jets",
+   "Nashville Predators"
+  ],
+  "kind": "Winner",
+  "name": "Nashville Predators",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/jets-vs-predators-prediction-12-22-2026-todays-nhl-picks/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401910169",
+  "start": 1797984000000,
+  "league": "NBA",
+  "teams": [
+   "Toronto Raptors",
+   "Washington Wizards"
+  ],
+  "kind": "Winner",
+  "name": "Toronto Raptors",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-22-2026",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401910170",
+  "start": 1797987600000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Oklahoma City Thunder"
+  ],
+  "kind": "Winner",
+  "name": "Oklahoma City Thunder",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-22-2026",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401910170",
+  "start": 1797987600000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Oklahoma City Thunder"
+  ],
+  "kind": "Winner",
+  "name": "Oklahoma City Thunder",
+  "line": "",
+  "site": "Sportsbook Review",
+  "writer": "Shanethurston",
+  "url": "https://www.sportsbookreview.com/picks/nba/pistons-vs-thunder-prediction-odds-dec-22-2026/",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401910171",
+  "start": 1797996600000,
+  "league": "NBA",
+  "teams": [
+   "Dallas Mavericks",
+   "Golden State Warriors"
+  ],
+  "kind": "Winner",
+  "name": "Golden State Warriors",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-22-2026",
+  "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401910171",
+  "start": 1797996600000,
+  "league": "NBA",
+  "teams": [
+   "Dallas Mavericks",
+   "Golden State Warriors"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 227.5",
+  "site": "Sportsbook Review",
+  "writer": "Shanethurston",
+  "url": "https://www.sportsbookreview.com/picks/nba/mavericks-vs-warriors-prediction-odds-dec-22-2026/",
+  "seen": 1797958059375,
+  "result": "pending"
  }
 ]
