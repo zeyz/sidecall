@@ -14340,7 +14340,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921807",
   "seen": 1797882617474,
-  "result": "pending"
+  "result": "W",
+  "score": "66 – 91"
  },
  {
   "id": "401927067",
@@ -14357,7 +14358,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927067",
   "seen": 1797882617474,
-  "result": "pending"
+  "result": "W",
+  "score": "43 – 110"
  },
  {
   "id": "401874409",
@@ -14682,7 +14684,8 @@
   "writer": "Duante Johnson",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/sacred-heart-pioneers-vs-kentucky-wildcats-prediction-odds-2026-12-22/",
   "seen": 1797905418670,
-  "result": "pending"
+  "result": "L",
+  "score": "66 – 91"
  },
  {
   "id": "401926139",
@@ -14886,7 +14889,8 @@
   "writer": "Randy Chambers",
   "url": "https://pickdawgz.com/college-basketball-picks/sacred-heart-vs-kentucky-prediction-12-22-2026-todays-college-basketball-picks/",
   "seen": 1797929947477,
-  "result": "pending"
+  "result": "W",
+  "score": "66 – 91"
  },
  {
   "id": "401910169",
@@ -15736,6 +15740,312 @@
   "writer": "Shanethurston",
   "url": "https://www.sportsbookreview.com/picks/nba/mavericks-vs-warriors-prediction-odds-dec-22-2026/",
   "seen": 1797958059375,
+  "result": "pending"
+ },
+ {
+  "id": "401892987",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Winner",
+  "name": "Montreal Canadiens",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892993",
+  "start": 1797993000000,
+  "league": "NHL",
+  "teams": [
+   "Vegas Golden Knights",
+   "Anaheim Ducks"
+  ],
+  "kind": "Winner",
+  "name": "Vegas Golden Knights",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892989",
+  "start": 1797987600000,
+  "league": "NHL",
+  "teams": [
+   "Winnipeg Jets",
+   "Nashville Predators"
+  ],
+  "kind": "Winner",
+  "name": "Nashville Predators",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892988",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "Toronto Maple Leafs",
+   "Detroit Red Wings"
+  ],
+  "kind": "Winner",
+  "name": "Detroit Red Wings",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892983",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Tampa Bay Lightning"
+  ],
+  "kind": "Winner",
+  "name": "Tampa Bay Lightning",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892984",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "Boston Bruins",
+   "New York Islanders"
+  ],
+  "kind": "Winner",
+  "name": "Boston Bruins",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892985",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "New Jersey Devils",
+   "New York Rangers"
+  ],
+  "kind": "Winner",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892986",
+  "start": 1797984000000,
+  "league": "NHL",
+  "teams": [
+   "Buffalo Sabres",
+   "Pittsburgh Penguins"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892990",
+  "start": 1797987600000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Dallas Stars"
+  ],
+  "kind": "Winner",
+  "name": "Dallas Stars",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892991",
+  "start": 1797987600000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Minnesota Wild"
+  ],
+  "kind": "Winner",
+  "name": "Minnesota Wild",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892992",
+  "start": 1797993600000,
+  "league": "NHL",
+  "teams": [
+   "San Jose Sharks",
+   "Seattle Kraken"
+  ],
+  "kind": "Winner",
+  "name": "San Jose Sharks",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-22-2026",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892991",
+  "start": 1797987600000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Minnesota Wild"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 5.5",
+  "site": "RotoWire",
+  "writer": "Daniel Dobish",
+  "url": "https://www.rotowire.com/hockey/article/expert-nhl-betting-picks-today-tuesday-dec-22-152953",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892993",
+  "start": 1797993000000,
+  "league": "NHL",
+  "teams": [
+   "Vegas Golden Knights",
+   "Anaheim Ducks"
+  ],
+  "kind": "Winner",
+  "name": "Anaheim Ducks",
+  "line": "",
+  "site": "RotoWire",
+  "writer": "Daniel Dobish",
+  "url": "https://www.rotowire.com/hockey/article/expert-nhl-betting-picks-today-tuesday-dec-22-152953",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401892993",
+  "start": 1797993000000,
+  "league": "NHL",
+  "teams": [
+   "Vegas Golden Knights",
+   "Anaheim Ducks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 6.5",
+  "site": "RotoWire",
+  "writer": "Daniel Dobish",
+  "url": "https://www.rotowire.com/hockey/article/expert-nhl-betting-picks-today-tuesday-dec-22-152953",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401920578",
+  "start": 1798056000000,
+  "league": "College basketball",
+  "teams": [
+   "Georgetown Hoyas",
+   "UConn Huskies"
+  ],
+  "kind": "Forecast",
+  "name": "UConn Huskies",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920578",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401923024",
+  "start": 1798048800000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "UConn Huskies",
+   "Villanova Wildcats"
+  ],
+  "kind": "Forecast",
+  "name": "UConn Huskies",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923024",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401874412",
+  "start": 1798052400000,
+  "league": "College football",
+  "teams": [
+   "Louisiana Ragin' Cajuns",
+   "Jacksonville State Gamecocks"
+  ],
+  "kind": "Forecast",
+  "name": "Louisiana Ragin' Cajuns",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874412",
+  "seen": 1797976745964,
+  "result": "pending"
+ },
+ {
+  "id": "401874412",
+  "start": 1798052400000,
+  "league": "College football",
+  "teams": [
+   "Louisiana Ragin' Cajuns",
+   "Jacksonville State Gamecocks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 48.5",
+  "site": "SportsGambler",
+  "writer": "Peter Taylor",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/louisiana-lafayette-ragin-cajuns-vs-jacksonville-state-gamecocks-prediction-odds-2026-12-23/",
+  "seen": 1797976745964,
   "result": "pending"
  }
 ]
