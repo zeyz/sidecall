@@ -17773,5 +17773,209 @@
   "url": "https://www.sportsgambler.com/betting-tips/basketball/denver-nuggets-vs-la-lakers-prediction-odds-6019990/",
   "seen": 1798016932934,
   "result": "pending"
+ },
+ {
+  "id": "401915245",
+  "start": 1798072200000,
+  "league": "College football",
+  "teams": [
+   "Stanford Cardinal",
+   "Oregon State Beavers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 64.5",
+  "site": "Pickswise",
+  "writer": "Andrew Wilsher",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910186",
+  "start": 1798083000000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "LA Clippers"
+  ],
+  "kind": "Spread",
+  "name": "Golden State Warriors",
+  "line": "-4.5",
+  "site": "Pickswise",
+  "writer": "Aaron Taylor",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910186",
+  "start": 1798083000000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "LA Clippers"
+  ],
+  "kind": "Spread",
+  "name": "Golden State Warriors",
+  "line": "-4.5",
+  "site": "SportsGambler",
+  "writer": "Elijah Jackson",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-la-clippers-prediction-odds-6019983/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910184",
+  "start": 1798081200000,
+  "league": "NBA",
+  "teams": [
+   "Denver Nuggets",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "-4.5",
+  "site": "Pickswise",
+  "writer": "Brandon Sachs",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910182",
+  "start": 1798074000000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Spread",
+  "name": "Oklahoma City Thunder",
+  "line": "+1.5",
+  "site": "Pickswise",
+  "writer": "Ben Dezell",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910185",
+  "start": 1798081200000,
+  "league": "NBA",
+  "teams": [
+   "Dallas Mavericks",
+   "Sacramento Kings"
+  ],
+  "kind": "Spread",
+  "name": "Dallas Mavericks",
+  "line": "-5.5",
+  "site": "SportsGambler",
+  "writer": "Elijah Jackson",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/dallas-mavericks-vs-sacramento-kings-prediction-odds-6019991/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910172",
+  "start": 1798070400000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Atlanta Hawks"
+  ],
+  "kind": "Spread",
+  "name": "Atlanta Hawks",
+  "line": "-1.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910173",
+  "start": 1798070400000,
+  "league": "NBA",
+  "teams": [
+   "Charlotte Hornets",
+   "Orlando Magic"
+  ],
+  "kind": "Winner",
+  "name": "Charlotte Hornets",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910177",
+  "start": 1798072200000,
+  "league": "NBA",
+  "teams": [
+   "Chicago Bulls",
+   "Miami Heat"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 237.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910180",
+  "start": 1798074000000,
+  "league": "NBA",
+  "teams": [
+   "Toronto Raptors",
+   "Memphis Grizzlies"
+  ],
+  "kind": "Spread",
+  "name": "Memphis Grizzlies",
+  "line": "-7",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910181",
+  "start": 1798074000000,
+  "league": "NBA",
+  "teams": [
+   "Minnesota Timberwolves",
+   "Milwaukee Bucks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 228.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401910183",
+  "start": 1798077600000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "Phoenix Suns"
+  ],
+  "kind": "Spread",
+  "name": "Indiana Pacers",
+  "line": "+2.5",
+  "site": "Pickswise",
+  "writer": "Ben Dezell",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798043941044,
+  "result": "pending"
  }
 ]
