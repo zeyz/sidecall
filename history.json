@@ -16104,7 +16104,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923024",
   "seen": 1797976745964,
-  "result": "pending"
+  "result": "W",
+  "score": "99 – 79"
  },
  {
   "id": "401874412",
@@ -17976,6 +17977,142 @@
   "writer": "Ben Dezell",
   "url": "https://www.pickswise.com/nba/predictions/",
   "seen": 1798043941044,
+  "result": "pending"
+ },
+ {
+  "id": "401874415",
+  "start": 1798140600000,
+  "league": "College football",
+  "teams": [
+   "Wyoming Cowboys",
+   "Tulane Green Wave"
+  ],
+  "kind": "Spread",
+  "name": "Wyoming Cowboys",
+  "line": "-2.5",
+  "site": "PickDawgz",
+  "writer": "Andrew Jett",
+  "url": "https://pickdawgz.com/college-football-picks/wyoming-vs-tulane-prediction-12-24-2026-todays-college-football-picks/",
+  "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401910175",
+  "start": 1798072200000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Boston Celtics"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 216.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401910179",
+  "start": 1798072200000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Philadelphia 76ers"
+  ],
+  "kind": "Spread",
+  "name": "Houston Rockets",
+  "line": "-5.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401910179",
+  "start": 1798072200000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Philadelphia 76ers"
+  ],
+  "kind": "Spread",
+  "name": "Houston Rockets",
+  "line": "-5.5",
+  "site": "Sportsbook Review",
+  "writer": "Coreyscott",
+  "url": "https://www.sportsbookreview.com/picks/nba/rockets-vs-76ers-prediction-odds-dec-23-2026/",
+  "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401874415",
+  "start": 1798140600000,
+  "league": "College football",
+  "teams": [
+   "Wyoming Cowboys",
+   "Tulane Green Wave"
+  ],
+  "kind": "Spread",
+  "name": "Wyoming Cowboys",
+  "line": "-1.5",
+  "site": "Pickswise",
+  "writer": "Joe Williams",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401874415",
+  "start": 1798140600000,
+  "league": "College football",
+  "teams": [
+   "Wyoming Cowboys",
+   "Tulane Green Wave"
+  ],
+  "kind": "Forecast",
+  "name": "Tulane Green Wave",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874415",
+  "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401874415",
+  "start": 1798140600000,
+  "league": "College football",
+  "teams": [
+   "Wyoming Cowboys",
+   "Tulane Green Wave"
+  ],
+  "kind": "Winner",
+  "name": "Wyoming Cowboys",
+  "line": "",
+  "site": "SportsGambler",
+  "writer": "Eric Moore",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/wyoming-cowboys-vs-tulane-green-wave-prediction-odds-2026-12-24/",
+  "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401910184",
+  "start": 1798081200000,
+  "league": "NBA",
+  "teams": [
+   "Denver Nuggets",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "-3.5",
+  "site": "Sportsbook Review",
+  "writer": "Coreyscott",
+  "url": "https://www.sportsbookreview.com/picks/nba/nuggets-vs-lakers-prediction-odds-dec-23-2026/",
+  "seen": 1798061865938,
   "result": "pending"
  }
 ]
