@@ -16087,7 +16087,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920578",
   "seen": 1797976745964,
-  "result": "pending"
+  "result": "W",
+  "score": "63 – 87"
  },
  {
   "id": "401923024",
@@ -16122,7 +16123,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/college-football/game/_/gameId/401874412",
   "seen": 1797976745964,
-  "result": "pending"
+  "result": "W",
+  "score": "31 – 25"
  },
  {
   "id": "401874412",
@@ -16139,7 +16141,8 @@
   "writer": "Peter Taylor",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/louisiana-lafayette-ragin-cajuns-vs-jacksonville-state-gamecocks-prediction-odds-2026-12-23/",
   "seen": 1797976745964,
-  "result": "pending"
+  "result": "W",
+  "score": "31 – 25"
  },
  {
   "id": "401920578",
@@ -16156,7 +16159,8 @@
   "writer": "Andrew",
   "url": "https://sportschatplace.com/college-basketball-picks/uconn-vs-georgetown-prediction-12-23-26-college-basketball-picks-today/",
   "seen": 1797992494924,
-  "result": "pending"
+  "result": "W",
+  "score": "63 – 87"
  },
  {
   "id": "401874414",
@@ -16277,7 +16281,8 @@
   "writer": "Joe Williams",
   "url": "https://www.pickswise.com/college-football/predictions/",
   "seen": 1797992494924,
-  "result": "pending"
+  "result": "L",
+  "score": "31 – 25"
  },
  {
   "id": "401874413",
@@ -16294,7 +16299,8 @@
   "writer": "Ben Dezell",
   "url": "https://www.pickswise.com/college-football/predictions/",
   "seen": 1797992494924,
-  "result": "pending"
+  "result": "W",
+  "score": "7 – 31"
  },
  {
   "id": "401910172",
@@ -16566,7 +16572,8 @@
   "writer": "Mike Allen",
   "url": "https://www.sportsgambler.com/betting-tips/basketball/georgetown-hoyas-vs-uconn-huskies-prediction-odds-2026-12-23/",
   "seen": 1797992494924,
-  "result": "pending"
+  "result": "W",
+  "score": "63 – 87"
  },
  {
   "id": "401874413",
@@ -16583,7 +16590,8 @@
   "writer": "Eric Moore",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/utsa-roadrunners-vs-air-force-falcons-prediction-odds-2026-12-23/",
   "seen": 1797992494924,
-  "result": "pending"
+  "result": "W",
+  "score": "7 – 31"
  },
  {
   "id": "401915245",
@@ -16634,7 +16642,8 @@
   "writer": "Chris Ruffolo",
   "url": "https://sportschatplace.com/college-football-picks/air-force-vs-utsa-prediction-football-picks-today-12-23-26/",
   "seen": 1798016932934,
-  "result": "pending"
+  "result": "W",
+  "score": "7 – 31"
  },
  {
   "id": "401915245",
@@ -17144,7 +17153,8 @@
   "writer": "Randy Chambers",
   "url": "https://pickdawgz.com/college-football-picks/utsa-vs-air-force-prediction-12-23-2026-todays-college-football-picks/",
   "seen": 1798016932934,
-  "result": "pending"
+  "result": "L",
+  "score": "7 – 31"
  },
  {
   "id": "401910174",
@@ -17263,7 +17273,8 @@
   "writer": "Napier Montgomery",
   "url": "https://www.pickswise.com/college-basketball/predictions/",
   "seen": 1798016932934,
-  "result": "pending"
+  "result": "L",
+  "score": "63 – 87"
  },
  {
   "id": "401920577",
@@ -18113,6 +18124,346 @@
   "writer": "Coreyscott",
   "url": "https://www.sportsbookreview.com/picks/nba/nuggets-vs-lakers-prediction-odds-dec-23-2026/",
   "seen": 1798061865938,
+  "result": "pending"
+ },
+ {
+  "id": "401874416",
+  "start": 1798156800000,
+  "league": "College football",
+  "teams": [
+   "San Diego State Aztecs",
+   "UNLV Rebels"
+  ],
+  "kind": "Spread",
+  "name": "UNLV Rebels",
+  "line": "-3",
+  "site": "Sports Chat Place",
+  "writer": "David Racey",
+  "url": "https://sportschatplace.com/college-football-picks/unlv-vs-san-diego-state-prediction-football-picks-today-12-24-26/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Spread",
+  "name": "Philadelphia Eagles",
+  "line": "+7",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nfl-picks/eagles-vs-texans-prediction-12-24-26-nfl-picks-today/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Spread",
+  "name": "Houston Texans",
+  "line": "-7.0",
+  "site": "Doc's Sports",
+  "writer": "Tony Sink",
+  "url": "https://www.docsports.com/free-picks/nfl/2026/houston-texans-vs-philadelphia-eagles-prediction-12-24-2026-nfl-picks-best-bets-odds-week-16.html",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 36.5",
+  "site": "Pickswise",
+  "writer": "Chris Farley",
+  "url": "https://www.pickswise.com/nfl/predictions/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401874416",
+  "start": 1798156800000,
+  "league": "College football",
+  "teams": [
+   "San Diego State Aztecs",
+   "UNLV Rebels"
+  ],
+  "kind": "Spread",
+  "name": "UNLV Rebels",
+  "line": "-2.5",
+  "site": "Pickswise",
+  "writer": "Aaron Taylor",
+  "url": "https://www.pickswise.com/college-football/predictions/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401874416",
+  "start": 1798156800000,
+  "league": "College football",
+  "teams": [
+   "San Diego State Aztecs",
+   "UNLV Rebels"
+  ],
+  "kind": "Spread",
+  "name": "UNLV Rebels",
+  "line": "-2.5",
+  "site": "SportsGambler",
+  "writer": "Peter Taylor",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/san-diego-state-aztecs-vs-unlv-rebels-prediction-odds-2026-12-24/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Pete Prisco",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jared Dubin",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Ryan Wilson",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Tyler Sullivan",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Dave Richard",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia Eagles",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "John Breech",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401910183",
+  "start": 1798077600000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "Phoenix Suns"
+  ],
+  "kind": "Winner",
+  "name": "Phoenix Suns",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-23-2026",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401910184",
+  "start": 1798081200000,
+  "league": "NBA",
+  "teams": [
+   "Denver Nuggets",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Winner",
+  "name": "Denver Nuggets",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-23-2026",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401910185",
+  "start": 1798081200000,
+  "league": "NBA",
+  "teams": [
+   "Dallas Mavericks",
+   "Sacramento Kings"
+  ],
+  "kind": "Winner",
+  "name": "Sacramento Kings",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-23-2026",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401910186",
+  "start": 1798083000000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "LA Clippers"
+  ],
+  "kind": "Winner",
+  "name": "Golden State Warriors",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-23-2026",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Forecast",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nfl/game/_/gameId/401873140",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Forecast",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nfl/schedule",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401874416",
+  "start": 1798156800000,
+  "league": "College football",
+  "teams": [
+   "San Diego State Aztecs",
+   "UNLV Rebels"
+  ],
+  "kind": "Forecast",
+  "name": "UNLV Rebels",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874416",
+  "seen": 1798077419998,
+  "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 36.5",
+  "site": "SportsGambler",
+  "writer": "Jason Young",
+  "url": "https://www.sportsgambler.com/betting-tips/nfl/houston-texans-vs-philadelphia-eagles-prediction-odds-2026-12-24/",
+  "seen": 1798077419998,
   "result": "pending"
  }
 ]
