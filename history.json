@@ -18605,5 +18605,600 @@
   "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
   "seen": 1798129845807,
   "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Spread",
+  "name": "Denver Broncos",
+  "line": "+3",
+  "site": "PickDawgz",
+  "writer": "David Racey",
+  "url": "https://pickdawgz.com/nfl-picks/bills-vs-broncos-prediction-12-25-2026-todays-nfl-picks/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Spread",
+  "name": "Buffalo Bills",
+  "line": "-3.0",
+  "site": "Doc's Sports",
+  "writer": "Josh Schonwald",
+  "url": "https://www.docsports.com/free-picks/nfl/2026/buffalo-bills-vs-denver-broncos-prediction-12-25-2026-nfl-picks-best-bets-odds-week-16.html",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bears",
+  "line": "-4.0",
+  "site": "Doc's Sports",
+  "writer": "Guy Bruhn",
+  "url": "https://www.docsports.com/free-picks/nfl/2026/green-bay-packers-vs-chicago-bears-prediction-12-25-2026-nfl-picks-best-bets-odds-week-16.html",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-3.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Spread",
+  "name": "Miami Heat",
+  "line": "+6.5",
+  "site": "Pickswise",
+  "writer": "Filip Tomic",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bears",
+  "line": "-3.5",
+  "site": "Pickswise",
+  "writer": "Ricky Dimon",
+  "url": "https://www.pickswise.com/nfl/predictions/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bears",
+  "line": "-3.5",
+  "site": "SportsGambler",
+  "writer": "Scott Miller",
+  "url": "https://www.sportsgambler.com/betting-tips/nfl/green-bay-packers-vs-chicago-bears-prediction-odds-2026-12-25/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 48.5",
+  "site": "Pickswise",
+  "writer": "Ricky Dimon",
+  "url": "https://www.pickswise.com/nfl/predictions/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 51.5",
+  "site": "Pickswise",
+  "writer": "Ricky Dimon",
+  "url": "https://www.pickswise.com/nfl/predictions/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Spread",
+  "name": "Buffalo Bills",
+  "line": "-3",
+  "site": "Pickswise",
+  "writer": "Ricky Dimon",
+  "url": "https://www.pickswise.com/nfl/predictions/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Pete Prisco",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jared Dubin",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Ryan Wilson",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "John Breech",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Tyler Sullivan",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Dave Richard",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jamey Eisenberg",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Pete Prisco",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jared Dubin",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Ryan Wilson",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "John Breech",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Tyler Sullivan",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jamey Eisenberg",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Winner",
+  "name": "Denver Broncos",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Dave Richard",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Winner",
+  "name": "New York Knicks",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-friday-dec-25-2026",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Winner",
+  "name": "Boston Celtics",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-friday-dec-25-2026",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Forecast",
+  "name": "San Antonio Spurs",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nba/game/_/gameId/401909097",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Forecast",
+  "name": "San Antonio Spurs",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Forecast",
+  "name": "Boston Celtics",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nba/game/_/gameId/401909098",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Forecast",
+  "name": "Boston Celtics",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Forecast",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nfl/game/_/gameId/401873141",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873141",
+  "start": 1798221600000,
+  "league": "NFL",
+  "teams": [
+   "Green Bay Packers",
+   "Chicago Bears"
+  ],
+  "kind": "Forecast",
+  "name": "Chicago Bears",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nfl/schedule",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Forecast",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nfl/game/_/gameId/401873142",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Forecast",
+  "name": "Buffalo Bills",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nfl/schedule",
+  "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401873142",
+  "start": 1798234200000,
+  "league": "NFL",
+  "teams": [
+   "Buffalo Bills",
+   "Denver Broncos"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 52.5",
+  "site": "SportsGambler",
+  "writer": "Scott Miller",
+  "url": "https://www.sportsgambler.com/betting-tips/nfl/buffalo-bills-vs-denver-broncos-prediction-odds-2026-12-25/",
+  "seen": 1798148133078,
+  "result": "pending"
  }
 ]
