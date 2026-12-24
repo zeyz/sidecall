@@ -18588,5 +18588,22 @@
   "url": "https://pickdawgz.com/college-football-picks/san-diego-state-vs-unlv-prediction-12-24-2026-todays-college-football-picks/",
   "seen": 1798102354660,
   "result": "pending"
+ },
+ {
+  "id": "401873140",
+  "start": 1798161300000,
+  "league": "NFL",
+  "teams": [
+   "Houston Texans",
+   "Philadelphia Eagles"
+  ],
+  "kind": "Winner",
+  "name": "Houston Texans",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jamey Eisenberg",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798129845807,
+  "result": "pending"
  }
 ]
