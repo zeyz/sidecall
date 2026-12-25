@@ -18103,7 +18103,8 @@
   "writer": "Andrew Jett",
   "url": "https://pickdawgz.com/college-football-picks/wyoming-vs-tulane-prediction-12-24-2026-todays-college-football-picks/",
   "seen": 1798061865938,
-  "result": "pending"
+  "result": "W",
+  "score": "34 – 26"
  },
  {
   "id": "401910175",
@@ -18174,7 +18175,8 @@
   "writer": "Joe Williams",
   "url": "https://www.pickswise.com/college-football/predictions/",
   "seen": 1798061865938,
-  "result": "pending"
+  "result": "W",
+  "score": "34 – 26"
  },
  {
   "id": "401874415",
@@ -18191,7 +18193,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/college-football/game/_/gameId/401874415",
   "seen": 1798061865938,
-  "result": "pending"
+  "result": "L",
+  "score": "34 – 26"
  },
  {
   "id": "401874415",
@@ -18208,7 +18211,8 @@
   "writer": "Eric Moore",
   "url": "https://www.sportsgambler.com/betting-tips/ncaaf/wyoming-cowboys-vs-tulane-green-wave-prediction-odds-2026-12-24/",
   "seen": 1798061865938,
-  "result": "pending"
+  "result": "W",
+  "score": "34 – 26"
  },
  {
   "id": "401910184",
@@ -19199,6 +19203,499 @@
   "writer": "Scott Miller",
   "url": "https://www.sportsgambler.com/betting-tips/nfl/buffalo-bills-vs-denver-broncos-prediction-odds-2026-12-25/",
   "seen": 1798148133078,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Spread",
+  "name": "Miami Heat",
+  "line": "+6.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/celtics-vs-heat-prediction-12-25-26-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Spread",
+  "name": "Miami Heat",
+  "line": "+6.5",
+  "site": "PickDawgz",
+  "writer": "Peter Tran",
+  "url": "https://pickdawgz.com/nba-picks/heat-vs-celtics-prediction-12-25-2026-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-5.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/knicks-vs-spurs-prediction-12-25-26-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909099",
+  "start": 1798236000000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "-3.5",
+  "site": "Sports Chat Place",
+  "writer": "Peter Tran",
+  "url": "https://sportschatplace.com/nba-picks/la-lakers-vs-philadelphia-76ers-prediction-12-25-26-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909099",
+  "start": 1798236000000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "-3.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/76ers-vs-lakers-prediction-12-25-2026-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909100",
+  "start": 1798246800000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Minnesota Timberwolves"
+  ],
+  "kind": "Spread",
+  "name": "Oklahoma City Thunder",
+  "line": "+4.5",
+  "site": "Sports Chat Place",
+  "writer": "Peter Tran",
+  "url": "https://sportschatplace.com/nba-picks/minnesota-timberwolves-vs-oklahoma-city-thunder-prediction-12-25-26-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-4.5",
+  "site": "PickDawgz",
+  "writer": "Peter Tran",
+  "url": "https://pickdawgz.com/nba-picks/spurs-vs-knicks-prediction-12-25-2026-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Spread",
+  "name": "San Antonio Spurs",
+  "line": "-4.5",
+  "site": "SportsGambler",
+  "writer": "Kyrone Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909100",
+  "start": 1798246800000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Minnesota Timberwolves"
+  ],
+  "kind": "Spread",
+  "name": "Oklahoma City Thunder",
+  "line": "+5.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/thunder-vs-timberwolves-prediction-12-25-2026-nba-picks-today/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Spread",
+  "name": "Seattle Seahawks",
+  "line": "-3.5",
+  "site": "Doc's Sports",
+  "writer": "Parlays Pundit",
+  "url": "https://www.docsports.com/free-picks/nfl/2026/los-angeles-rams-vs-seattle-seahawks-prediction-12-25-2026-nfl-picks-best-bets-odds-week-16.html",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909099",
+  "start": 1798236000000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia 76ers",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Brandon Sachs",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909100",
+  "start": 1798246800000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Minnesota Timberwolves"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 225.5",
+  "site": "Pickswise",
+  "writer": "Aaron Taylor",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 40.5",
+  "site": "Pickswise",
+  "writer": "Chris Farley",
+  "url": "https://www.pickswise.com/nfl/predictions/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 40.5",
+  "site": "FOX Sports",
+  "writer": "Will Hill",
+  "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Pete Prisco",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jared Dubin",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Ryan Wilson",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Tyler Sullivan",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Dave Richard",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "Jamey Eisenberg",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Winner",
+  "name": "Los Angeles Rams",
+  "line": "",
+  "site": "CBS Sports",
+  "writer": "John Breech",
+  "url": "https://www.cbssports.com/nfl/picks/experts/straight-up/16/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909099",
+  "start": 1798236000000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Forecast",
+  "name": "Los Angeles Lakers",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nba/game/_/gameId/401909099",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909100",
+  "start": 1798246800000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Minnesota Timberwolves"
+  ],
+  "kind": "Forecast",
+  "name": "Minnesota Timberwolves",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nba/game/_/gameId/401909100",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909100",
+  "start": 1798246800000,
+  "league": "NBA",
+  "teams": [
+   "Oklahoma City Thunder",
+   "Minnesota Timberwolves"
+  ],
+  "kind": "Forecast",
+  "name": "Minnesota Timberwolves",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Forecast",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/nfl/game/_/gameId/401873143",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Forecast",
+  "name": "Seattle Seahawks",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nfl/schedule",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909099",
+  "start": 1798236000000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Forecast",
+  "name": "Philadelphia 76ers",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Spread",
+  "name": "Boston Celtics",
+  "line": "-6.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/miami-heat-vs-boston-celtics-prediction-odds-6014369/",
+  "seen": 1798163552532,
+  "result": "pending"
+ },
+ {
+  "id": "401873143",
+  "start": 1798247700000,
+  "league": "NFL",
+  "teams": [
+   "Los Angeles Rams",
+   "Seattle Seahawks"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Rams",
+  "line": "+3.5",
+  "site": "SportsGambler",
+  "writer": "Paul Thomas",
+  "url": "https://www.sportsgambler.com/betting-tips/nfl/los-angeles-rams-vs-seattle-seahawks-prediction-odds-2026-12-25/",
+  "seen": 1798163552532,
   "result": "pending"
  }
 ]
