@@ -19970,5 +19970,141 @@
   "url": "https://www.sportsbookreview.com/picks/nba/nuggets-vs-warriors-prediction-odds-prop-bets-dec-25-2026/",
   "seen": 1798189248500,
   "result": "pending"
+ },
+ {
+  "id": "401878737",
+  "start": 1798288200000,
+  "league": "Premier League",
+  "teams": [
+   "Leeds United",
+   "Aston Villa"
+  ],
+  "kind": "Prediction",
+  "name": "Aston Villa",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Ben Knapton",
+  "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
+  "seen": 1798216602008,
+  "result": "pending"
+ },
+ {
+  "id": "401879197",
+  "start": 1798297200000,
+  "league": "Premier League",
+  "teams": [
+   "Sunderland",
+   "Everton"
+  ],
+  "kind": "Prediction",
+  "name": "Everton",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html",
+  "seen": 1798216602008,
+  "result": "pending"
+ },
+ {
+  "id": "401878734",
+  "start": 1798297200000,
+  "league": "Premier League",
+  "teams": [
+   "Brighton & Hove Albion",
+   "Fulham"
+  ],
+  "kind": "Prediction",
+  "name": "Brighton & Hove Albion",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html",
+  "seen": 1798216602008,
+  "result": "pending"
+ },
+ {
+  "id": "401879196",
+  "start": 1798297200000,
+  "league": "Premier League",
+  "teams": [
+   "Brentford",
+   "Ipswich Town"
+  ],
+  "kind": "Prediction",
+  "name": "Brentford",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Adeyeye Oluwapelumi",
+  "url": "https://www.sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html",
+  "seen": 1798216602008,
+  "result": "pending"
+ },
+ {
+  "id": "401878731",
+  "start": 1798297200000,
+  "league": "Premier League",
+  "teams": [
+   "AFC Bournemouth",
+   "Tottenham Hotspur"
+  ],
+  "kind": "Prediction",
+  "name": "Tottenham Hotspur",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-bournemouth-prediction-team-news-lineups_611718.html",
+  "seen": 1798216602008,
+  "result": "pending"
+ },
+ {
+  "id": "401909098",
+  "start": 1798227000000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "Boston Celtics"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 223.5",
+  "site": "bettingexpert",
+  "writer": "Be Superman2000",
+  "url": "https://www.bettingexpert.com/basketball/boston-celtics-vs-miami-heat",
+  "seen": 1798216602008,
+  "result": "pending"
+ },
+ {
+  "id": "401909097",
+  "start": 1798218000000,
+  "league": "NBA",
+  "teams": [
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 220.5",
+  "site": "bettingexpert",
+  "writer": "Be Superman2000",
+  "url": "https://www.bettingexpert.com/basketball/new-york-knicks-vs-san-antonio-spurs",
+  "seen": 1798216602008,
+  "result": "pending"
+ },
+ {
+  "id": "401909101",
+  "start": 1798255800000,
+  "league": "NBA",
+  "teams": [
+   "Denver Nuggets",
+   "Golden State Warriors"
+  ],
+  "kind": "Spread",
+  "name": "Denver Nuggets",
+  "line": "-4.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/denver-nuggets-vs-golden-state-warriors-prediction-odds-6014372/",
+  "seen": 1798216602008,
+  "result": "pending"
  }
 ]
