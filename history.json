@@ -20065,7 +20065,8 @@
   "writer": "Ben Knapton",
   "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
   "seen": 1798216602008,
-  "result": "pending"
+  "result": "W",
+  "score": "0 – 2"
  },
  {
   "id": "401879197",
@@ -21872,7 +21873,8 @@
   "writer": "Be Sportsignals",
   "url": "https://www.bettingexpert.com/football/aston-villa-vs-leeds",
   "seen": 1798274447234,
-  "result": "pending"
+  "result": "W",
+  "score": "0 – 2"
  },
  {
   "id": "401910190",
@@ -22280,6 +22282,312 @@
   "writer": "Paul Boucher",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/columbus-blue-jackets-vs-washington-capitals-prediction-odds-2026-12-26/",
   "seen": 1798274447234,
+  "result": "pending"
+ },
+ {
+  "id": "401910194",
+  "start": 1798342200000,
+  "league": "NBA",
+  "teams": [
+   "Memphis Grizzlies",
+   "LA Clippers"
+  ],
+  "kind": "Spread",
+  "name": "Memphis Grizzlies",
+  "line": "-8.5",
+  "site": "SportsGambler",
+  "writer": "Jordan Williams",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/memphis-grizzlies-vs-la-clippers-prediction-odds-6020000/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401892995",
+  "start": 1798329600000,
+  "league": "NHL",
+  "teams": [
+   "New York Islanders",
+   "Boston Bruins"
+  ],
+  "kind": "Winner",
+  "name": "New York Islanders",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Nate Duffett",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910187",
+  "start": 1798308000000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Washington Wizards"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 223.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910191",
+  "start": 1798329600000,
+  "league": "NBA",
+  "teams": [
+   "Toronto Raptors",
+   "Orlando Magic"
+  ],
+  "kind": "Spread",
+  "name": "Toronto Raptors",
+  "line": "+3.5",
+  "site": "Pickswise",
+  "writer": "Brandon Sachs",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910192",
+  "start": 1798333200000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Chicago Bulls"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bulls",
+  "line": "+4.5",
+  "site": "Pickswise",
+  "writer": "Ben Dezell",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401893001",
+  "start": 1798329600000,
+  "league": "NHL",
+  "teams": [
+   "Winnipeg Jets",
+   "Minnesota Wild"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 6",
+  "site": "Pickswise",
+  "writer": "Connor Grootenhuis",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401892996",
+  "start": 1798329600000,
+  "league": "NHL",
+  "teams": [
+   "New Jersey Devils",
+   "Buffalo Sabres"
+  ],
+  "kind": "Winner",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Nate Duffett",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910187",
+  "start": 1798308000000,
+  "league": "NBA",
+  "teams": [
+   "Portland Trail Blazers",
+   "Washington Wizards"
+  ],
+  "kind": "Winner",
+  "name": "Portland Trail Blazers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910188",
+  "start": 1798317000000,
+  "league": "NBA",
+  "teams": [
+   "Charlotte Hornets",
+   "Atlanta Hawks"
+  ],
+  "kind": "Winner",
+  "name": "Charlotte Hornets",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910189",
+  "start": 1798322400000,
+  "league": "NBA",
+  "teams": [
+   "Indiana Pacers",
+   "Utah Jazz"
+  ],
+  "kind": "Winner",
+  "name": "Indiana Pacers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910190",
+  "start": 1798326000000,
+  "league": "NBA",
+  "teams": [
+   "New Orleans Pelicans",
+   "Brooklyn Nets"
+  ],
+  "kind": "Winner",
+  "name": "Brooklyn Nets",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910191",
+  "start": 1798329600000,
+  "league": "NBA",
+  "teams": [
+   "Toronto Raptors",
+   "Orlando Magic"
+  ],
+  "kind": "Winner",
+  "name": "Toronto Raptors",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910193",
+  "start": 1798333200000,
+  "league": "NBA",
+  "teams": [
+   "Phoenix Suns",
+   "Dallas Mavericks"
+  ],
+  "kind": "Winner",
+  "name": "Phoenix Suns",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910192",
+  "start": 1798333200000,
+  "league": "NBA",
+  "teams": [
+   "Detroit Pistons",
+   "Chicago Bulls"
+  ],
+  "kind": "Winner",
+  "name": "Chicago Bulls",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401910194",
+  "start": 1798342200000,
+  "league": "NBA",
+  "teams": [
+   "Memphis Grizzlies",
+   "LA Clippers"
+  ],
+  "kind": "Winner",
+  "name": "Memphis Grizzlies",
+  "line": "",
+  "site": "Covers",
+  "writer": "Geoff Clark",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-26-2026",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401878736",
+  "start": 1798380000000,
+  "league": "Premier League",
+  "teams": [
+   "Chelsea",
+   "Coventry City"
+  ],
+  "kind": "Prediction",
+  "name": "Chelsea",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-chelsea-prediction-team-news-lineups_611808.html",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401893004",
+  "start": 1798340400000,
+  "league": "NHL",
+  "teams": [
+   "Vegas Golden Knights",
+   "San Jose Sharks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6.5",
+  "site": "SportsGambler",
+  "writer": "Kevin Thompson",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/vegas-golden-knights-vs-san-jose-sharks-prediction-odds-2026-12-26/",
+  "seen": 1798298393487,
+  "result": "pending"
+ },
+ {
+  "id": "401893003",
+  "start": 1798340400000,
+  "league": "NHL",
+  "teams": [
+   "Utah Mammoth",
+   "Los Angeles Kings"
+  ],
+  "kind": "Winner",
+  "name": "Los Angeles Kings",
+  "line": "",
+  "site": "SportsGambler",
+  "writer": "Kevin Thompson",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-los-angeles-kings-prediction-odds-2026-12-26/",
+  "seen": 1798298393487,
   "result": "pending"
  }
 ]
