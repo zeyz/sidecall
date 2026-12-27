@@ -22693,7 +22693,8 @@
   "writer": "Seye Omidiora",
   "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-chelsea-prediction-team-news-lineups_611808.html",
   "seen": 1798298393487,
-  "result": "pending"
+  "result": "W",
+  "score": "3 – 1"
  },
  {
   "id": "401893004",
@@ -26163,7 +26164,8 @@
   "writer": "Be Sportsignals",
   "url": "https://www.bettingexpert.com/football/chelsea-vs-coventry",
   "seen": 1798366738608,
-  "result": "pending"
+  "result": "W",
+  "score": "3 – 1"
  },
  {
   "id": "401910195",
@@ -26588,6 +26590,312 @@
   "writer": "Kevin Thompson",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/colorado-avalanche-vs-anaheim-ducks-prediction-odds-2026-12-27/",
   "seen": 1798366738608,
+  "result": "pending"
+ },
+ {
+  "id": "401910196",
+  "start": 1798412400000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Cleveland Cavaliers"
+  ],
+  "kind": "Spread",
+  "name": "Washington Wizards",
+  "line": "+11.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401910200",
+  "start": 1798412400000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Sacramento Kings"
+  ],
+  "kind": "Spread",
+  "name": "Utah Jazz",
+  "line": "-2.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401910199",
+  "start": 1798412400000,
+  "league": "NBA",
+  "teams": [
+   "Milwaukee Bucks",
+   "Orlando Magic"
+  ],
+  "kind": "Spread",
+  "name": "Orlando Magic",
+  "line": "-7.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401910202",
+  "start": 1798416000000,
+  "league": "NBA",
+  "teams": [
+   "Atlanta Hawks",
+   "San Antonio Spurs"
+  ],
+  "kind": "Spread",
+  "name": "Atlanta Hawks",
+  "line": "+5.5",
+  "site": "Pickswise",
+  "writer": "Justin Ziolkowski",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893011",
+  "start": 1798419600000,
+  "league": "NHL",
+  "teams": [
+   "Colorado Avalanche",
+   "Anaheim Ducks"
+  ],
+  "kind": "Winner",
+  "name": "Colorado Avalanche",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/avalanche-vs-ducks-prediction-12-27-2026-todays-nhl-picks/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893009",
+  "start": 1798416000000,
+  "league": "NHL",
+  "teams": [
+   "Boston Bruins",
+   "New Jersey Devils"
+  ],
+  "kind": "Winner",
+  "name": "Boston Bruins",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "John Ryan",
+  "url": "https://pickdawgz.com/nhl-picks/bruins-vs-devils-prediction-12-27-2026-todays-nhl-picks/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893005",
+  "start": 1798401600000,
+  "league": "NHL",
+  "teams": [
+   "Philadelphia Flyers",
+   "Chicago Blackhawks"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia Flyers",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/flyers-vs-blackhawks-prediction-12-27-2026-todays-nhl-picks/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893005",
+  "start": 1798401600000,
+  "league": "NHL",
+  "teams": [
+   "Philadelphia Flyers",
+   "Chicago Blackhawks"
+  ],
+  "kind": "Winner",
+  "name": "Philadelphia Flyers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-27-2026",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893008",
+  "start": 1798416000000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Montreal Canadiens"
+  ],
+  "kind": "Winner",
+  "name": "Montreal Canadiens",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "John Ryan",
+  "url": "https://pickdawgz.com/nhl-picks/stars-vs-canadiens-prediction-12-27-2026-todays-nhl-picks/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893008",
+  "start": 1798416000000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Montreal Canadiens"
+  ],
+  "kind": "Winner",
+  "name": "Montreal Canadiens",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-27-2026",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893008",
+  "start": 1798416000000,
+  "league": "NHL",
+  "teams": [
+   "Dallas Stars",
+   "Montreal Canadiens"
+  ],
+  "kind": "Winner",
+  "name": "Dallas Stars",
+  "line": "",
+  "site": "Pickswise",
+  "writer": "Mark Lammey",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401910206",
+  "start": 1798423200000,
+  "league": "NBA",
+  "teams": [
+   "Memphis Grizzlies",
+   "Los Angeles Lakers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 221.5",
+  "site": "Pickswise",
+  "writer": "Ben Dezell",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893007",
+  "start": 1798408800000,
+  "league": "NHL",
+  "teams": [
+   "New York Rangers",
+   "St. Louis Blues"
+  ],
+  "kind": "Winner",
+  "name": "St. Louis Blues",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-27-2026",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893006",
+  "start": 1798412400000,
+  "league": "NHL",
+  "teams": [
+   "Edmonton Oilers",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-27-2026",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893010",
+  "start": 1798416000000,
+  "league": "NHL",
+  "teams": [
+   "Ottawa Senators",
+   "New York Islanders"
+  ],
+  "kind": "Winner",
+  "name": "Ottawa Senators",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-27-2026",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893009",
+  "start": 1798416000000,
+  "league": "NHL",
+  "teams": [
+   "Boston Bruins",
+   "New Jersey Devils"
+  ],
+  "kind": "Winner",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-27-2026",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401893011",
+  "start": 1798419600000,
+  "league": "NHL",
+  "teams": [
+   "Colorado Avalanche",
+   "Anaheim Ducks"
+  ],
+  "kind": "Winner",
+  "name": "Anaheim Ducks",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-27-2026",
+  "seen": 1798391304121,
+  "result": "pending"
+ },
+ {
+  "id": "401873144",
+  "start": 1798394400000,
+  "league": "NFL",
+  "teams": [
+   "Carolina Panthers",
+   "Pittsburgh Steelers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 42.5",
+  "site": "Sports Betting Dime",
+  "writer": "Michael Schwartz",
+  "url": "https://www.sportsbettingdime.com/news/nfl/panthers-vs-steelers-predictions-td-picks-weather-dec-27/",
+  "seen": 1798391304121,
   "result": "pending"
  }
 ]
