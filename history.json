@@ -27460,7 +27460,8 @@
   "writer": "ESPN Predictor",
   "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401916023",
   "seen": 1798406874028,
-  "result": "pending"
+  "result": "W",
+  "score": "52 – 88"
  },
  {
   "id": "401929061",
@@ -28633,6 +28634,618 @@
   "writer": "Paul Boucher",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/edmonton-oilers-vs-washington-capitals-prediction-odds-2026-12-28/",
   "seen": 1798451457398,
+  "result": "pending"
+ },
+ {
+  "id": "401921814",
+  "start": 1798506000000,
+  "league": "College basketball",
+  "teams": [
+   "Washington State Cougars",
+   "LSU Tigers"
+  ],
+  "kind": "Spread",
+  "name": "LSU Tigers",
+  "line": "-20.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/college-basketball-picks/washington-state-vs-lsu-prediction-12-28-2026-todays-college-basketball-picks/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401874424",
+  "start": 1798570800000,
+  "league": "College football",
+  "teams": [
+   "East Carolina Pirates",
+   "South Carolina Gamecocks"
+  ],
+  "kind": "Spread",
+  "name": "South Carolina Gamecocks",
+  "line": "-15.5",
+  "site": "Sports Chat Place",
+  "writer": "Andrew",
+  "url": "https://sportschatplace.com/college-football-picks/south-carolina-vs-east-carolina-prediction-football-picks-today-12-29-26/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401874424",
+  "start": 1798570800000,
+  "league": "College football",
+  "teams": [
+   "East Carolina Pirates",
+   "South Carolina Gamecocks"
+  ],
+  "kind": "Spread",
+  "name": "South Carolina Gamecocks",
+  "line": "-15.5",
+  "site": "PickDawgz",
+  "writer": "David Racey",
+  "url": "https://pickdawgz.com/college-football-picks/east-carolina-vs-south-carolina-prediction-12-29-2026-todays-college-football-picks/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893015",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Edmonton Oilers",
+   "Washington Capitals"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Sports Chat Place",
+  "writer": "David Racey",
+  "url": "https://sportschatplace.com/nhl-picks/capitals-vs-oilers-prediction-12-28-26-nhl-picks-today/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893015",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Edmonton Oilers",
+   "Washington Capitals"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "John Ryan",
+  "url": "https://pickdawgz.com/nhl-picks/oilers-vs-capitals-prediction-12-28-2026-todays-nhl-picks/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893015",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Edmonton Oilers",
+   "Washington Capitals"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893014",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "Florida Panthers"
+  ],
+  "kind": "Winner",
+  "name": "Nashville Predators",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/predators-vs-panthers-prediction-12-28-2026-todays-nhl-picks/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893013",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Detroit Red Wings",
+   "Buffalo Sabres"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "David Racey",
+  "url": "https://pickdawgz.com/nhl-picks/red-wings-vs-sabres-prediction-12-28-2026-todays-nhl-picks/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893013",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Detroit Red Wings",
+   "Buffalo Sabres"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893017",
+  "start": 1798506000000,
+  "league": "NHL",
+  "teams": [
+   "San Jose Sharks",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "San Jose Sharks",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/sharks-vs-jets-prediction-12-28-2026-todays-nhl-picks/",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893017",
+  "start": 1798506000000,
+  "league": "NHL",
+  "teams": [
+   "San Jose Sharks",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "San Jose Sharks",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893018",
+  "start": 1798511400000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Vancouver Canucks"
+  ],
+  "kind": "Winner",
+  "name": "Los Angeles Kings",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910207",
+  "start": 1798504200000,
+  "league": "NBA",
+  "teams": [
+   "New Orleans Pelicans",
+   "Toronto Raptors"
+  ],
+  "kind": "Winner",
+  "name": "Toronto Raptors",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910208",
+  "start": 1798506000000,
+  "league": "NBA",
+  "teams": [
+   "Cleveland Cavaliers",
+   "Boston Celtics"
+  ],
+  "kind": "Winner",
+  "name": "Cleveland Cavaliers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910209",
+  "start": 1798509600000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "Phoenix Suns"
+  ],
+  "kind": "Winner",
+  "name": "Phoenix Suns",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910210",
+  "start": 1798515000000,
+  "league": "NBA",
+  "teams": [
+   "Minnesota Timberwolves",
+   "Denver Nuggets"
+  ],
+  "kind": "Winner",
+  "name": "Denver Nuggets",
+  "line": "",
+  "site": "Covers",
+  "writer": "Jon Metler",
+  "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893014",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "Florida Panthers"
+  ],
+  "kind": "Winner",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893016",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Carolina Hurricanes"
+  ],
+  "kind": "Winner",
+  "name": "Carolina Hurricanes",
+  "line": "",
+  "site": "Covers",
+  "writer": "Dustin Saracini",
+  "url": "https://www.covers.com/nhl/moneyline-picks-dec-28-2026",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401879186",
+  "start": 1798572600000,
+  "league": "Premier League",
+  "teams": [
+   "Brighton & Hove Albion",
+   "Tottenham Hotspur"
+  ],
+  "kind": "Prediction",
+  "name": "Brighton & Hove Albion",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Ellis Stevens",
+  "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401879190",
+  "start": 1798572600000,
+  "league": "Premier League",
+  "teams": [
+   "Leeds United",
+   "Hull City"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Ben Knapton",
+  "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401879192",
+  "start": 1798575300000,
+  "league": "Premier League",
+  "teams": [
+   "Manchester City",
+   "Everton"
+  ],
+  "kind": "Prediction",
+  "name": "Manchester City",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910207",
+  "start": 1798504200000,
+  "league": "NBA",
+  "teams": [
+   "New Orleans Pelicans",
+   "Toronto Raptors"
+  ],
+  "kind": "Forecast",
+  "name": "Toronto Raptors",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910208",
+  "start": 1798506000000,
+  "league": "NBA",
+  "teams": [
+   "Cleveland Cavaliers",
+   "Boston Celtics"
+  ],
+  "kind": "Forecast",
+  "name": "Boston Celtics",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910209",
+  "start": 1798509600000,
+  "league": "NBA",
+  "teams": [
+   "Golden State Warriors",
+   "Phoenix Suns"
+  ],
+  "kind": "Forecast",
+  "name": "Phoenix Suns",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401910210",
+  "start": 1798515000000,
+  "league": "NBA",
+  "teams": [
+   "Minnesota Timberwolves",
+   "Denver Nuggets"
+  ],
+  "kind": "Forecast",
+  "name": "Denver Nuggets",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nba/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401918095",
+  "start": 1798563600000,
+  "league": "College basketball",
+  "teams": [
+   "Virginia Cavaliers",
+   "Clemson Tigers"
+  ],
+  "kind": "Forecast",
+  "name": "Virginia Cavaliers",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918095",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401925102",
+  "start": 1798570800000,
+  "league": "College basketball",
+  "teams": [
+   "Texas A&M-Corpus Christi Islanders",
+   "Houston Cougars"
+  ],
+  "kind": "Forecast",
+  "name": "Houston Cougars",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925102",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401921856",
+  "start": 1798567200000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Iowa Hawkeyes",
+   "Illinois Fighting Illini"
+  ],
+  "kind": "Forecast",
+  "name": "Illinois Fighting Illini",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401921856",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401922062",
+  "start": 1798574400000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "USC Trojans",
+   "Wisconsin Badgers"
+  ],
+  "kind": "Forecast",
+  "name": "USC Trojans",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922062",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401874424",
+  "start": 1798570800000,
+  "league": "College football",
+  "teams": [
+   "East Carolina Pirates",
+   "South Carolina Gamecocks"
+  ],
+  "kind": "Forecast",
+  "name": "South Carolina Gamecocks",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/college-football/game/_/gameId/401874424",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893013",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Detroit Red Wings",
+   "Buffalo Sabres"
+  ],
+  "kind": "Forecast",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893016",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Tampa Bay Lightning",
+   "Carolina Hurricanes"
+  ],
+  "kind": "Forecast",
+  "name": "Carolina Hurricanes",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893014",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "Florida Panthers"
+  ],
+  "kind": "Forecast",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893015",
+  "start": 1798502400000,
+  "league": "NHL",
+  "teams": [
+   "Edmonton Oilers",
+   "Washington Capitals"
+  ],
+  "kind": "Forecast",
+  "name": "Washington Capitals",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401893018",
+  "start": 1798511400000,
+  "league": "NHL",
+  "teams": [
+   "Los Angeles Kings",
+   "Vancouver Canucks"
+  ],
+  "kind": "Forecast",
+  "name": "Los Angeles Kings",
+  "line": "",
+  "site": "Dimers",
+  "writer": "Dimers model",
+  "url": "https://www.dimers.com/bet-hub/nhl/schedule",
+  "seen": 1798491036363,
+  "result": "pending"
+ },
+ {
+  "id": "401874424",
+  "start": 1798570800000,
+  "league": "College football",
+  "teams": [
+   "East Carolina Pirates",
+   "South Carolina Gamecocks"
+  ],
+  "kind": "Spread",
+  "name": "East Carolina Pirates",
+  "line": "+15.5",
+  "site": "SportsGambler",
+  "writer": "Eric Moore",
+  "url": "https://www.sportsgambler.com/betting-tips/ncaaf/east-carolina-pirates-vs-south-carolina-gamecocks-prediction-odds-2026-12-29/",
+  "seen": 1798491036363,
   "result": "pending"
  }
 ]
