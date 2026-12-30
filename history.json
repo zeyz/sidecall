@@ -33471,5 +33471,328 @@
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-new-york-islanders-prediction-odds-2026-12-30/",
   "seen": 1798620104021,
   "result": "pending"
+ },
+ {
+  "id": "401910222",
+  "start": 1798678800000,
+  "league": "NBA",
+  "teams": [
+   "Boston Celtics",
+   "Chicago Bulls"
+  ],
+  "kind": "Spread",
+  "name": "Chicago Bulls",
+  "line": "+11.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/bulls-vs-celtics-prediction-12-30-26-nba-picks-today/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910220",
+  "start": 1798675200000,
+  "league": "NBA",
+  "teams": [
+   "New Orleans Pelicans",
+   "Detroit Pistons"
+  ],
+  "kind": "Spread",
+  "name": "Detroit Pistons",
+  "line": "-9.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/pistons-vs-pelicans-prediction-12-30-26-nba-picks-today/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910221",
+  "start": 1798677000000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Toronto Raptors"
+  ],
+  "kind": "Spread",
+  "name": "Toronto Raptors",
+  "line": "-8.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nba-picks/raptors-vs-wizards-prediction-12-30-26-nba-picks-today/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910224",
+  "start": 1798682400000,
+  "league": "NBA",
+  "teams": [
+   "New York Knicks",
+   "Utah Jazz"
+  ],
+  "kind": "Spread",
+  "name": "Utah Jazz",
+  "line": "+5.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/knicks-vs-jazz-prediction-12-30-2026-nba-picks-today/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401893031",
+  "start": 1798675200000,
+  "league": "NHL",
+  "teams": [
+   "Buffalo Sabres",
+   "Florida Panthers"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6.5",
+  "site": "Sports Chat Place",
+  "writer": "Chris Ruffolo",
+  "url": "https://sportschatplace.com/nhl-picks/florida-panthers-vs-buffalo-sabres-prediction-12-30-26-nhl-picks-today/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401921892",
+  "start": 1798671600000,
+  "league": "College basketball",
+  "teams": [
+   "USC Trojans",
+   "Purdue Boilermakers"
+  ],
+  "kind": "Spread",
+  "name": "Purdue Boilermakers",
+  "line": "-2.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/usc-vs-purdue-prediction-12-30-2026-todays-college-basketball-picks/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910223",
+  "start": 1798682400000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Phoenix Suns"
+  ],
+  "kind": "Spread",
+  "name": "Phoenix Suns",
+  "line": "-3.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/76ers-vs-suns-prediction-12-30-2026-nba-picks-today/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910223",
+  "start": 1798682400000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Phoenix Suns"
+  ],
+  "kind": "Spread",
+  "name": "Phoenix Suns",
+  "line": "-3.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910225",
+  "start": 1798686000000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Golden State Warriors"
+  ],
+  "kind": "Spread",
+  "name": "Golden State Warriors",
+  "line": "+7.5",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nba-picks/rockets-vs-warriors-prediction-12-30-2026-nba-picks-today/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401893034",
+  "start": 1798686000000,
+  "league": "NHL",
+  "teams": [
+   "Toronto Maple Leafs",
+   "Los Angeles Kings"
+  ],
+  "kind": "Winner",
+  "name": "Los Angeles Kings",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/maple-leafs-vs-kings-prediction-12-30-2026-todays-nhl-picks/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910221",
+  "start": 1798677000000,
+  "league": "NBA",
+  "teams": [
+   "Washington Wizards",
+   "Toronto Raptors"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 220.5",
+  "site": "Pickswise",
+  "writer": "Napier Montgomery",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910222",
+  "start": 1798678800000,
+  "league": "NBA",
+  "teams": [
+   "Boston Celtics",
+   "Chicago Bulls"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 226.5",
+  "site": "Pickswise",
+  "writer": "Aaron Taylor",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910225",
+  "start": 1798686000000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Golden State Warriors"
+  ],
+  "kind": "Spread",
+  "name": "Houston Rockets",
+  "line": "-7.5",
+  "site": "Pickswise",
+  "writer": "Javan Shouey",
+  "url": "https://www.pickswise.com/nba/predictions/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401893030",
+  "start": 1798664400000,
+  "league": "NHL",
+  "teams": [
+   "Washington Capitals",
+   "New York Islanders"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 5.5",
+  "site": "Pickswise",
+  "writer": "Mark Lammey",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401893033",
+  "start": 1798684200000,
+  "league": "NHL",
+  "teams": [
+   "Seattle Kraken",
+   "Vancouver Canucks"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6",
+  "site": "Pickswise",
+  "writer": "Mark Lammey",
+  "url": "https://www.pickswise.com/nhl/predictions/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401918098",
+  "start": 1798677000000,
+  "league": "College basketball",
+  "teams": [
+   "Duke Blue Devils",
+   "Georgia Tech Yellow Jackets"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 155",
+  "site": "Pickswise",
+  "writer": "Sam Avellone",
+  "url": "https://www.pickswise.com/college-basketball/predictions/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401874299",
+  "start": 1798677000000,
+  "league": "College football",
+  "teams": [
+   "Miami Hurricanes",
+   "Utah Utes"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 63.5",
+  "site": "Sports Illustrated",
+  "writer": "Iain MacMillan",
+  "url": "https://www.si.com/betting/miami-vs-utah-predictions-best-bets-for-college-football-playoff-quarterfinals-believe-in-the-utes-01mb238y8sk0",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910223",
+  "start": 1798682400000,
+  "league": "NBA",
+  "teams": [
+   "Philadelphia 76ers",
+   "Phoenix Suns"
+  ],
+  "kind": "Spread",
+  "name": "Philadelphia 76ers",
+  "line": "+4.5",
+  "site": "SportsGambler",
+  "writer": "Elijah Jackson",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/philadelphia-76ers-vs-phoenix-suns-prediction-odds-6020049/",
+  "seen": 1798648658900,
+  "result": "pending"
+ },
+ {
+  "id": "401910225",
+  "start": 1798686000000,
+  "league": "NBA",
+  "teams": [
+   "Houston Rockets",
+   "Golden State Warriors"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 219.5",
+  "site": "SportsGambler",
+  "writer": "Kyrone Jones",
+  "url": "https://www.sportsgambler.com/betting-tips/basketball/houston-rockets-vs-golden-state-warriors-prediction-odds-6020050/",
+  "seen": 1798648658900,
+  "result": "pending"
  }
 ]
