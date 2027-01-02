@@ -37935,7 +37935,8 @@
   "writer": "Adeyeye Oluwapelumi",
   "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "W",
+  "score": "2 – 4"
  },
  {
   "id": "401879181",
@@ -37952,7 +37953,8 @@
   "writer": "Anthony Nolan",
   "url": "https://www.sportsmole.co.uk/football/liverpool/relegation-battle/preview/liverpool-vs-coventry-prediction-team-news-lineups_612259.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "W",
+  "score": "1 – 2"
  },
  {
   "id": "401879179",
@@ -37969,7 +37971,8 @@
   "writer": "Anthony Nolan",
   "url": "https://www.sportsmole.co.uk/football/nottingham-forest/relegation-battle/preview/nottm-forest-vs-fulham-prediction-team-news-lineups_612260.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "L",
+  "score": "0 – 1"
  },
  {
   "id": "401879178",
@@ -37986,7 +37989,8 @@
   "writer": "Seye Omidiora",
   "url": "https://www.sportsmole.co.uk/football/sunderland/relegation-battle/preview/sunderland-vs-hull-city-prediction-team-news-lineups_612202.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "L",
+  "score": "1 – 0"
  },
  {
   "id": "401879184",
@@ -38003,7 +38007,8 @@
   "writer": "Darren Plant",
   "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-crystal-palace-prediction-team-news-lineups_612172.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "L",
+  "score": "4 – 4"
  },
  {
   "id": "401879185",
@@ -38020,7 +38025,8 @@
   "writer": "Ben Knapton",
   "url": "https://www.sportsmole.co.uk/football/arsenal/preview/arsenal-vs-ipswich-prediction-team-news-lineups_612161.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "W",
+  "score": "0 – 2"
  },
  {
   "id": "401882753",
@@ -38037,7 +38043,8 @@
   "writer": "Matt Law",
   "url": "https://www.sportsmole.co.uk/football/valencia/preview/levante-vs-valencia-prediction-team-news-lineups_612216.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "L",
+  "score": "0 – 0"
  },
  {
   "id": "401875057",
@@ -38054,7 +38061,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "L",
+  "score": "1 – 2"
  },
  {
   "id": "401875042",
@@ -38071,7 +38079,8 @@
   "writer": "Aishat Akanni",
   "url": "https://www.sportsmole.co.uk/football/torino/preview/torino-vs-venezia-prediction-team-news-lineups_612190.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "W",
+  "score": "1 – 2"
  },
  {
   "id": "401875014",
@@ -38088,7 +38097,8 @@
   "writer": "Jonathan O’Shea",
   "url": "https://www.sportsmole.co.uk/football/fiorentina/preview/fiorentina-vs-lazio-prediction-team-news-lineups_612159.html",
   "seen": 1798819678423,
-  "result": "pending"
+  "result": "L",
+  "score": "2 – 5"
  },
  {
   "id": "401876367",
@@ -41791,6 +41801,822 @@
   "writer": "Kevin Thompson",
   "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/nashville-predators-vs-carolina-hurricanes-prediction-odds-2027-01-02/",
   "seen": 1798885514385,
+  "result": "pending"
+ },
+ {
+  "id": "401910246",
+  "start": 1798938000000,
+  "league": "NBA",
+  "teams": [
+   "Los Angeles Lakers",
+   "Chicago Bulls"
+  ],
+  "kind": "Spread",
+  "name": "Los Angeles Lakers",
+  "line": "-7.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910245",
+  "start": 1798936200000,
+  "league": "NBA",
+  "teams": [
+   "Dallas Mavericks",
+   "Atlanta Hawks"
+  ],
+  "kind": "Spread",
+  "name": "Dallas Mavericks",
+  "line": "+6.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910247",
+  "start": 1798938000000,
+  "league": "NBA",
+  "teams": [
+   "Utah Jazz",
+   "Oklahoma City Thunder"
+  ],
+  "kind": "Spread",
+  "name": "Oklahoma City Thunder",
+  "line": "-11.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910249",
+  "start": 1798941600000,
+  "league": "NBA",
+  "teams": [
+   "Sacramento Kings",
+   "Phoenix Suns"
+  ],
+  "kind": "Spread",
+  "name": "Phoenix Suns",
+  "line": "-13.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893060",
+  "start": 1798945200000,
+  "league": "NHL",
+  "teams": [
+   "New York Islanders",
+   "Seattle Kraken"
+  ],
+  "kind": "Winner",
+  "name": "Seattle Kraken",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893058",
+  "start": 1798945200000,
+  "league": "NHL",
+  "teams": [
+   "Vancouver Canucks",
+   "Utah Mammoth"
+  ],
+  "kind": "Spread",
+  "name": "Utah Mammoth",
+  "line": "-1.5",
+  "site": "Sports Chat Place",
+  "writer": "Randy Chambers",
+  "url": "https://sportschatplace.com/nhl-picks/mammoth-vs-canucks-prediction-1-2-27-nhl-picks-today/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893058",
+  "start": 1798945200000,
+  "league": "NHL",
+  "teams": [
+   "Vancouver Canucks",
+   "Utah Mammoth"
+  ],
+  "kind": "Spread",
+  "name": "Utah Mammoth",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/canucks-vs-mammoth-prediction-1-2-2027-todays-nhl-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401902306",
+  "start": 1798923600000,
+  "league": "College basketball",
+  "teams": [
+   "Kentucky Wildcats",
+   "Oklahoma Sooners"
+  ],
+  "kind": "Spread",
+  "name": "Kentucky Wildcats",
+  "line": "-1.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/kentucky-vs-oklahoma-prediction-1-2-2027-todays-college-basketball-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401918103",
+  "start": 1798916400000,
+  "league": "College basketball",
+  "teams": [
+   "Miami Hurricanes",
+   "Pittsburgh Panthers"
+  ],
+  "kind": "Spread",
+  "name": "Miami Hurricanes",
+  "line": "-5.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/miami-fl-vs-pittsburgh-prediction-1-2-2027-todays-college-basketball-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401921896",
+  "start": 1798922700000,
+  "league": "College basketball",
+  "teams": [
+   "Michigan State Spartans",
+   "Nebraska Cornhuskers"
+  ],
+  "kind": "Spread",
+  "name": "Nebraska Cornhuskers",
+  "line": "-4.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/michigan-state-vs-nebraska-prediction-1-2-2027-todays-college-basketball-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401922776",
+  "start": 1798914600000,
+  "league": "College basketball",
+  "teams": [
+   "West Virginia Mountaineers",
+   "Kansas Jayhawks"
+  ],
+  "kind": "Spread",
+  "name": "Kansas Jayhawks",
+  "line": "-9.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/college-basketball-picks/west-virginia-vs-kansas-prediction-1-2-2027-todays-college-basketball-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910241",
+  "start": 1798912800000,
+  "league": "NBA",
+  "teams": [
+   "Cleveland Cavaliers",
+   "Charlotte Hornets"
+  ],
+  "kind": "Spread",
+  "name": "Charlotte Hornets",
+  "line": "+2.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910244",
+  "start": 1798934400000,
+  "league": "NBA",
+  "teams": [
+   "Miami Heat",
+   "New Orleans Pelicans"
+  ],
+  "kind": "Spread",
+  "name": "Miami Heat",
+  "line": "-6.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893053",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Minnesota Wild"
+  ],
+  "kind": "Winner",
+  "name": "Minnesota Wild",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nhl-picks/blues-vs-wild-prediction-1-2-2027-todays-nhl-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893052",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Boston Bruins",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Over 6.5",
+  "site": "PickDawgz",
+  "writer": "John Ryan",
+  "url": "https://pickdawgz.com/nhl-picks/bruins-vs-blue-jackets-prediction-1-2-2027-todays-nhl-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893048",
+  "start": 1798912800000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Florida Panthers"
+  ],
+  "kind": "Winner",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Randy Chambers",
+  "url": "https://pickdawgz.com/nhl-picks/canadiens-vs-panthers-prediction-1-2-2027-todays-nhl-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893048",
+  "start": 1798912800000,
+  "league": "NHL",
+  "teams": [
+   "Montreal Canadiens",
+   "Florida Panthers"
+  ],
+  "kind": "Winner",
+  "name": "Florida Panthers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893054",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "Winnipeg Jets",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/flames-vs-jets-prediction-1-2-2027-todays-nhl-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893054",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Calgary Flames",
+   "Winnipeg Jets"
+  ],
+  "kind": "Winner",
+  "name": "Winnipeg Jets",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893060",
+  "start": 1798945200000,
+  "league": "NHL",
+  "teams": [
+   "New York Islanders",
+   "Seattle Kraken"
+  ],
+  "kind": "Total",
+  "name": "",
+  "line": "Under 6.5",
+  "site": "PickDawgz",
+  "writer": "Chris Ruffolo",
+  "url": "https://pickdawgz.com/nhl-picks/islanders-vs-kraken-prediction-1-2-2027-todays-nhl-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893047",
+  "start": 1798921800000,
+  "league": "NHL",
+  "teams": [
+   "Edmonton Oilers",
+   "Detroit Red Wings"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "PickDawgz",
+  "writer": "Nick Lagouretos",
+  "url": "https://pickdawgz.com/nhl-picks/oilers-vs-red-wings-prediction-1-2-2027-todays-nhl-picks/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893047",
+  "start": 1798921800000,
+  "league": "NHL",
+  "teams": [
+   "Edmonton Oilers",
+   "Detroit Red Wings"
+  ],
+  "kind": "Winner",
+  "name": "Edmonton Oilers",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893050",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Ottawa Senators",
+   "Washington Capitals"
+  ],
+  "kind": "Winner",
+  "name": "Washington Capitals",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893050",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Ottawa Senators",
+   "Washington Capitals"
+  ],
+  "kind": "Winner",
+  "name": "Washington Capitals",
+  "line": "",
+  "site": "SportsGambler",
+  "writer": "Paul Boucher",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/ottawa-senators-vs-washington-capitals-prediction-odds-2027-01-02/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893052",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Boston Bruins",
+   "Columbus Blue Jackets"
+  ],
+  "kind": "Winner",
+  "name": "Boston Bruins",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893056",
+  "start": 1798938000000,
+  "league": "NHL",
+  "teams": [
+   "Chicago Blackhawks",
+   "Dallas Stars"
+  ],
+  "kind": "Winner",
+  "name": "Dallas Stars",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893051",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Nashville Predators",
+   "Carolina Hurricanes"
+  ],
+  "kind": "Winner",
+  "name": "Carolina Hurricanes",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893057",
+  "start": 1798941600000,
+  "league": "NHL",
+  "teams": [
+   "New Jersey Devils",
+   "Los Angeles Kings"
+  ],
+  "kind": "Winner",
+  "name": "New Jersey Devils",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893055",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Toronto Maple Leafs",
+   "San Jose Sharks"
+  ],
+  "kind": "Winner",
+  "name": "Toronto Maple Leafs",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893058",
+  "start": 1798945200000,
+  "league": "NHL",
+  "teams": [
+   "Vancouver Canucks",
+   "Utah Mammoth"
+  ],
+  "kind": "Winner",
+  "name": "Utah Mammoth",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910242",
+  "start": 1798927200000,
+  "league": "NBA",
+  "teams": [
+   "New York Knicks",
+   "Denver Nuggets"
+  ],
+  "kind": "Spread",
+  "name": "Denver Nuggets",
+  "line": "-4.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910243",
+  "start": 1798934400000,
+  "league": "NBA",
+  "teams": [
+   "Minnesota Timberwolves",
+   "Indiana Pacers"
+  ],
+  "kind": "Spread",
+  "name": "Minnesota Timberwolves",
+  "line": "-2.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910248",
+  "start": 1798939800000,
+  "league": "NBA",
+  "teams": [
+   "Brooklyn Nets",
+   "Golden State Warriors"
+  ],
+  "kind": "Spread",
+  "name": "Golden State Warriors",
+  "line": "-7.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401910250",
+  "start": 1798945200000,
+  "league": "NBA",
+  "teams": [
+   "Boston Celtics",
+   "Portland Trail Blazers"
+  ],
+  "kind": "Spread",
+  "name": "Boston Celtics",
+  "line": "-1.5",
+  "site": "Covers",
+  "writer": "Quinn Allen",
+  "url": "https://www.covers.com/nba/against-the-spread-predictions-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893049",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Buffalo Sabres",
+   "Tampa Bay Lightning"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893049",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "Buffalo Sabres",
+   "Tampa Bay Lightning"
+  ],
+  "kind": "Winner",
+  "name": "Buffalo Sabres",
+  "line": "",
+  "site": "SportsGambler",
+  "writer": "Robert Carter",
+  "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-tampa-bay-lightning-prediction-odds-2027-01-02/",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893053",
+  "start": 1798934400000,
+  "league": "NHL",
+  "teams": [
+   "St. Louis Blues",
+   "Minnesota Wild"
+  ],
+  "kind": "Winner",
+  "name": "St. Louis Blues",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401893059",
+  "start": 1798945200000,
+  "league": "NHL",
+  "teams": [
+   "Colorado Avalanche",
+   "Vegas Golden Knights"
+  ],
+  "kind": "Winner",
+  "name": "Colorado Avalanche",
+  "line": "",
+  "site": "Covers",
+  "writer": "Todd Cordell",
+  "url": "https://www.covers.com/nhl/moneyline-picks-jan-2-2027",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401879183",
+  "start": 1798984800000,
+  "league": "Premier League",
+  "teams": [
+   "Newcastle United",
+   "Chelsea"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Seye Omidiora",
+  "url": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-newcastle-prediction-team-news-lineups_612326.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401879180",
+  "start": 1798993800000,
+  "league": "Premier League",
+  "teams": [
+   "Tottenham Hotspur",
+   "Manchester City"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Ben Knapton",
+  "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-spurs-prediction-team-news-lineups_612253.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401882747",
+  "start": 1798981200000,
+  "league": "La Liga",
+  "teams": [
+   "Sevilla",
+   "Villarreal"
+  ],
+  "kind": "Prediction",
+  "name": "Draw",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Ben Sully",
+  "url": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sevilla-prediction-team-news-lineups_612327.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401882749",
+  "start": 1798989300000,
+  "league": "La Liga",
+  "teams": [
+   "Getafe",
+   "Real Madrid"
+  ],
+  "kind": "Prediction",
+  "name": "Real Madrid",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Matt Law",
+  "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-madrid-vs-getafe-prediction-team-news-lineups_612303.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401874793",
+  "start": 1798975800000,
+  "league": "Serie A",
+  "teams": [
+   "Sassuolo",
+   "Internazionale"
+  ],
+  "kind": "Prediction",
+  "name": "Internazionale",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/inter-milan/preview/inter-milan-vs-sassuolo-prediction-team-news-lineups_612295.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401874830",
+  "start": 1798984800000,
+  "league": "Serie A",
+  "teams": [
+   "Lecce",
+   "Como"
+  ],
+  "kind": "Prediction",
+  "name": "Como",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/como/preview/como-vs-lecce-prediction-team-news-lineups_612205.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401875020",
+  "start": 1798995600000,
+  "league": "Serie A",
+  "teams": [
+   "Napoli",
+   "Parma"
+  ],
+  "kind": "Prediction",
+  "name": "Napoli",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Jonathan O’Shea",
+  "url": "https://www.sportsmole.co.uk/football/parma/preview/parma-vs-napoli-prediction-team-news-lineups_612218.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401876366",
+  "start": 1798984800000,
+  "league": "Ligue 1",
+  "teams": [
+   "Lyon",
+   "Le Mans"
+  ],
+  "kind": "Prediction",
+  "name": "Lyon",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Joel Lefevre",
+  "url": "https://www.sportsmole.co.uk/football/le-mans/preview/le-mans-vs-lyon-prediction-team-news-lineups_612255.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401876365",
+  "start": 1798992900000,
+  "league": "Ligue 1",
+  "teams": [
+   "Strasbourg",
+   "Lille"
+  ],
+  "kind": "Prediction",
+  "name": "Lille",
+  "line": "",
+  "site": "Sports Mole",
+  "writer": "Nsidibe Akpan",
+  "url": "https://www.sportsmole.co.uk/football/lille/preview/lille-vs-strasbourg-prediction-team-news-lineups_612334.html",
+  "seen": 1798909706731,
+  "result": "pending"
+ },
+ {
+  "id": "401912837",
+  "start": 1798995600000,
+  "league": "Women’s college basketball",
+  "teams": [
+   "Auburn Tigers",
+   "Kentucky Wildcats"
+  ],
+  "kind": "Forecast",
+  "name": "Kentucky Wildcats",
+  "line": "",
+  "site": "ESPN",
+  "writer": "ESPN Predictor",
+  "url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912837",
+  "seen": 1798909706731,
   "result": "pending"
  }
 ]
